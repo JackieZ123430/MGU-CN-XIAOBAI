@@ -1,0 +1,297 @@
+{
+  "apps": [
+    "pllana_airplay",
+    "jap_moonride",
+    "jap_ridewatch",
+    "base_player",
+    "eva_hud",
+    "ab_storage",
+    "c365_drive",
+    "media",
+    "g21_ambient",
+    "light_show",
+    "e85",
+    "waze_hud",
+    "aref_startclimate",
+    "robertn_waze_cluster",
+    "marku_kaluga_cameras",
+    "iabadia_m_arcade",
+    "mgu_gamestation",
+    "esagono_settings",
+    "ida_vitals"
+  ],
+  "dependencies": [
+    "mgu-light-net",
+    "mgu-game-net",
+    "mgu-gamestation-audio",
+    "mgu-gamestation-retro",
+    "esagono-cluster",
+    "ida-vitals-cluster",
+    "pllana-airplay-receiver",
+    "jap-moonride",
+    "jap-ridewatch",
+    "base-player-receiver",
+    "waze-hud-control",
+    "waze-on-cluster",
+    "marku-kaluga-cameras"
+  ],
+  "held": {
+    "id7_cockpit_plus": "Requires same-ID Cockpit+ forks cluster-render 2.9.9 and waze-on-cluster 2.9.5."
+  },
+  "upstreamPullRequests": [
+    {
+      "repo": "pllanaio/bmw-airplay",
+      "apps": [
+        "pllana_airplay"
+      ],
+      "url": "https://github.com/pllanaio/bmw-airplay/pull/18",
+      "state": "open",
+      "detail": "Adds a Simplified Chinese UI dictionary for the upstream app. This is the translation contribution; enabling the locale in the upstream build is a separate change.",
+      "sha": "7acf0ee94c452017ce458eb7f96a432692d48667",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 1
+    },
+    {
+      "repo": "Hyperionism/idrive7-cockpit-plus",
+      "apps": [
+        "id7_cockpit_plus"
+      ],
+      "url": "https://github.com/Hyperionism/idrive7-cockpit-plus/pull/6",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "1a516a5d969deaa10173b33b612bbf5808d8410e",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 6
+    },
+    {
+      "repo": "JustAnotherPU/moonride",
+      "apps": [
+        "jap_moonride"
+      ],
+      "url": "https://github.com/JustAnotherPU/moonride/pull/2",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "23cf657bad67aabde21439d6d461fcd8b89fd7d6",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 5
+    },
+    {
+      "repo": "alex-base-pr/base-player",
+      "apps": [
+        "base_player"
+      ],
+      "url": "https://github.com/alex-base-pr/base-player/pull/1",
+      "state": "open",
+      "detail": "Adds a Simplified Chinese dictionary to the existing language selector. English remains the default. The runtime CJK atlas and on-device language selection are separate follow-up integration work.",
+      "sha": "f0954d3be67095998b0d5680bc0e3570189dd700",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 1
+    },
+    {
+      "repo": "JustAnotherPU/ridewatch",
+      "apps": [
+        "jap_ridewatch"
+      ],
+      "url": "https://github.com/JustAnotherPU/ridewatch/pull/1",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "8d34c70914dae7bab100cbfdb99f61e492f80249",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 5
+    },
+    {
+      "repo": "PenguinDukeYDAuto/idrive7-EVAHUD",
+      "apps": [
+        "eva_hud"
+      ],
+      "url": "https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD/pull/4",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "44c24b3d7a6ab8a9f268df97042cb8251ee7fa71",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 6
+    },
+    {
+      "repo": "ivanivanov23022005-pixel/mgu-drive",
+      "apps": [
+        "c365_drive"
+      ],
+      "url": "https://github.com/ivanivanov23022005-pixel/mgu-drive/pull/1",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "5fc9a5912675190b7b8fd2d23e78bb3a41b26cbe",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 5
+    },
+    {
+      "repo": "BMWEnthusiastUK/mgu-storage-monitor",
+      "apps": [
+        "ab_storage"
+      ],
+      "url": "https://github.com/BMWEnthusiastUK/mgu-storage-monitor/pull/1",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "bf7ee721aac24de3d527a1ee783431ca1ec174ad",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 5
+    },
+    {
+      "repo": "leschi/mgu-media-client",
+      "apps": [
+        "media"
+      ],
+      "url": "https://github.com/leschi/mgu-media-client/pull/1",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "80d2509bee5bba14e631cd5fa52e4a2fff74936f",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 6
+    },
+    {
+      "repo": "NamelsMissing/mgu-apps",
+      "apps": [
+        "g21_ambient",
+        "light_show",
+        "mgu_gamestation"
+      ],
+      "url": "https://github.com/NamelsMissing/mgu-apps/pull/22",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "e50427849bec8140e93ed5ea1a1a84863d9dfe0c",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 4
+    },
+    {
+      "repo": "alexp50/bmw-apps",
+      "apps": [
+        "waze_hud"
+      ],
+      "url": "https://github.com/alexp50/bmw-apps/pull/5",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "030c340552d9e1fc4a44e1c154fa807a5e5f571d",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 5
+    },
+    {
+      "repo": "Dante1243/dante-idrive-apps",
+      "apps": [
+        "e85"
+      ],
+      "url": "https://github.com/Dante1243/dante-idrive-apps/pull/1",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "716da7c9de5fc80c194af02b6bba9df93d54fee2",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 5
+    },
+    {
+      "repo": "arefahmad/idrive7-apps",
+      "apps": [
+        "aref_startclimate"
+      ],
+      "url": "https://github.com/arefahmad/idrive7-apps/pull/5",
+      "state": "open",
+      "detail": "Adds the Simplified Chinese locale to the existing toolkit build. English remains the default.",
+      "sha": "4afabb85e1ac40fc1ca008893bfa51a2d1c8a662",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 5
+    },
+    {
+      "repo": "robertnisipeanu/idrive-apps",
+      "apps": [
+        "robertn_waze_cluster"
+      ],
+      "url": "https://github.com/robertnisipeanu/idrive-apps/pull/329",
+      "state": "open",
+      "detail": "Updates the existing Simplified Chinese locale and its generated runtime strings.",
+      "sha": "4e692227b6b8182dab705a6c8e8479e195506f30",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 4
+    },
+    {
+      "repo": "istt1899/bmw-kaluga-cameras",
+      "apps": [
+        "marku_kaluga_cameras"
+      ],
+      "url": "https://github.com/istt1899/bmw-kaluga-cameras/pull/1",
+      "state": "open",
+      "detail": "Updates the existing Simplified Chinese locale and its generated runtime strings.",
+      "sha": "dffa7f324fa78cd8d339c251b90135e7f2a8ea7b",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 2
+    },
+    {
+      "repo": "iAbadia/idrive-games",
+      "apps": [
+        "iabadia_m_arcade"
+      ],
+      "url": "https://github.com/iAbadia/idrive-games/pull/1",
+      "state": "open",
+      "detail": "Adds a Simplified Chinese translation resource and native launcher labels. The proposed dictionary is ready for runtime integration without changing the default language.",
+      "sha": "eaf49779ecd293edc52aeeda698d16a074ec73f5",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 1
+    },
+    {
+      "repo": "grabandrey/esagono-cluster",
+      "apps": [
+        "esagono_settings"
+      ],
+      "url": "https://github.com/grabandrey/esagono-cluster/pull/1",
+      "state": "open",
+      "detail": "Adds a Simplified Chinese translation resource and native launcher labels. The proposed dictionary is ready for runtime integration without changing the default language.",
+      "sha": "31696b4dfb410754ab5077e8b6b6e583798ce666",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 2
+    },
+    {
+      "repo": "grabandrey/idrive-apps",
+      "apps": [
+        "ida_vitals"
+      ],
+      "url": "https://github.com/grabandrey/idrive-apps/pull/7",
+      "state": "open",
+      "detail": "Adds a Simplified Chinese translation resource and native launcher labels. The proposed dictionary is ready for runtime integration without changing the default language.",
+      "sha": "02c46f9adfa8d8e2cf03696ab58ce8552dbb82d4",
+      "merged": false,
+      "draft": false,
+      "comments": 0,
+      "changedFiles": 2
+    }
+  ]
+}

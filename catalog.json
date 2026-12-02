@@ -3830,6 +3830,967 @@
         "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-12-02/mgu-sound-pcm%400.1.0.tgz"
       },
       "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-12-02/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "pllana_airplay",
+      "kind": "app",
+      "title": "车载投屏接收器",
+      "description": "接收 AirPlay 等音视频投屏，查看会话连接与播放状态。",
+      "version": "0.6.301",
+      "language": "zh-CN",
+      "author": "pllanaio / 小白科技杂物社",
+      "source": "https://github.com/pllanaio/bmw-airplay",
+      "sourceCommit": "4604be3b62909201d39de30c23bcba3081887b7b",
+      "upstreamVersion": "0.6.3",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "pllana-airplay-receiver": "0.6.3",
+        "mgu-uplink": "0.7.3",
+        "mgu-render": "0.6.11",
+        "mgu-deploy": "0.7.17"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "pllana_airplay@0.6.301.tgz",
+        "size": 906266,
+        "sha256": "69512d1c916ce4e8bc81a3047619a8502a239cb541935aae0a782cd9ded0196a",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/pllana_airplay%400.6.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/pllana_airplay.png",
+      "iconSha256": "c621d80dc40c2fbd546880fa525ea451437f4b11d90f94e0d14f863308905d85",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "jap_moonride",
+      "kind": "app",
+      "title": "Moonride 游戏串流",
+      "description": "将已支持的游戏主机串流到车机，支持配对、连接和画面设置。",
+      "version": "0.3.401",
+      "language": "zh-CN",
+      "author": "JustAnotherPU / 小白科技杂物社",
+      "source": "https://github.com/JustAnotherPU/moonride",
+      "sourceCommit": "fd88f7319dd654cbd3e4a5cad23d89fcec9a5fba",
+      "upstreamVersion": "0.3.4",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "jap-moonride": "0.3.4",
+        "mgu-render": "0.6.8"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "jap_moonride@0.3.401.tgz",
+        "size": 1056180,
+        "sha256": "75789beb17c265ec97edb1ee18c85152603a685a9029cfbbe8c6481a7158804c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/jap_moonride%400.3.401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/jap_moonride.png",
+      "iconSha256": "02f6374c9ccf1bb0f3d2d40015900b4442d93885e7757e65989c69577fceef71",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "jap_ridewatch",
+      "kind": "app",
+      "title": "RideWatch 监控画面",
+      "description": "在车机上查看 UniFi Protect 监控画面和事件记录。",
+      "version": "0.3.201",
+      "language": "zh-CN",
+      "author": "JustAnotherPU / 小白科技杂物社",
+      "source": "https://github.com/JustAnotherPU/ridewatch",
+      "sourceCommit": "f52a56d582ddf3fc8f727ff0d85595149a5e60aa",
+      "upstreamVersion": "0.3.2",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "jap-ridewatch": "0.3.2",
+        "mgu-render": "0.6.8"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "jap_ridewatch@0.3.201.tgz",
+        "size": 985157,
+        "sha256": "192014e8fe48d9b6eb48a35d1eaa10cb83c24ad5b0d5bd8dc52e13d6a80a8da5",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/jap_ridewatch%400.3.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/jap_ridewatch.png",
+      "iconSha256": "1b4c6c63e4cb78e4265de6bba0a5792a7fb81425f3082d69dc741b1c58319b99",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "base_player",
+      "kind": "app",
+      "title": "Base Player 多媒体",
+      "description": "接收手机投屏并显示媒体状态。需要独立接收组件。",
+      "version": "0.4.701",
+      "language": "zh-CN",
+      "author": "alex-base-pr / 小白科技杂物社",
+      "source": "https://github.com/alex-base-pr/base-player",
+      "sourceCommit": "76594509065b0d7553be32c00f99f56aa5a55ba7",
+      "upstreamVersion": "0.4.7",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "base-player-receiver": "0.4.7",
+        "mgu-uplink": "0.7.3",
+        "mgu-render": "0.6.11",
+        "mgu-deploy": "0.7.17"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "base_player@0.4.701.tgz",
+        "size": 975678,
+        "sha256": "e8aa6513b255fb7a9b34bfc079f48785be34d3a081b3df0d04007bdb1928350a",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/base_player%400.4.701.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/base_player.png",
+      "iconSha256": "25ca980320b12f98ba44508aa475fe69a1130f3d32fbc1cf3ddaf709eaab7074",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "eva_hud",
+      "kind": "app",
+      "title": "EVA 抬头显示",
+      "description": "在兼容的 HUD 上显示驾驶与车辆数据。",
+      "version": "0.5.301",
+      "language": "zh-CN",
+      "author": "PenguinDukeYDAuto / 小白科技杂物社",
+      "source": "https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD",
+      "sourceCommit": "1a37b31acaa890e34245594bf61e39dfedd2c7c7",
+      "upstreamVersion": "0.5.3",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.3.10"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "eva_hud@0.5.301.tgz",
+        "size": 366093,
+        "sha256": "f0359697a9ac73b31ab30584244dc399da32fef98073ef5b4ef34b6dad1f9392",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/eva_hud%400.5.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/eva_hud.png",
+      "iconSha256": "90e5b1bc9e42dfc2d9a836431a295448279a624f48bc384695a27a1c90694485",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "ab_storage",
+      "kind": "app",
+      "title": "MGU 存储查看器",
+      "description": "只读查看车机文件系统容量和可用空间。",
+      "version": "1.4.1",
+      "language": "zh-CN",
+      "author": "BMWEnthusiastUK / 小白科技杂物社",
+      "source": "https://github.com/BMWEnthusiastUK/mgu-storage-monitor",
+      "sourceCommit": "6ab59c638fc4296e4fefede4e01de9aaa13e3f12",
+      "upstreamVersion": "1.4.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "artifact": {
+        "name": "ab_storage@1.4.1.tgz",
+        "size": 856630,
+        "sha256": "d0977ff150e045391a0499facc3e0c4c7c0de3450a23117cd37e7624f3e76f29",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/ab_storage%401.4.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/ab_storage.png",
+      "iconSha256": "ec05f1e1d63549c202216d990bcee94c159eff43af4dce7b853e8d7aab063ff8",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "c365_drive",
+      "kind": "app",
+      "title": "C365 驾驶仪表",
+      "description": "显示车速、挡位、机油与冷却液温度及本次行程数据。",
+      "version": "1.9.301",
+      "language": "zh-CN",
+      "author": "ivanivanov23022005-pixel / 小白科技杂物社",
+      "source": "https://github.com/ivanivanov23022005-pixel/mgu-drive",
+      "sourceCommit": "0e3fc54275a7daf70f344b6c0c3640a873aee033",
+      "upstreamVersion": "1.9.3",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "c365_drive@1.9.301.tgz",
+        "size": 758539,
+        "sha256": "51631e7407fb39027cf319734f07d5bb9dc3ad4beebc50f96d10f2ccf10013c4",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/c365_drive%401.9.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/c365_drive.png",
+      "iconSha256": "bafab2f18e69025773eb49aaa777e1c6972301ac7b0cf5e518fe794239e1b81d",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "media",
+      "kind": "app",
+      "title": "Jellyfin 媒体客户端",
+      "description": "连接自己的 Jellyfin 服务器，浏览和播放音乐、视频。视频显示沿用原版驻车条件。",
+      "version": "0.6.701",
+      "language": "zh-CN",
+      "author": "leschi / 小白科技杂物社",
+      "source": "https://github.com/leschi/mgu-media-client",
+      "sourceCommit": "78b3a951da22ba338959b92ccbc83ede7cc6289c",
+      "upstreamVersion": "0.6.7",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.5.7"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "media@0.6.701.tgz",
+        "size": 774016,
+        "sha256": "fbbf140a03c734ff4d00e77123f1a02c62d68f1c56a060db3b411fc1dc64ce15",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/media%400.6.701.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "g21_ambient",
+      "kind": "app",
+      "title": "G21 氛围灯",
+      "description": "为支持的 G21 设置氛围灯配色与亮度、保存预设。",
+      "version": "0.4.701",
+      "language": "zh-CN",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "upstreamVersion": "0.4.7",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "g21_ambient@0.4.701.tgz",
+        "size": 626422,
+        "sha256": "462981cb443e4c9ea32e33541e51622f161ce7a746724d7a546a324c9387ce7e",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/g21_ambient%400.4.701.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/g21_ambient.png",
+      "iconSha256": "4b6e0e8331470d1912552837b6f4eb0587ad978b46d224a69b54c7d2eeb95c59",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "light_show",
+      "kind": "app",
+      "title": "外部灯光展示",
+      "description": "在原版规定的驻车条件下预览和配置外部灯光效果。",
+      "version": "0.4.901",
+      "language": "zh-CN",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "upstreamVersion": "0.4.9",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-light-net": "0.1.0"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "light_show@0.4.901.tgz",
+        "size": 682492,
+        "sha256": "da2c6d5a4646055f047a1fdf6c19cb9f018113f63de51200a338be53546cdc8d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/light_show%400.4.901.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/light_show.png",
+      "iconSha256": "c33b0416b53a875e3a46ddd53a971774874f221d7c14158d5109494ac5739f0e",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "e85",
+      "kind": "app",
+      "title": "E85 乙醇燃油助手",
+      "description": "显示乙醇燃油混配计算和相关读数。",
+      "version": "1.2.101",
+      "language": "zh-CN",
+      "author": "Dante1243 / 小白科技杂物社",
+      "source": "https://github.com/Dante1243/dante-idrive-apps",
+      "sourceCommit": "f5fdc6249d2c12b29bcc8564820948d67be585f9",
+      "upstreamVersion": "1.2.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "e85@1.2.101.tgz",
+        "size": 590301,
+        "sha256": "d21b6994523c0b6c9275db37aaf4d64fdd3ae48c84a62938dee19060891bd760",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/e85%401.2.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/e85.png",
+      "iconSha256": "ebf1bf5fcb1bfa8415f537f86b240663a0487f6bb317853f6bd2faffa2f84408",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "waze_hud",
+      "kind": "app",
+      "title": "Waze 抬头导航",
+      "description": "将 Waze 导航引导显示在支持的抬头显示上。",
+      "version": "0.3.1",
+      "language": "zh-CN",
+      "author": "alexp50 / 小白科技杂物社",
+      "source": "https://github.com/alexp50/bmw-apps",
+      "sourceCommit": "4fb5a5dba1ec7c6a57545ae935a14cb91a194d19",
+      "upstreamVersion": "0.3.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "waze-hud-control": "0.3.0"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "waze_hud@0.3.1.tgz",
+        "size": 539866,
+        "sha256": "e92015a6beaa6a33754ea41f67d4b2b795faa78178303c210fd5ce640a1f1654",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/waze_hud%400.3.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/waze_hud.png",
+      "iconSha256": "01041c6e4c40f44cc9f83b8728d97030932806f49a2199548bbadbd8f4db3e86",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "aref_startclimate",
+      "kind": "app",
+      "title": "远程启动空调设置",
+      "description": "为支持的车型配置远程启动时的空调和加热选项。",
+      "version": "0.6.101",
+      "language": "zh-CN",
+      "author": "arefahmad / 小白科技杂物社",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "upstreamVersion": "0.6.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "artifact": {
+        "name": "aref_startclimate@0.6.101.tgz",
+        "size": 1162401,
+        "sha256": "1992d6d9fab59a4e74d14a437cf9dd3dc7c69a142840b316dc04c418a9a5126e",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/aref_startclimate%400.6.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/aref_startclimate.png",
+      "iconSha256": "c7ef8b10eda76abfa07e50f6cf700cb4b7c5c0d4b9087cf49b63a7af6a19001f",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "robertn_waze_cluster",
+      "kind": "app",
+      "title": "仪表地图设置",
+      "description": "配置仪表地图显示，需要原项目的投射与渲染组件。",
+      "version": "0.6.2001",
+      "language": "zh-CN",
+      "author": "robertnisipeanu / 小白科技杂物社",
+      "source": "https://github.com/robertnisipeanu/idrive-apps",
+      "sourceCommit": "1ad0d6d43e255815f09759a58179891f4de921ae",
+      "upstreamVersion": "0.6.20",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "waze-on-cluster": "0.14.19"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "robertn_waze_cluster@0.6.2001.tgz",
+        "size": 105619,
+        "sha256": "db0c899036bbe4f6e1bf780445c846a5fa0bd863720ca7bfcbdfb1a619158cda",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/robertn_waze_cluster%400.6.2001.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "marku_kaluga_cameras",
+      "kind": "app",
+      "title": "地区测速提示设置",
+      "description": "配置原项目地区覆盖内的测速提示及显示选项。",
+      "version": "0.8.1",
+      "language": "zh-CN",
+      "author": "istt1899 / 小白科技杂物社",
+      "source": "https://github.com/istt1899/bmw-kaluga-cameras",
+      "sourceCommit": "c3ce3e72c1b45c26f6af19fdc703f94631996d7b",
+      "upstreamVersion": "0.8.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "waze-on-cluster": "0.9.0",
+        "marku-kaluga-cameras": "0.8.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "marku_kaluga_cameras@0.8.1.tgz",
+        "size": 135462,
+        "sha256": "db3f666232e2f6b9252fa72dd611a159e2d5570b31d1792858f266cea4f2d2c8",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/marku_kaluga_cameras%400.8.1.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "iabadia_m_arcade",
+      "kind": "app",
+      "title": "M Arcade 驻车游戏合集",
+      "description": "使用车机控制器在驻车时游玩合集中的小游戏。",
+      "version": "0.1.301",
+      "language": "zh-CN",
+      "author": "iAbadia / 小白科技杂物社",
+      "source": "https://github.com/iAbadia/idrive-games",
+      "sourceCommit": "247324d718be76d5380ce148561676d495c61d26",
+      "upstreamVersion": "0.1.3",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-render": "0.6.9"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "iabadia_m_arcade@0.1.301.tgz",
+        "size": 418345,
+        "sha256": "fb6e91d8d109560d0dcea3433c0de2327f6736e44508c3a2f77a00ce5185c5e1",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/iabadia_m_arcade%400.1.301.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "mgu_gamestation",
+      "kind": "app",
+      "title": "MGU 驻车游戏机",
+      "description": "驻车时可用 iDrive 或手机控制本地游戏。",
+      "version": "0.8.101",
+      "language": "zh-CN",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "upstreamVersion": "0.8.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-render": "0.6.25",
+        "mgu-inputgate": "1.0.0",
+        "mgu-game-net": "0.1.0",
+        "mgu-gamestation-audio": "0.2.0",
+        "mgu-gamestation-retro": "0.3.0"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "mgu_gamestation@0.8.101.tgz",
+        "size": 966335,
+        "sha256": "f5c7ae2038e3ae42da28b27fcf29f7cc27d3ea8df97aa2c8a612bb22e63101ce",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/mgu_gamestation%400.8.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/mgu_gamestation.png",
+      "iconSha256": "b8af62d3b367f96acf067a45385de0bf78be10f776f73141cc4cd6dd0b7db75d",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "esagono_settings",
+      "kind": "app",
+      "title": "Esagono 仪表设置",
+      "description": "配置仪表转速刻度、换挡提示和背景。",
+      "version": "0.1.1",
+      "language": "zh-CN",
+      "author": "grabandrey / 小白科技杂物社",
+      "source": "https://github.com/grabandrey/esagono-cluster",
+      "sourceCommit": "5db3f831249bfc7ea0c03f90be4a1434d00ed305",
+      "upstreamVersion": "0.1.0",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "esagono-cluster": "0.2.0"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "esagono_settings@0.1.1.tgz",
+        "size": 10964,
+        "sha256": "eafe74fc1ca02f2442ae90ebf555bf77efa3335bc1600f7eb7ae3c3fe2577db1",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/esagono_settings%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/esagono_settings.png",
+      "iconSha256": "37093069dc3f022cc226e3a641b03ded6a854132e641ed4d68ad3f723c881f05",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "ida_vitals",
+      "kind": "app",
+      "title": "ID8 车辆温度监测",
+      "description": "在支持的 ID8 仪表显示冷却液、机油、变速箱油和轮胎温度。",
+      "version": "1.3.101",
+      "language": "zh-CN",
+      "author": "grabandrey / 小白科技杂物社",
+      "source": "https://github.com/grabandrey/idrive-apps",
+      "sourceCommit": "c838f03353416b97274a2c7d517f3091d5f286c8",
+      "upstreamVersion": "1.3.1",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "ida-vitals-cluster": "1.3.0"
+      },
+      "uninstallable": true,
+      "artifact": {
+        "name": "ida_vitals@1.3.101.tgz",
+        "size": 331786,
+        "sha256": "0b85e6ecd65456e120d4881bc2563044cafd6c5b1809451e841f0c09438e8052",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/ida_vitals%401.3.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/ida_vitals.png",
+      "iconSha256": "675e907fa970b7fd0cedb3c8d934a889cbc581c610dc6680b86c74f3322a6baf",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "mgu-light-net",
+      "kind": "tool",
+      "version": "0.1.0",
+      "title": "Light Show Phone Port",
+      "description": "Opens TCP 18880 on wlan_bridge for the Light Show phone remote, only while Light Show listens",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-light-net@0.1.0.tgz",
+        "size": 15737,
+        "sha256": "b8c24db08846f59ab7efa84ab604e3dfa3dfc1ec64c0b3f50b03658e50a4a11f",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/mgu-light-net%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "mgu-game-net",
+      "kind": "tool",
+      "version": "0.1.0",
+      "title": "GameStation Phone Port",
+      "description": "Opens TCP 18878 on wlan_bridge for the GameStation phone controllers, only while GameStation listens",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-game-net@0.1.0.tgz",
+        "size": 15744,
+        "sha256": "bc8a34917305ee2d7b3d98ad3c02ea99b71dbcc0a5dc22e70262d62c3620d23c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/mgu-game-net%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "mgu-gamestation-audio",
+      "kind": "tool",
+      "version": "0.2.0",
+      "title": "GameStation PCM Output",
+      "description": "On-demand 48 kHz stereo ALSA output for GameStation with a bounded PCM queue and endpoint probe",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-gamestation-audio@0.2.0.tgz",
+        "size": 12038,
+        "sha256": "34fe5aa9b6c04e71a029359aa8e03ac0e9b408965b649ec0f31e641fe42a0c8d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/mgu-gamestation-audio%400.2.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "mgu-gamestation-retro",
+      "kind": "tool",
+      "version": "0.3.0",
+      "title": "GameStation Retro Cores",
+      "description": "On-demand emulator worker for GameStation on x86-64 iDrive 7",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-gamestation-retro@0.3.0.tgz",
+        "size": 2837989,
+        "sha256": "d2e9e63f522f805f78f6891356cc17ad2c72259222520098e32daa1c81213618",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/mgu-gamestation-retro%400.3.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "esagono-cluster",
+      "kind": "tool",
+      "version": "0.2.0",
+      "title": "Esagono Cluster",
+      "description": "Supercar-style hexagon rev ring for the middle of the iDrive 8 cluster: 72-segment rev ring, redline and shift flash, big digital rpm readout, Comfort / Sport / Track colours. Pick 'Esagono' in the cluster's widget menu; change its settings in the Esagono Settings app. Live rpm needs an hmictl helper (IterioDev Overlays); EXPERIMENTAL, untested on a car.",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "cluster-render": "0.6.9",
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "source": "https://github.com/grabandrey/esagono-cluster",
+      "sourceCommit": "5db3f831249bfc7ea0c03f90be4a1434d00ed305",
+      "artifact": {
+        "name": "esagono-cluster@0.2.0.tgz",
+        "size": 155617,
+        "sha256": "a64e31f14d156ffde7d2cfb9fb5fa42e3bb0bdc3794ac5a6934e8af1622ccb5a",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/esagono-cluster%400.2.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "ida-vitals-cluster",
+      "kind": "tool",
+      "version": "1.3.2",
+      "title": "Vitals Cluster",
+      "description": "iDrive 8-style widget for the middle of the cluster: water, engine oil and gearbox oil temperature bars, and each tyre's temperature and pressure. Pick 'Vitals' in the cluster's widget menu; the Vitals app feeds it the car's data and holds its settings. EXPERIMENTAL, untested on a car.",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "cluster-render": "0.6.9",
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "source": "https://github.com/grabandrey/idrive-apps",
+      "sourceCommit": "c838f03353416b97274a2c7d517f3091d5f286c8",
+      "artifact": {
+        "name": "ida-vitals-cluster@1.3.2.tgz",
+        "size": 129101,
+        "sha256": "ddffe5dadd69cccae4851adec818a1c3b4843c87c97bff71e938a48dce8cc3c5",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/ida-vitals-cluster%401.3.2.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-20-2026-12-02/corresponding-source-zh-cn-apps-20.zip"
+    },
+    {
+      "id": "pllana-airplay-receiver",
+      "kind": "tool",
+      "title": "PllanaCast for BMW Empfänger",
+      "description": "UxPlay receiver, video and BMW audio output for PllanaCast for BMW",
+      "author": "Leon Pllana IT-Solutions",
+      "version": "0.6.3",
+      "artifact": {
+        "name": "pllana-airplay-receiver@0.6.3.tgz",
+        "size": 103292035,
+        "sha256": "0733409fa78c203d61cbdf01db78ad3125971b7547f13ccf26998ea563827057",
+        "url": "https://github.com/pllanaio/bmw-airplay/releases/download/v0.6.3/pllana-airplay-receiver%400.6.3.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.17"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-moonride",
+      "kind": "tool",
+      "title": "Moonride streaming service",
+      "description": "Moonride's background service: pairing, launch, the H.264/HEVC decoder (Intel MSDK) into mgu-render, the car's speakers, USB pads",
+      "author": "JustAnotherPU",
+      "version": "0.3.4",
+      "artifact": {
+        "name": "jap-moonride@0.3.4.tgz",
+        "size": 588700,
+        "sha256": "ef426b9b367c170becf76899306d584d899e34be4ef879aee71de04898dd24fb",
+        "url": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap-moonride@0.3.4.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "jap-node22": "22.23.4"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-ridewatch",
+      "kind": "tool",
+      "title": "RideWatch service",
+      "description": "The RideWatch app's background service: the stream and the events from your RideWatch server through a local SOCKS5 proxy, the H.264 decoder (Intel MSDK) into mgu-render",
+      "author": "JustAnotherPU",
+      "version": "0.3.2",
+      "artifact": {
+        "name": "jap-ridewatch@0.3.2.tgz",
+        "size": 387348,
+        "sha256": "be1111a4ade9e183d2b8e5221f84fb49d24e8aa49ecc56eb0a687dcb0a531515",
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap-ridewatch@0.3.2.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "jap-node22": "22.23.4"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "base-player-receiver",
+      "kind": "tool",
+      "title": "Base Player receiver",
+      "description": "UxPlay receiver, video and BMW audio output for Base Player",
+      "author": "Base Player",
+      "version": "0.4.7",
+      "artifact": {
+        "name": "base-player-receiver@0.4.7.tgz",
+        "size": 103328118,
+        "sha256": "1b3c47204cbb0e60efb8614c94da4a42540098b1b4eb40f448ba5ec6c38072e2",
+        "url": "https://github.com/alex-base-pr/base-player/releases/download/v0.4.7/base-player-receiver%400.4.7.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.17"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "waze-hud-control",
+      "kind": "tool",
+      "version": "0.3.0",
+      "title": "Waze HUD controller",
+      "description": "Applies and persists the Waze HUD geometry selected in the Waze HUD app",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "waze-hud-control@0.3.0.tgz",
+        "size": 3201,
+        "sha256": "26f324ccfa58f42a17b78c11321bd9413c5fb83c71f5d46dff44195fbc764f57",
+        "url": "https://github.com/alexp50/bmw-apps/releases/download/waze-hud-control@0.3.0/waze-hud-control@0.3.0.tgz"
+      },
+      "uninstallable": true,
+      "requires": {
+        "mgu-deploy": "0.7.11",
+        "cluster-render": "0.3.10",
+        "waze-on-cluster": "0.8.3"
+      }
+    },
+    {
+      "id": "waze-on-cluster",
+      "kind": "tool",
+      "title": "Maps on cluster",
+      "description": "Runs the cluster map in the background. It is installed with the Maps on cluster app, which you use to control it.",
+      "version": "0.14.25",
+      "artifact": {
+        "name": "waze-on-cluster@0.14.25.tgz",
+        "size": 448451,
+        "sha256": "41a6e8f061501b3cdca3ab14a5f0a163d57260db9e026541dc3275a7cf0d05e4",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.14.25/waze-on-cluster%400.14.25.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.8.35",
+        "cluster-render": "0.5.3"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "texts": {
+        "ar": {
+          "title": "الخرائط على لوحة العدادات",
+          "description": "يشغّل خريطة لوحة العدادات في الخلفية. يُثبَّت مع تطبيق الخرائط على لوحة العدادات، ومنه تتحكم به."
+        },
+        "cs": {
+          "title": "Mapy na přístrojovém štítu",
+          "description": "Na pozadí spouští mapu na přístrojovém štítu. Instaluje se s aplikací Mapy na přístrojovém štítu, ve které ho ovládáte."
+        },
+        "da": {
+          "title": "Kort i instrumentpanelet",
+          "description": "Kører kortet i instrumentpanelet i baggrunden. Det installeres sammen med appen Kort i instrumentpanelet, som du styrer det fra."
+        },
+        "de": {
+          "title": "Karten im Kombiinstrument",
+          "description": "Betreibt die Karte im Kombiinstrument im Hintergrund. Wird mit der App Karten im Kombiinstrument installiert, über die Sie es steuern."
+        },
+        "el": {
+          "title": "Χάρτες στα όργανα",
+          "description": "Εκτελεί στο παρασκήνιο τον χάρτη στα όργανα. Εγκαθίσταται μαζί με την εφαρμογή Χάρτες στα όργανα, από την οποία το ελέγχετε."
+        },
+        "es-US": {
+          "title": "Mapas en el tablero",
+          "description": "Ejecuta en segundo plano el mapa en el tablero. Se instala con la aplicación Mapas en el tablero, desde la que lo controlas."
+        },
+        "es": {
+          "title": "Mapas en el cuadro",
+          "description": "Ejecuta en segundo plano el mapa en el cuadro. Se instala con la app Mapas en el cuadro, desde la que lo controlas."
+        },
+        "fi": {
+          "title": "Kartat mittaristossa",
+          "description": "Ajaa mittariston karttaa taustalla. Asentuu Kartat mittaristossa -sovelluksen mukana, ja sitä ohjataan sovelluksesta."
+        },
+        "fr-CA": {
+          "title": "Cartes au combiné",
+          "description": "Fait fonctionner en arrière-plan la carte au combiné. Installé avec l'application Cartes au combiné, depuis laquelle vous le contrôlez."
+        },
+        "fr": {
+          "title": "Cartes au combiné",
+          "description": "Fait fonctionner en arrière-plan la carte au combiné. Installé avec l'app Cartes au combiné, depuis laquelle vous le contrôlez."
+        },
+        "he": {
+          "title": "מפות בלוח המחוונים",
+          "description": "מפעיל ברקע את המפה בלוח המחוונים. מותקן יחד עם האפליקציה מפות בלוח המחוונים, שממנה שולטים בו."
+        },
+        "hu": {
+          "title": "Térkép a műszerfalon",
+          "description": "A háttérben futtatja a műszerfal térképét. A Térkép a műszerfalon alkalmazással együtt települ, abból vezérelhető."
+        },
+        "id": {
+          "title": "Peta di panel instrumen",
+          "description": "Menjalankan peta di panel instrumen di latar belakang. Terpasang bersama aplikasi Peta di panel instrumen, tempat Anda mengendalikannya."
+        },
+        "it": {
+          "title": "Mappe sul quadro",
+          "description": "Esegue in background la mappa sul quadro. Si installa con l'app Mappe sul quadro, da cui lo controlli."
+        },
+        "ja": {
+          "title": "地図 メーター表示",
+          "description": "メーターの地図をバックグラウンドで動かします。地図 メーター表示アプリと一緒にインストールされ、アプリから操作します。"
+        },
+        "ko": {
+          "title": "지도 계기판 표시",
+          "description": "계기판 지도를 백그라운드에서 실행합니다. 지도 계기판 표시 앱과 함께 설치되며, 앱에서 제어합니다."
+        },
+        "nb": {
+          "title": "Kart i instrumentpanelet",
+          "description": "Kjører kartet i instrumentpanelet i bakgrunnen. Installeres sammen med appen Kart i instrumentpanelet, som du styrer det fra."
+        },
+        "nl": {
+          "title": "Kaarten in instrumentpaneel",
+          "description": "Laat de kaart in het instrumentpaneel op de achtergrond draaien. Wordt geïnstalleerd met de app Kaarten in instrumentpaneel, waarmee je het bedient."
+        },
+        "pl": {
+          "title": "Mapy na zegarach",
+          "description": "Obsługuje w tle mapę na zegarach. Instaluje się razem z aplikacją Mapy na zegarach, z której nim sterujesz."
+        },
+        "pt-BR": {
+          "title": "Mapas no painel",
+          "description": "Executa em segundo plano o mapa no painel. É instalado com o app Mapas no painel, de onde você o controla."
+        },
+        "pt": {
+          "title": "Mapas no quadrante",
+          "description": "Executa em segundo plano o mapa no quadrante. É instalado com a app Mapas no quadrante, a partir da qual o controla."
+        },
+        "ro": {
+          "title": "Hărți pe bord",
+          "description": "Rulează în fundal harta de pe bord. Se instalează odată cu aplicația Hărți pe bord, din care îl controlați."
+        },
+        "ru": {
+          "title": "Карты на приборах",
+          "description": "Работает в фоне и выводит карту на приборы. Устанавливается вместе с приложением Карты на приборах, через которое им и управляют."
+        },
+        "sk": {
+          "title": "Mapy na prístrojovke",
+          "description": "Na pozadí spúšťa mapu na prístrojovke. Inštaluje sa s aplikáciou Mapy na prístrojovke, v ktorej ho ovládate."
+        },
+        "sl": {
+          "title": "Zemljevidi na armaturi",
+          "description": "V ozadju poganja zemljevid na armaturi. Namesti se skupaj z aplikacijo Zemljevidi na armaturi, v kateri ga upravljate."
+        },
+        "sv": {
+          "title": "Kartor i kombiinstrumentet",
+          "description": "Kör kartan i kombiinstrumentet i bakgrunden. Installeras med appen Kartor i kombiinstrumentet, som du styr den från."
+        },
+        "th": {
+          "title": "แผนที่บนหน้าปัด",
+          "description": "ทำงานเบื้องหลังเพื่อแสดงแผนที่บนหน้าปัด ติดตั้งมาพร้อมแอป แผนที่บนหน้าปัด ซึ่งใช้ควบคุมการทำงาน"
+        },
+        "tr": {
+          "title": "Haritalar göstergede",
+          "description": "Gösterge haritasını arka planda çalıştırır. Haritalar göstergede uygulamasıyla birlikte kurulur ve o uygulamadan kontrol edilir."
+        },
+        "uk": {
+          "title": "Карти на приладах",
+          "description": "Працює у фоні й виводить карту на прилади. Встановлюється разом із застосунком Карти на приладах, через який ним і керують."
+        },
+        "vi": {
+          "title": "Bản đồ trên bảng đồng hồ",
+          "description": "Chạy bản đồ trên bảng đồng hồ ở chế độ nền. Được cài cùng ứng dụng Bản đồ trên bảng đồng hồ, nơi bạn điều khiển nó."
+        },
+        "zh-CN": {
+          "title": "地图仪表盘显示",
+          "description": "在后台运行仪表盘地图。随“地图仪表盘显示”应用一起安装，在应用中进行控制。"
+        },
+        "zh-TW": {
+          "title": "地圖儀表板顯示",
+          "description": "在背景執行儀表板地圖。隨「地圖儀表板顯示」App 一起安裝，並在 App 中控制。"
+        }
+      }
+    },
+    {
+      "id": "marku-kaluga-cameras",
+      "kind": "tool",
+      "version": "0.8.0",
+      "title": "Waze Strelka camera service",
+      "description": "Local Kaluga OSM camera snapshot, strict GPS diagnostics and optional verified-road camera alerts",
+      "optional": true,
+      "uninstallable": true,
+      "requires": {
+        "cluster-render": "0.4.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "internet": true,
+      "uids": [
+        5000
+      ],
+      "artifact": {
+        "name": "marku-kaluga-cameras@0.8.0.tgz",
+        "size": 572715,
+        "sha256": "e82b77e280ab62e8f5f0b844744569521fd0aa46874462d37c2e0a83a72bdb06",
+        "url": "https://raw.githubusercontent.com/istt1899/bmw-kaluga-cameras/fab6a5d5af34af6b815bf84107e06eaedba9b877/marku-kaluga-cameras%400.8.0.tgz"
+      }
     }
   ]
 }
