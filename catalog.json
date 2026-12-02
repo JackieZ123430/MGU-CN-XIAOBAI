@@ -2,6 +2,30 @@
   "schema": 2,
   "components": [
     {
+      "id": "clash_bmw_id7",
+      "kind": "app",
+      "title": "Clash For BMW ID7",
+      "description": "iDrive 7 原生代理面板，支持订阅导入、流量图和一键测速。须单独启动发布页提供的 Mihomo 0.3.0 运行时。",
+      "version": "0.3.0",
+      "artifact": {
+        "name": "clash_bmw_id7@0.3.0.tgz",
+        "size": 1460691,
+        "sha256": "016ec82459d23b2d4bb520653eb1a77a9445747b611f40acd016df13b7f02829",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/clash-bmw-id7-v0.3.0/clash_bmw_id7%400.3.0.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.8.27",
+        "mgu-render": "0.6.11"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "author": "小白科技杂物社",
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/clash-bmw-id7-v0.3.0/clash_bmw_id7.png",
+      "iconSha256": "02ae4a7f172d7b3b3e294305dbe57d2514206f1cf27a364b0d0b0eb4d33f2bf7"
+    },
+    {
       "id": "wechat_contact",
       "kind": "app",
       "title": "微信 ppppphhjjj",

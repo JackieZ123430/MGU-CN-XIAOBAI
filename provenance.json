@@ -1262,5 +1262,17 @@
     "id": "idv7lol",
     "version": "0.2.1901",
     "artifactSha256": "db22e9d9774eb7faaae19e9ac8a6cb9857d4f989e233913542e21657d5311524"
+  },
+  {
+    "id": "clash_bmw_id7",
+    "version": "0.3.0",
+    "language": "zh-CN",
+    "source": "https://github.com/JackieZ123430/Clash-For-BMW-ID7",
+    "sourceCommit": "779a98c162f956bb32775cd353b71bd67113f1c2",
+    "build": "tools/build.py and tools/build_runtime.py",
+    "sdk": "excluded",
+    "artifactSha256": "016ec82459d23b2d4bb520653eb1a77a9445747b611f40acd016df13b7f02829",
+    "runtime": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/clash-bmw-id7-v0.3.0/Clash-For-BMW-ID7-runtime-0.3.0.tar.gz",
+    "runtimeSha256": "e20712c4cf18075df888107fbec42c20de1a8f0c3c0592974d4d09b24d3690ca"
   }
 ]
