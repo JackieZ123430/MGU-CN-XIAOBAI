@@ -791,15 +791,15 @@
       "kind": "app",
       "title": "RideTube",
       "description": "ID7 非官方 YouTube 客户端，支持搜索、频道、章节及登录后的首页、订阅和稍后观看。通过车机播放声音，默认停车时显示画面。需要 jap-ridetube-d 服务。",
-      "version": "0.4.502",
+      "version": "0.7.0",
       "artifact": {
-        "name": "jap_ridetube@0.4.502.tgz",
-        "size": 3434521,
-        "sha256": "98170cb12fb04fa871bbeb707b09b97cab899cc6dfe9ce106863ad69e571a64d",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-font-coverage-2026-11-23/jap_ridetube%400.4.502.tgz"
+        "name": "jap_ridetube@0.7.0.tgz",
+        "size": 3710403,
+        "sha256": "227bb454a1e065da04e41b342845c8c06f14b1f2efd3e34b691ca9681b59da75",
+        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap_ridetube@0.7.0.tgz"
       },
       "requires": {
-        "jap-ridetube-d": "0.4.2",
+        "jap-ridetube-d": "0.5.9",
         "mgu-render": "0.6.11",
         "mgu-inputgate": "1.0.0"
       },
@@ -910,12 +910,12 @@
       "kind": "tool",
       "title": "RideTube 后台",
       "description": "RideTube 车机后台，负责网络内容获取、视频解码和原车媒体播放。",
-      "version": "0.4.2",
+      "version": "0.5.9",
       "artifact": {
-        "name": "jap-ridetube-d@0.4.2.tgz",
-        "size": 8830027,
-        "sha256": "e538a99b7fb54109bd24b2d9e2df38f71408372c31ae8a37fb14404ab2d4c43d",
-        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap-ridetube-d@0.4.2.tgz"
+        "name": "jap-ridetube-d@0.5.9.tgz",
+        "size": 8915444,
+        "sha256": "c5dcf4cf115ab8badc94b0ed1022787d2067846b13b0def854aae4917f118418",
+        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap-ridetube-d@0.5.9.tgz"
       },
       "requires": {
         "mgu-deploy": "0.7.0",
@@ -1025,12 +1025,12 @@
       "kind": "app",
       "title": "MGU 商店",
       "description": "管理软件源、应用与车机组件，支持安装、更新和卸载。",
-      "version": "0.9.41",
+      "version": "0.9.48",
       "artifact": {
-        "name": "robertn_store@0.9.41.tgz",
-        "size": 4340030,
-        "sha256": "d2ae95ab835792b566830326c72923483cd199bb9f590d15e0e7fe5f45fdac8e",
-        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/robertn_store%400.9.41/robertn_store%400.9.41.tgz"
+        "name": "robertn_store@0.9.48.tgz",
+        "size": 3965184,
+        "sha256": "7dca9d889be4d5dc5799a7956d693277da8afacd8391926346920e775081fd95",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/robertn_store%400.9.48/robertn_store%400.9.48.tgz"
       },
       "build": "unit",
       "requires": {
@@ -1179,12 +1179,12 @@
       "kind": "tool",
       "title": "安装部署组件",
       "description": "车机安装部署组件，提供安装、更新、回退和卸载，并保存修改前的快照。",
-      "version": "0.8.27",
+      "version": "0.8.36",
       "artifact": {
-        "name": "mgu-deploy@0.8.27.tgz",
-        "size": 168362,
-        "sha256": "57797407580d4f0c4be234e226d4f51972002adeb1ad718e3cf2ffcd00ea36b6",
-        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-deploy%400.8.27/mgu-deploy%400.8.27.tgz"
+        "name": "mgu-deploy@0.8.36.tgz",
+        "size": 186847,
+        "sha256": "8b0b5ddec925db1fcf4c7fa2be3653ab64f7ff4b9bfafc01de0ad8db56dd8fae",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-deploy%400.8.36/mgu-deploy%400.8.36.tgz"
       },
       "texts": {
         "ar": {
@@ -1322,12 +1322,12 @@
       "kind": "tool",
       "title": "更新组件",
       "description": "从软件源解析依赖、下载、安装、更新和卸载应用及组件。",
-      "version": "0.8.51",
+      "version": "0.8.65",
       "artifact": {
-        "name": "mgu-updater@0.8.51.tgz",
-        "size": 143205,
-        "sha256": "e38745a14fad5d34648c101e0d7eadd9a60d53fa1f4cda38462e3f77e08eeb95",
-        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-updater%400.8.51/mgu-updater%400.8.51.tgz"
+        "name": "mgu-updater@0.8.65.tgz",
+        "size": 162287,
+        "sha256": "84228faaad700bbf2edb60fbd980ff7caed9f73215d834abccf44e309eb14fc1",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-updater%400.8.65/mgu-updater%400.8.65.tgz"
       },
       "requires": {
         "mgu-deploy": "0.8.4",
@@ -1616,12 +1616,12 @@
       "kind": "tool",
       "title": "通用 GPU 渲染器",
       "description": "通用 GPU 渲染组件，在应用页面或原车界面上绘制内容。",
-      "version": "0.6.25",
+      "version": "0.6.29",
       "artifact": {
-        "name": "mgu-render@0.6.25.tgz",
-        "size": 103355,
-        "sha256": "73b5444307aaf7a3a1b519cb14032869f18930749284aef557a2e0bd58d3fd61",
-        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-render%400.6.25/mgu-render%400.6.25.tgz"
+        "name": "mgu-render@0.6.29.tgz",
+        "size": 106652,
+        "sha256": "f14045fe717f2969723e8562451d74fab07e93a6233cdc149eaf94aef9c44f0a",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-render%400.6.29/mgu-render%400.6.29.tgz"
       },
       "requires": {
         "mgu-deploy": "0.6.9"
@@ -1768,12 +1768,12 @@
       "kind": "tool",
       "title": "仪表与 HUD 渲染器",
       "description": "为仪表和 HUD 绘制应用图层，并管理显示位置和上传预算。",
-      "version": "0.6.9",
+      "version": "0.8.20",
       "artifact": {
-        "name": "cluster-render@0.6.9.tgz",
-        "size": 10442325,
-        "sha256": "68e537c06ad0c6a8cc86e0cb21d364f6f1705715538e2dcc75dcf8bc54eaff7d",
-        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.6.9/cluster-render%400.6.9.tgz"
+        "name": "cluster-render@0.8.20.tgz",
+        "size": 1067679,
+        "sha256": "6369678fd2d25463e5444a644e379ae9f48f24f9bb9f55fbbf25773f990533b8",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.20/cluster-render%400.8.20.tgz"
       },
       "requires": {
         "mgu-deploy": "0.4.0"
@@ -1962,12 +1962,12 @@
       "kind": "tool",
       "title": "互联网连接组件",
       "description": "通过 Wi-Fi、USB 网卡、上网卡或手机共享网络，为指定应用提供互联网连接。",
-      "version": "0.7.13",
+      "version": "0.7.20",
       "artifact": {
-        "name": "mgu-uplink@0.7.13.tgz",
-        "size": 3605106,
-        "sha256": "077e3200356df726a1e653fd67db9f9a1237e22b548f946b726c6eadd0f48d28",
-        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-uplink%400.7.13/mgu-uplink%400.7.13.tgz"
+        "name": "mgu-uplink@0.7.20.tgz",
+        "size": 3544182,
+        "sha256": "0ab6292aa1dded4e4e9bd4a6b4def3d79613b3396c34d5457e7812c08770e72f",
+        "url": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-uplink%400.7.20/mgu-uplink%400.7.20.tgz"
       },
       "requires": {
         "mgu-updater": "0.7.2"

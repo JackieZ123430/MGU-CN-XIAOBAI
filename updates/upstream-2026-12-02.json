@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mgu-deploy",
+    "from": "0.8.27",
+    "to": "0.8.36",
+    "sha256": "8b0b5ddec925db1fcf4c7fa2be3653ab64f7ff4b9bfafc01de0ad8db56dd8fae",
+    "upstream": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-deploy%400.8.36/mgu-deploy%400.8.36.tgz"
+  },
+  {
+    "id": "mgu-render",
+    "from": "0.6.25",
+    "to": "0.6.29",
+    "sha256": "f14045fe717f2969723e8562451d74fab07e93a6233cdc149eaf94aef9c44f0a",
+    "upstream": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-render%400.6.29/mgu-render%400.6.29.tgz"
+  },
+  {
+    "id": "mgu-updater",
+    "from": "0.8.51",
+    "to": "0.8.65",
+    "sha256": "84228faaad700bbf2edb60fbd980ff7caed9f73215d834abccf44e309eb14fc1",
+    "upstream": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-updater%400.8.65/mgu-updater%400.8.65.tgz"
+  },
+  {
+    "id": "mgu-uplink",
+    "from": "0.7.13",
+    "to": "0.7.20",
+    "sha256": "0ab6292aa1dded4e4e9bd4a6b4def3d79613b3396c34d5457e7812c08770e72f",
+    "upstream": "https://github.com/robertnisipeanu/mgu-store/releases/download/mgu-uplink%400.7.20/mgu-uplink%400.7.20.tgz"
+  },
+  {
+    "id": "robertn_store",
+    "from": "0.9.41",
+    "to": "0.9.48",
+    "sha256": "7dca9d889be4d5dc5799a7956d693277da8afacd8391926346920e775081fd95",
+    "upstream": "https://github.com/robertnisipeanu/mgu-store/releases/download/robertn_store%400.9.48/robertn_store%400.9.48.tgz"
+  },
+  {
+    "id": "cluster-render",
+    "from": "0.6.9",
+    "to": "0.8.20",
+    "sha256": "6369678fd2d25463e5444a644e379ae9f48f24f9bb9f55fbbf25773f990533b8",
+    "upstream": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.20/cluster-render%400.8.20.tgz"
+  },
+  {
+    "id": "jap_ridetube",
+    "from": "0.4.502",
+    "to": "0.7.0",
+    "sha256": "227bb454a1e065da04e41b342845c8c06f14b1f2efd3e34b691ca9681b59da75",
+    "upstream": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap_ridetube@0.7.0.tgz"
+  },
+  {
+    "id": "jap-ridetube-d",
+    "from": "0.4.2",
+    "to": "0.5.9",
+    "sha256": "c5dcf4cf115ab8badc94b0ed1022787d2067846b13b0def854aae4917f118418",
+    "upstream": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap-ridetube-d@0.5.9.tgz"
+  }
+]
