@@ -66,12 +66,12 @@
       "kind": "app",
       "title": "氛围灯设置",
       "description": "设置氛围灯颜色、驾驶模式配色和灯光效果；效果与可用功能取决于车型及控制单元。",
-      "version": "2.7.1301",
+      "version": "2.8.701",
       "artifact": {
-        "name": "ambient_config@2.7.1301.tgz",
-        "size": 1091079,
-        "sha256": "4449a9a9004ce69f5b92f5561bc1951b9b027fcd6a792b902ac56a949654030e",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/ambient_config%402.7.1301.tgz"
+        "name": "ambient_config@2.8.701.tgz",
+        "size": 1355023,
+        "sha256": "af1a752e279e41ee5e1eed4b02a82902436e192b40c587c0bd1b4346277c147a",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/ambient_config%402.8.701.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -83,19 +83,23 @@
       ],
       "icon": "ambient_config.png",
       "iconSha256": "bda3296b0077c8d9dc0b79fc06f9eac0de516f5b9fa2fe02afb4feede865830e",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "2.8.7",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "brake_test",
       "kind": "app",
       "title": "制动测试",
       "description": "记录制动距离、峰值减速度和制动衰减，支持不同起始车速的测试。",
-      "version": "1.5.2101",
+      "version": "1.5.3201",
       "artifact": {
-        "name": "brake_test@1.5.2101.tgz",
-        "size": 1059207,
-        "sha256": "0cab3d5ef6ed0a117ed140a9c03862aa70495b19252f3eb31853510fd39cb7d7",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/brake_test%401.5.2101.tgz"
+        "name": "brake_test@1.5.3201.tgz",
+        "size": 1298057,
+        "sha256": "8f8bb252f987342ae4b32654cf0d072de19621cd5f7768fcb016f35d2aa0caf7",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/brake_test%401.5.3201.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -107,19 +111,23 @@
       ],
       "icon": "brake_test.png",
       "iconSha256": "c0d9bd3d5ec1b16c99ba947e5568a1867d50720aff80e2eefafab21a481b7e7f",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "1.5.32",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "car_vitals",
       "kind": "app",
       "title": "M 车辆仪表",
       "description": "查看发动机、温度、进气、燃油、点火、轮胎和底盘实时仪表。",
-      "version": "2.27.901",
+      "version": "2.28.501",
       "artifact": {
-        "name": "car_vitals@2.27.901.tgz",
-        "size": 1091418,
-        "sha256": "d3d31fc222ddec38fe0fa35c7ceeb6f760189127bafa6af1398668769e70a0f8",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/car_vitals%402.27.901.tgz"
+        "name": "car_vitals@2.28.501.tgz",
+        "size": 1335190,
+        "sha256": "a371497ad5f37f76e7e2bacce20d48d2bc8a0389ae3be8a0a02b9590a8216f1e",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/car_vitals%402.28.501.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -131,19 +139,23 @@
       ],
       "icon": "car_vitals.png",
       "iconSha256": "f4ed2c2cf8f3c7dce5929aadeade8989449e8e5389568e05c0c4f42f1daef37d",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "2.28.5",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "doom",
       "kind": "app",
       "title": "毁灭战士",
       "description": "在 iDrive 上运行 Freedoom，支持全屏画面、旋钮控制、设置和存档。",
-      "version": "1.7.2201",
+      "version": "1.7.3101",
       "artifact": {
-        "name": "doom@1.7.2201.tgz",
-        "size": 12044205,
-        "sha256": "f04c2abf9ef78b17b81c28eead25e39e38311eaa66f58b7f509bc202db49cf23",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/doom%401.7.2201.tgz"
+        "name": "doom@1.7.3101.tgz",
+        "size": 12284536,
+        "sha256": "b38edb893679164a1441c78ad7f0133d12d7cea699b2238d987ea3461f9a6807",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/doom%401.7.3101.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -155,19 +167,23 @@
       ],
       "icon": "doom.png",
       "iconSha256": "4e1059afa6ca3023f873d2d2c7c44843d959b9bd16d4c905da2a3dd05f2a37f2",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "1.7.31",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "draggy",
       "kind": "app",
       "title": "加速计时",
       "description": "记录加速、四分之一英里和最佳成绩。",
-      "version": "2.6.1",
+      "version": "2.7.1001",
       "artifact": {
-        "name": "draggy@2.6.1.tgz",
-        "size": 1060221,
-        "sha256": "14d86c18022d38f2e2b66abb6009121600a728ae9da6696a130b2fee591add6d",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/draggy%402.6.1.tgz"
+        "name": "draggy@2.7.1001.tgz",
+        "size": 1321004,
+        "sha256": "0250a7351892d87c173472121d4e6f0a61d9bc2d33fb7f98a59d4d649044ddab",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/draggy%402.7.1001.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -179,19 +195,23 @@
       ],
       "icon": "draggy.png",
       "iconSha256": "4d57c4caa4dff86649f7395796c8fbd05eeac035efba6df067f95dd0cf6f160b",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "2.7.10",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "dtc_scanner",
       "kind": "app",
       "title": "故障检测",
       "description": "读取和清除各控制单元的故障存储，并查看当前检查控制信息。",
-      "version": "2.9.802",
+      "version": "2.15.601",
       "artifact": {
-        "name": "dtc_scanner@2.9.802.tgz",
-        "size": 6616632,
-        "sha256": "84d84de141ea6c1f0516fd3e32369360ca123eebce76995709270b7b67d0fe78",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-font-coverage-2026-11-23/dtc_scanner%402.9.802.tgz"
+        "name": "dtc_scanner@2.15.601.tgz",
+        "size": 6901580,
+        "sha256": "a0dd941fba818359de4319a83ced08b47eac89896af945ca4d27dfe59e1a6f8d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/dtc_scanner%402.15.601.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -203,19 +223,23 @@
       ],
       "icon": "dtc_scanner.png",
       "iconSha256": "e32af9aae088f38d40d312aaff61f7e51b14835924b01328039b461d84192171",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "2.15.6",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "dyno",
       "kind": "app",
       "title": "虚拟马力机",
       "description": "根据加速采集功率与扭矩曲线，支持保存和对比测试结果。",
-      "version": "1.6.301",
+      "version": "1.6.1301",
       "artifact": {
-        "name": "dyno@1.6.301.tgz",
-        "size": 1055665,
-        "sha256": "a7d2a4da07110115de1fd1b4d72434fec9cfc7f93e03e07a5102af143b00868c",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/dyno%401.6.301.tgz"
+        "name": "dyno@1.6.1301.tgz",
+        "size": 1297490,
+        "sha256": "9bba7bb8ce9fb60106ec040a7f8719f60cfae85d010cbd2a8a27529a87db1cff",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/dyno%401.6.1301.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -227,19 +251,23 @@
       ],
       "icon": "dyno.png",
       "iconSha256": "18ba9e4356b444f2362ce1dc137cec038cfcfeb17f099f203acc4106401f74eb",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "1.6.13",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "edrive",
       "kind": "app",
       "title": "EDrive助手",
       "description": "查看电动续航、高压与 12 伏电池、电芯、充电历史及相关用电信息，支持首页组件。",
-      "version": "2.11.2",
+      "version": "2.11.1601",
       "artifact": {
-        "name": "edrive@2.11.2.tgz",
-        "size": 1150096,
-        "sha256": "e491e65866e6aea58b5942542473f97dd311714b1a5c7b8a54f00bcf7d4fb254",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/widget-chinese-r2-2026-11-20/edrive%402.11.2.tgz"
+        "name": "edrive@2.11.1601.tgz",
+        "size": 1394748,
+        "sha256": "d33f0133272b9c510f31344b05f24290483ae9205f2295b9e8c7d7e7d2dc0de5",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/edrive%402.11.1601.tgz"
       },
       "requires": {
         "mgu-deploy": "0.3.2",
@@ -251,19 +279,23 @@
       ],
       "icon": "edrive.png",
       "iconSha256": "5869ea41c3c995e8f085e2761277db3e5f5040b6042ad50ad185d9b3b52a824a",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "2.11.16",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "gforce",
       "kind": "app",
       "title": "G 值仪表",
       "description": "显示摩擦圆、各方向峰值 G 值和驾驶记录。",
-      "version": "1.6.2201",
+      "version": "1.7.601",
       "artifact": {
-        "name": "gforce@1.6.2201.tgz",
-        "size": 1058509,
-        "sha256": "bdd21bc91b586f22d10bdfff6e5080f625c7750dee8de3f1d3364bf41eacc2f7",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/gforce%401.6.2201.tgz"
+        "name": "gforce@1.7.601.tgz",
+        "size": 1315106,
+        "sha256": "9a2e2a291814e32a90f7793c9230a44bff229f29130f7e0dd3e24089c1b6e2d5",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/gforce%401.7.601.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -275,19 +307,23 @@
       ],
       "icon": "gforce.png",
       "iconSha256": "89e9e46537580ac2ae0048720e39ac9a175c1c44f286c4f1d7fc1e1828e79318",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "1.7.6",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "live_adjustments",
       "kind": "app",
       "title": "发动机配置",
       "description": "发动机设置与排气阀门控制，提供原厂、打开、关闭及驾驶模式联动等选项。",
-      "version": "0.9.1001",
+      "version": "0.9.2101",
       "artifact": {
-        "name": "live_adjustments@0.9.1001.tgz",
-        "size": 1241799,
-        "sha256": "67643c9c54e8d6380ee71c1d4cee179676ed1f1dced3770f39bbff309fb5d141",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/live_adjustments%400.9.1001.tgz"
+        "name": "live_adjustments@0.9.2101.tgz",
+        "size": 1491950,
+        "sha256": "86ed1d7a6c022df77096aeafb6871c595ba1e4e24d613a024eccd90fefdd5ee1",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/live_adjustments%400.9.2101.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -299,19 +335,23 @@
       ],
       "icon": "live_adjustments.png",
       "iconSha256": "a274ebbeb1cda6ed3e5af20cccaa6c4877ebd2e515880d20f81fa874606400c5",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "0.9.21",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "live_data",
       "kind": "app",
       "title": "实时数据",
       "description": "只读查看车辆和控制单元的实时数据，支持自定义仪表、行程费用和首页组件。",
-      "version": "1.0.1802",
+      "version": "1.2.901",
       "artifact": {
-        "name": "live_data@1.0.1802.tgz",
-        "size": 1136384,
-        "sha256": "b612c5e5b539c6074d274cd334e11ff2d3a2268ed1a5ebd64d70c1430be43905",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/widget-chinese-r2-2026-11-20/live_data%401.0.1802.tgz"
+        "name": "live_data@1.2.901.tgz",
+        "size": 1393925,
+        "sha256": "d5dfd9a9aeb1b3508c4ec78d5970468faf4b243f1395d46b3453e0000435687b",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/live_data%401.2.901.tgz"
       },
       "requires": {
         "mgu-deploy": "0.3.2",
@@ -324,19 +364,23 @@
       ],
       "icon": "live_data.png",
       "iconSha256": "27a70f2f4fd94b447938d83ee479ec8060c0d4d5d9ac65e978f14fe273b17c7d",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "1.2.9",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "redline",
       "kind": "app",
       "title": "换挡转速",
       "description": "显示转速、挡位、换挡提示和评分，支持冷机保护提示、HUD 布局及车辆数据。",
-      "version": "2.0.4501",
+      "version": "2.1.901",
       "artifact": {
-        "name": "redline@2.0.4501.tgz",
-        "size": 1268853,
-        "sha256": "e1a0d682ffc21377008be66fca309c39b8adcc71fba10f3f98e2f82e5b870dce",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/redline%402.0.4501.tgz"
+        "name": "redline@2.1.901.tgz",
+        "size": 1525899,
+        "sha256": "780b865b1da80fe7b71d9c47e6bae4bd11769d7e21d165f15e6e513016f2b1b3",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/redline%402.1.901.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -348,19 +392,23 @@
       ],
       "icon": "redline.png",
       "iconSha256": "9c2a029af517d3542604f40a56189c0ecb59d580ba9968ee63fddde35c02cf1d",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "2.1.9",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "service",
       "kind": "app",
       "title": "保养信息",
       "description": "查看仪表提供的机油、制动、制动液和车辆检查等保养要求、剩余距离与日期。",
-      "version": "1.6.301",
+      "version": "1.7.601",
       "artifact": {
-        "name": "service@1.6.301.tgz",
-        "size": 1058055,
-        "sha256": "84ddbdea54f0873ac5dc89f264500cdc940f48b02ee9a6d47732853d0f1484b5",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/service%401.6.301.tgz"
+        "name": "service@1.7.601.tgz",
+        "size": 1339584,
+        "sha256": "6586e5853219bbc469c700ba7c28256d52db57528a32b54faa86aea3ea6111a2",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/service%401.7.601.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -372,19 +420,23 @@
       ],
       "icon": "service.png",
       "iconSha256": "606928ba45bd2f212eb81d87a5ae8ff4fc9d0129c6973e0d70a51ef861179ee9",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "1.7.6",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "warmup",
       "kind": "app",
       "title": "暖机助手",
       "description": "估算机油、冷却液与变速箱暖机状态，显示转速建议和涡轮冷却提示。",
-      "version": "1.9.1",
+      "version": "1.12.1001",
       "artifact": {
-        "name": "warmup@1.9.1.tgz",
-        "size": 1053873,
-        "sha256": "3e55bc08e288ba5d730aeaa3f298f41acfef5c7642967fab501137e39233eb51",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/warmup%401.9.1.tgz"
+        "name": "warmup@1.12.1001.tgz",
+        "size": 1334743,
+        "sha256": "dfd7b879b8c885995c5a47fc166eb72eb333d50130ceeaf2c3280ed1c626de04",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/warmup%401.12.1001.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -396,19 +448,23 @@
       ],
       "icon": "warmup.png",
       "iconSha256": "712aa342b103c39b3be8879ba071d0d0294620bd3e5abbc8e5bbc7ea67ee15e5",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "1.12.10",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "zf8hp",
       "kind": "app",
       "title": "变速箱配置",
       "description": "实验性 ZF 8HP 监控，查看实时数据、离合器充油自适应、换挡映射和温度历史。",
-      "version": "1.5.801",
+      "version": "1.5.1701",
       "artifact": {
-        "name": "zf8hp@1.5.801.tgz",
-        "size": 1049326,
-        "sha256": "d29b25c53a13a1296abd51fc7a41a17fb2a807ed73ac9cbfa0354b9ca729270a",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/zf8hp%401.5.801.tgz"
+        "name": "zf8hp@1.5.1701.tgz",
+        "size": 1296415,
+        "sha256": "6513c3b162b80f4b252ce329b8ebf37c9c3f2604847d4a208643f29f98cc4e9c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/zf8hp%401.5.1701.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -420,7 +476,11 @@
       ],
       "icon": "zf8hp.png",
       "iconSha256": "5bdfb5f5579ee5f14be0120e06e9c8feafd0db6a3940421bf7ab44d0005aa1b0",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "1.5.17",
+      "sourceCommit": "3ec77496db8683bb3d24ad3ac6facb05022625c4",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "ambient_studio_full",
@@ -816,12 +876,12 @@
       "kind": "app",
       "title": "Spotify Beta",
       "description": "Spotify Connect 简中版。支持常用简繁体曲名、歌单及设备名，播放需要手机配对、车机联网与 Spotify 账号。",
-      "version": "1.0.3401",
+      "version": "2.0.1",
       "artifact": {
-        "name": "spotify@1.0.3401.tgz",
-        "size": 1620929,
-        "sha256": "a7d30eaac5c4b1e016c6942b42b4047648d10174cd39c166baf1b484b8272532",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/hexlay-review-2026-11-23/spotify%401.0.3401.tgz"
+        "name": "spotify@2.0.1.tgz",
+        "size": 1139550,
+        "sha256": "3a0e8492aa2199992221e27d193010df1c51a723672e436b6bf1dfa4543ee992",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/spotify%402.0.1.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -834,19 +894,23 @@
       ],
       "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/hexlay-review-2026-11-23/spotify.png",
       "iconSha256": "7e7e06848570f5ae181d497ee276a92e636ec4c7129228b52525503a6a2869c9",
-      "author": "hexlay / 汉化 小白科技杂物社"
+      "author": "hexlay / 汉化 小白科技杂物社",
+      "upstreamVersion": "2.0.0",
+      "sourceCommit": "db900984c13e47f7be33c7b3c0ed92b1936c5026",
+      "source": "https://github.com/hexlay/idrive7-custom-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "cluster_themes",
       "kind": "app",
       "title": "仪表主题",
       "description": "在仪表中选择主题、驾驶模式外观、数据显示和导航地图布局。",
-      "version": "0.19.1",
+      "version": "0.19.1101",
       "artifact": {
-        "name": "cluster_themes@0.19.1.tgz",
-        "size": 2632038,
-        "sha256": "e4951de49d24b16a6227ac9bab6c1445d844bd8faa9bb11d07e6d0dd668a1ee9",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/source-refresh-2026-11-20/cluster_themes%400.19.1.tgz"
+        "name": "cluster_themes@0.19.1101.tgz",
+        "size": 2443273,
+        "sha256": "3999f35d004f63b06991b3ed7c633b30a478e1f54dc705379ba6152e621e9c3b",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/cluster_themes%400.19.1101.tgz"
       },
       "requires": {
         "cluster-render": "0.5.1"
@@ -857,7 +921,11 @@
       ],
       "icon": "cluster_themes.png",
       "iconSha256": "01689a8688cafb36e95954753f93d7f3f1070ee9d99352756007decae6f4c6c8",
-      "author": "汉化 小白151"
+      "author": "汉化 小白151",
+      "upstreamVersion": "0.19.11",
+      "sourceCommit": "bfecc14c23053159a461fe39f8977fa9686d66bf",
+      "source": "https://github.com/bimmer-lab/apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "flash8523_bmw_weather",
@@ -2527,12 +2595,12 @@
       ],
       "uninstallable": true,
       "author": "汉化 小白151",
-      "version": "0.2.302",
+      "version": "0.2.801",
       "artifact": {
-        "name": "aref_carcare@0.2.302.tgz",
-        "size": 1242780,
-        "sha256": "9b4bfff866cbf91801535f64af233b100b70a91a0e1bbe1307640b907c654ae3",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/widget-chinese-r2-2026-11-20/aref_carcare%400.2.302.tgz"
+        "name": "aref_carcare@0.2.801.tgz",
+        "size": 1056692,
+        "sha256": "afc35aacca621a5278141e655dfef5696b7e712d395e260449523001be0d631c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_carcare%400.2.801.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -2540,7 +2608,11 @@
       },
       "icon": "https://raw.githubusercontent.com/JackieZ123430/aref-idrive7-apps-cn/b1d6f9a97a97222da5b1a641513b33c5b8f9a1f6/apps/aref_carcare/icon.png",
       "iconSha256": "d0243aa67d712e69c0bc3eff91fb14c775853b97b4139e0b2a05ec36c48e22c6",
-      "description": "独立记录机油、火花塞、滤芯及各类油液的保养周期，支持首页组件；不重置原车保养提醒。"
+      "description": "独立记录机油、火花塞、滤芯及各类油液的保养周期，支持首页组件；不重置原车保养提醒。",
+      "upstreamVersion": "0.2.8",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "aref_carlyrics",
@@ -2551,12 +2623,12 @@
       ],
       "uninstallable": true,
       "author": "汉化 小白151",
-      "version": "0.5.702",
+      "version": "0.22.301",
       "artifact": {
-        "name": "aref_carlyrics@0.5.702.tgz",
-        "size": 1492801,
-        "sha256": "bde74df1e6378ad0b205651636676fadde39aa25fc2c97fac998a613c172d443",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/widget-chinese-r2-2026-11-20/aref_carlyrics%400.5.702.tgz"
+        "name": "aref_carlyrics@0.22.301.tgz",
+        "size": 1334049,
+        "sha256": "fade8a009a337b649274483598467abffbb21c7ad3dc967ba9135da0fc1fa73e",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_carlyrics%400.22.301.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -2565,7 +2637,11 @@
       },
       "icon": "https://raw.githubusercontent.com/JackieZ123430/aref-idrive7-apps-cn/b1d6f9a97a97222da5b1a641513b33c5b8f9a1f6/apps/aref_carlyrics/icon.png",
       "iconSha256": "fb6816d4d705ae5e66f33a1837e7c840aa9f02f5939ebdc59054b2c13ee88284",
-      "description": "根据原车当前曲目显示同步歌词与专辑封面，支持 CarPlay、蓝牙、USB 和首页组件；联网获取歌词。"
+      "description": "根据原车当前曲目显示同步歌词与专辑封面，支持 CarPlay、蓝牙、USB 和首页组件；联网获取歌词。",
+      "upstreamVersion": "0.22.3",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "aref_carwatch",
@@ -2576,12 +2652,12 @@
       ],
       "uninstallable": true,
       "author": "汉化 小白151",
-      "version": "0.1.302",
+      "version": "0.1.801",
       "artifact": {
-        "name": "aref_carwatch@0.1.302.tgz",
-        "size": 1261584,
-        "sha256": "d176accbf54be8979e42be4ceaa035784847349f599f833b201dcd5518997b7e",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/widget-chinese-r2-2026-11-20/aref_carwatch%400.1.302.tgz"
+        "name": "aref_carwatch@0.1.801.tgz",
+        "size": 1089044,
+        "sha256": "fd68678210e673b360892f2912b26043cefd17721fed0c33b80c87939afd76f5",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_carwatch%400.1.801.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -2589,7 +2665,11 @@
       },
       "icon": "https://raw.githubusercontent.com/JackieZ123430/aref-idrive7-apps-cn/b1d6f9a97a97222da5b1a641513b33c5b8f9a1f6/apps/aref_carwatch/icon.png",
       "iconSha256": "f690384973ba07e8d7fb46b3b63ed5d8b882069b32143cce897f537fc3ebd8d2",
-      "description": "合并行程、失火和故障监控，保留事件发生时的车辆状态，支持首页组件；只读观察车辆数据。"
+      "description": "合并行程、失火和故障监控，保留事件发生时的车辆状态，支持首页组件；只读观察车辆数据。",
+      "upstreamVersion": "0.1.8",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "aref_eta",
@@ -2600,12 +2680,12 @@
       ],
       "uninstallable": true,
       "author": "汉化 小白151",
-      "version": "1.20.102",
+      "version": "1.32.601",
       "artifact": {
-        "name": "aref_eta@1.20.102.tgz",
-        "size": 1782671,
-        "sha256": "268ecab4a34756694894886c0d0ad585de915e982014cdba22527a1e7b906b27",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/widget-chinese-r2-2026-11-20/aref_eta%401.20.102.tgz"
+        "name": "aref_eta@1.32.601.tgz",
+        "size": 1611126,
+        "sha256": "ac5a3f818ecbad9399b7cccea651b17d6eced466e66951a6e15d298ad5ac3a9d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_eta%401.32.601.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
@@ -2615,7 +2695,11 @@
       },
       "icon": "https://raw.githubusercontent.com/JackieZ123430/aref-idrive7-apps-cn/b1d6f9a97a97222da5b1a641513b33c5b8f9a1f6/apps/aref_eta/icon.png",
       "iconSha256": "996092ac45fa680c763e4fbc824e1b03d35c317cbf086c59a56eb9c4e5ae896b",
-      "description": "显示苹果地图导航的到达时间、剩余时间和距离，支持首页组件及仪表信息条；仪表显示需要渲染组件。"
+      "description": "显示苹果地图导航的到达时间、剩余时间和距离，支持首页组件及仪表信息条；仪表显示需要渲染组件。",
+      "upstreamVersion": "1.32.6",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "gif_home",
@@ -2626,20 +2710,25 @@
       ],
       "uninstallable": true,
       "author": "汉化 小白151",
-      "version": "0.3.102",
+      "version": "0.4.1",
       "artifact": {
-        "name": "gif_home@0.3.102.tgz",
-        "size": 1816951,
-        "sha256": "3369b11cb6dab5d088d99bcceed76b261674bab14c3940e159f0034eacea414a",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/widget-chinese-r2-2026-11-20/gif_home%400.3.102.tgz"
+        "name": "gif_home@0.4.1.tgz",
+        "size": 1517455,
+        "sha256": "b1169cc1c4f2e637d002db5dbc2bbf8344ab940b4091d834daee6ed5e89fd3a8",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/gif_home%400.4.1.tgz"
       },
       "requires": {
         "idrive7-renderd": "2.1.7",
-        "mgu-inputgate": "1.0.0"
+        "mgu-inputgate": "1.0.0",
+        "mgu-gif-net": "0.1.0"
       },
       "icon": "icons/gif_home.png",
       "iconSha256": "7755e9ef92b42bb00f387bcc0f33743ee333f1cc4ddfbe9f0e647a0a2f669e80",
-      "description": "在 iDrive 首页大磁贴中显示 GIF 动画，支持内置动画、手机扫码上传和显示设置。"
+      "description": "在 iDrive 首页大磁贴中显示 GIF 动画，支持内置动画、手机扫码上传和显示设置。",
+      "upstreamVersion": "0.4.0",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "xiaobai_sys_monitor",
@@ -2765,7 +2854,7 @@
     {
       "id": "m_copilot",
       "title": "M-Copilot 车辆助手",
-      "version": "1.0.3701",
+      "version": "2.0.1",
       "description": "查看车辆数据、故障与保养，并可连接手机配置 AI。车机联网功能需要自备服务账号。",
       "author": "hexlay / 汉化 小白科技杂物社",
       "requires": {
@@ -2774,10 +2863,10 @@
         "mgu-uplink": "0.7.3"
       },
       "artifact": {
-        "name": "m_copilot@1.0.3701.tgz",
-        "size": 4583355,
-        "sha256": "0ab8ae6c90611b70710925576fa8f3f4d94af895c6b30d668dee28f30bc724a2",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/hexlay-review-2026-11-23/m_copilot%401.0.3701.tgz"
+        "name": "m_copilot@2.0.1.tgz",
+        "size": 4595557,
+        "sha256": "0e49d3d5f1d886acae6bf0aaabd9d2b71122d9d785cc65e039c3d36f82fde717",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/m_copilot%402.0.1.tgz"
       },
       "iconSha256": "886356a7110724cae40039e51226177f53c1c37b76bab92e86ac1305db09aa9e",
       "kind": "app",
@@ -2785,20 +2874,24 @@
         "ID7"
       ],
       "uninstallable": true,
-      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/hexlay-review-2026-11-23/m_copilot.png"
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/hexlay-review-2026-11-23/m_copilot.png",
+      "upstreamVersion": "2.0.0",
+      "sourceCommit": "db900984c13e47f7be33c7b3c0ed92b1936c5026",
+      "source": "https://github.com/hexlay/idrive7-custom-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "speed_limit",
       "title": "限速提示（格鲁吉亚）",
-      "version": "1.0.1001",
+      "version": "1.0.1201",
       "description": "按车机位置显示离线限速，内置数据为格鲁吉亚。仪表及 HUD 输出依赖兼容的渲染组件。",
       "author": "hexlay / 汉化 小白科技杂物社",
       "requires": {},
       "artifact": {
-        "name": "speed_limit@1.0.1001.tgz",
-        "size": 10110459,
-        "sha256": "7c7238d1cf030b765f1de3a63b61f9d2320c5cb3b88484de6ba65669859c42f3",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/hexlay-review-2026-11-23/speed_limit%401.0.1001.tgz"
+        "name": "speed_limit@1.0.1201.tgz",
+        "size": 10118425,
+        "sha256": "5b245a13c4005a4ad880dbcc2984d051143d70d3401438e42b5117f881745163",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/speed_limit%401.0.1201.tgz"
       },
       "iconSha256": "20d1cc5de55ec00dcbfe02298e04fb69f79e1dcbffeb6b87243e3892b5c547ad",
       "kind": "app",
@@ -2806,7 +2899,11 @@
         "ID7"
       ],
       "uninstallable": true,
-      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/hexlay-review-2026-11-23/speed_limit.png"
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/hexlay-review-2026-11-23/speed_limit.png",
+      "upstreamVersion": "1.0.12",
+      "sourceCommit": "db900984c13e47f7be33c7b3c0ed92b1936c5026",
+      "source": "https://github.com/hexlay/idrive7-custom-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "tyrewatch",
@@ -2835,7 +2932,7 @@
     {
       "id": "idrive_hud_widgets",
       "title": "HUD 小组件",
-      "version": "0.15.801",
+      "version": "0.15.1001",
       "description": "在 HUD 显示挡位、温度、换挡灯或行程数据，支持多布局。需要原车 HUD 和兼容的 cluster-render。",
       "author": "bimmer-lab / 汉化 小白科技杂物社",
       "requires": {
@@ -2844,10 +2941,10 @@
         "cluster-render": "0.5.1"
       },
       "artifact": {
-        "name": "idrive_hud_widgets@0.15.801.tgz",
-        "size": 1860324,
-        "sha256": "e70bcf5021420f3a77c0c288ba7f21f041dc96179b1b64bfe2fb8776150553b3",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/idrive_hud_widgets%400.15.801.tgz"
+        "name": "idrive_hud_widgets@0.15.1001.tgz",
+        "size": 1857338,
+        "sha256": "404d2a10f828882feec14ca2a492350d254747a02b56e07d827d27c733bc9230",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/idrive_hud_widgets%400.15.1001.tgz"
       },
       "iconSha256": "dbb8176088bc89d90ea9fbb8e0c4b6f7c79107bb53fb786ecc366a10c52ca476",
       "kind": "app",
@@ -2855,12 +2952,16 @@
         "ID7"
       ],
       "uninstallable": true,
-      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/idrive_hud_widgets.png"
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/idrive_hud_widgets.png",
+      "upstreamVersion": "0.15.10",
+      "sourceCommit": "bfecc14c23053159a461fe39f8977fa9686d66bf",
+      "source": "https://github.com/bimmer-lab/apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "cluster_lyrics",
       "title": "仪表歌词",
-      "version": "0.1.401",
+      "version": "0.1.501",
       "description": "连接自有 Spotify 账户，从 LRCLIB 获取同步歌词，可在停车时显示到兼容仪表地图窗口。此次汉化针对应用界面，歌词字库沿用上游。",
       "author": "NamelsMissing / 汉化 小白科技杂物社",
       "requires": {
@@ -2871,10 +2972,10 @@
         "mgu-deploy": "0.8.27"
       },
       "artifact": {
-        "name": "cluster_lyrics@0.1.401.tgz",
-        "size": 1051234,
-        "sha256": "a9532d4a857621a17f96b4353f226580a0b784351394f897304bf88cbb7d6006",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/cluster_lyrics%400.1.401.tgz"
+        "name": "cluster_lyrics@0.1.501.tgz",
+        "size": 734376,
+        "sha256": "4d0d38c7bdaf162b719a889727426f92be1842d1ee59839b95d017ad2cbc9e33",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/cluster_lyrics%400.1.501.tgz"
       },
       "iconSha256": "cba99ac848e408d10289b24e82e79380de96c5a26a9852944b2d9cdddf2c93cf",
       "kind": "app",
@@ -2882,12 +2983,16 @@
         "ID7"
       ],
       "uninstallable": true,
-      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/cluster_lyrics.png"
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/cluster_lyrics.png",
+      "upstreamVersion": "0.1.5",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "g21_wheelheat",
       "title": "G21 加热舒适 Beta",
-      "version": "0.5.401",
+      "version": "0.5.601",
       "description": "G21 方向盘和座椅加热的入口、诊断页面与日志。自动加热默认关闭。不同控制单元的兼容性依车辆配置而定。",
       "author": "NamelsMissing / 汉化 小白科技杂物社",
       "requires": {
@@ -2896,10 +3001,10 @@
         "mgu-deploy": "0.8.27"
       },
       "artifact": {
-        "name": "g21_wheelheat@0.5.401.tgz",
-        "size": 898633,
-        "sha256": "285b984acfaf38bcfd8962b2d7e4532d3643732ec2491ea6f6ae54038e07a545",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/g21_wheelheat%400.5.401.tgz"
+        "name": "g21_wheelheat@0.5.601.tgz",
+        "size": 601015,
+        "sha256": "a2ca56f275a8ccb3424658039be50c246fe507dede0ef46efb939113212cf715",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/g21_wheelheat%400.5.601.tgz"
       },
       "iconSha256": "569519333b5bf0ffb283d9b2e3612c0a96a89ee260253635838a4b0f52f081ed",
       "kind": "app",
@@ -2907,7 +3012,11 @@
         "ID7"
       ],
       "uninstallable": true,
-      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/g21_wheelheat.png"
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/five-cn-apps-2026-11-23/g21_wheelheat.png",
+      "upstreamVersion": "0.5.6",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "spritmonitor",
@@ -3037,7 +3146,7 @@
     {
       "id": "aref_explorer",
       "title": "车机接口浏览器",
-      "version": "0.2.402",
+      "version": "0.2.901",
       "description": "在车机接口目录中查找氛围灯、导航、GPS、媒体、空调和车门等服务。可导出接口报告，仅本地读取。",
       "author": "aref / 汉化 小白科技杂物社",
       "requires": {
@@ -3045,10 +3154,10 @@
         "mgu-inputgate": "1.0.0"
       },
       "artifact": {
-        "name": "aref_explorer@0.2.402.tgz",
-        "size": 1094522,
-        "sha256": "53f2f7778c7b58cc7138942c221f5f8f4a5d20e02e646cbef3e2b52a47f8ab71",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-translation-credit-2026-11-23/aref_explorer%400.2.402.tgz"
+        "name": "aref_explorer@0.2.901.tgz",
+        "size": 1045786,
+        "sha256": "8a5478bab2228e4407205d573122313e082b781fa7bce21368e87e9ea598043e",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_explorer%400.2.901.tgz"
       },
       "iconSha256": "d11046b1300c438c040fa052b54c9cb4d9997086f3f9d1346ee31c080ea9edb3",
       "kind": "app",
@@ -3056,12 +3165,16 @@
         "ID7"
       ],
       "uninstallable": true,
-      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-translation-credit-2026-11-23/aref_explorer.png"
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-translation-credit-2026-11-23/aref_explorer.png",
+      "upstreamVersion": "0.2.9",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "aref_tires",
       "title": "轮胎与胎压设置",
-      "version": "0.2.102",
+      "version": "0.2.601",
       "description": "查看胎压、目标值、轮胎识别状态与车辆轮胎列表。支持 iDrive 轮胎设置操作，保留上游的驻车确认与 DSC 检查。 允许更改车辆设置仍按上游默认关闭。",
       "author": "aref / 汉化 小白科技杂物社",
       "requires": {
@@ -3069,10 +3182,10 @@
         "mgu-inputgate": "1.0.0"
       },
       "artifact": {
-        "name": "aref_tires@0.2.102.tgz",
-        "size": 1342656,
-        "sha256": "a11a178f527b5096f9322ed3fb9c52955948558ecd56029e190385b4bdf70d75",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-translation-credit-2026-11-23/aref_tires%400.2.102.tgz"
+        "name": "aref_tires@0.2.601.tgz",
+        "size": 1264547,
+        "sha256": "e2cd7a37f4014024c7ef8a9ff9dc74b878dd8ea49dc201a5bcb83829913fbca8",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_tires%400.2.601.tgz"
       },
       "iconSha256": "d2f066a74d26cc854b5561a1fb6408be6edce9bbdf969af598944bae9f7185ac",
       "kind": "app",
@@ -3080,7 +3193,11 @@
         "ID7"
       ],
       "uninstallable": true,
-      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-translation-credit-2026-11-23/aref_tires.png"
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-translation-credit-2026-11-23/aref_tires.png",
+      "upstreamVersion": "0.2.6",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     },
     {
       "id": "dimon_battery",
@@ -3299,6 +3416,420 @@
       ],
       "uninstallable": true,
       "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/idv7lol-zh-cn-2026-11-23/idv7lol.png"
+    },
+    {
+      "id": "suhailpatel_ixcluster",
+      "upstreamVersion": "0.1.3",
+      "version": "0.1.301",
+      "language": "zh-CN",
+      "source": "https://github.com/suhailpatel/id7-apps",
+      "sourceCommit": "5f844a553e4bf789c42215bf036d17538e208b98",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "iX 数字仪表",
+      "description": "面向 G08 iX3 的数字仪表主题，显示电量、驱动和能量回收、续航及胎压。兼容性待实车验证。",
+      "author": "suhailpatel / 小白科技杂物社",
+      "artifact": {
+        "name": "suhailpatel_ixcluster@0.1.301.tgz",
+        "size": 2211066,
+        "sha256": "ae85c507a9ce645dfbbf494799a0ebce850153ed711d03e8710e7e67c22948f5",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/suhailpatel_ixcluster%400.1.301.tgz"
+      },
+      "requires": {
+        "mgu-render": "0.6.19",
+        "mgu-deploy": "0.6.9",
+        "cluster-render": "0.5.4"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/suhailpatel_ixcluster.png",
+      "iconSha256": "d34106c33694702bb41eba075068fb91148b97fbcca3ca892f595f792ebeba30",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "aref_apps",
+      "upstreamVersion": "0.1.6",
+      "version": "0.1.601",
+      "language": "zh-CN",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "应用管理器",
+      "description": "查看车机正在运行的应用、内存和 CPU 使用率，并可关闭支持的应用。",
+      "author": "arefahmad / 小白科技杂物社",
+      "artifact": {
+        "name": "aref_apps@0.1.601.tgz",
+        "size": 1127334,
+        "sha256": "d84da0ef9231a9934938de3b706db0d830f12fa89733a2b976c17daa95dd259b",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_apps%400.1.601.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_apps.png",
+      "iconSha256": "ae2bab7db4f1e7a6a08276d33c01eb92844718d4a6f81d174107af39441cd78a",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "aref_hud",
+      "upstreamVersion": "0.5.4",
+      "version": "0.5.401",
+      "language": "zh-CN",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "抬头显示",
+      "description": "在抬头显示上显示暖机转速、已选温度及商店、联网和电池状态。",
+      "author": "arefahmad / 小白科技杂物社",
+      "artifact": {
+        "name": "aref_hud@0.5.401.tgz",
+        "size": 1156491,
+        "sha256": "065e985074f922508b165dabf2bdb7ccf0cf02946c287910e65851a4cf3ff028",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_hud%400.5.401.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.6.9"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_hud.png",
+      "iconSha256": "ef49c7284f0446a32051ec30f4d47690e7051acddb0c6096f5fa9640c14b71c5",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "aref_ambient",
+      "upstreamVersion": "0.3.5",
+      "version": "0.3.501",
+      "language": "zh-CN",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "ec586c0cdab84527479bdcd8e3991323657c3f34",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "座舱氛围灯",
+      "description": "调整座舱氛围灯的颜色与亮度，保存预设，并为不同驾驶模式选择配色。",
+      "author": "arefahmad / 小白科技杂物社",
+      "artifact": {
+        "name": "aref_ambient@0.3.501.tgz",
+        "size": 1126061,
+        "sha256": "446947ed614fce1e9d029e777b422cbb234d09335ad6b68c26eb7c803796f771",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_ambient%400.3.501.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/aref_ambient.png",
+      "iconSha256": "2a27216e777fad93562dbc227bd682b365819a557a793d3f6b2d46ad7690f3c8",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "eco_coach",
+      "upstreamVersion": "0.1.0",
+      "version": "0.1.1",
+      "language": "zh-CN",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "节能驾驶教练",
+      "description": "分析行程油耗，按车速、挡位和路况学习油耗模型，并提供匀速测试及节能提示。",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "artifact": {
+        "name": "eco_coach@0.1.1.tgz",
+        "size": 621566,
+        "sha256": "c10cf33f0eb85362a78cd54462587fd7c0a13f537453438b5fe2713ec810fa5c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/eco_coach%400.1.1.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/eco_coach.png",
+      "iconSha256": "2ded7e6104129c00c5767e6d6048572fff1e2e7d9bc6b2e977cf77a9402df2a8",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "equalizer",
+      "upstreamVersion": "0.3.0",
+      "version": "0.3.1",
+      "language": "zh-CN",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "音频均衡器",
+      "description": "为明确接入的 PCM 音源提供七段数字均衡器，可编辑滤波参数并保存预设。",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "artifact": {
+        "name": "equalizer@0.3.1.tgz",
+        "size": 598674,
+        "sha256": "d38129c972243be50803541d420124b98d7063f336f365b3178b1c66c06fe90e",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/equalizer%400.3.1.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0",
+        "mgu-equalizer-dsp": "0.2.3"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/equalizer.png",
+      "iconSha256": "e9b974d5cc7d73aa3ef7de8dc68ff1de7b052f412a48b48b264f68e5f9759e31",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "mgu_audio_diagnostics",
+      "upstreamVersion": "0.1.3",
+      "version": "0.1.301",
+      "language": "zh-CN",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "MGU 音频诊断",
+      "description": "只读查看车机 SmartX、ALSA 和 DSP 状态，支持导出诊断日志。",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "artifact": {
+        "name": "mgu_audio_diagnostics@0.1.301.tgz",
+        "size": 532081,
+        "sha256": "85d25cc2335fae88f30a5301c09b22f15e7e74063fb890aa7f945d11ac52b5d3",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu_audio_diagnostics%400.1.301.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0",
+        "mgu-equalizer-dsp": "0.2.3"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu_audio_diagnostics.png",
+      "iconSha256": "5f4f406b5053726852dbe3f42c0461bab3f26e7ce23a12e450160c9535bad346",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "custom_cluster",
+      "upstreamVersion": "0.7.2",
+      "version": "0.7.201",
+      "language": "zh-CN",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "自定义仪表",
+      "description": "在支持的车型上预览多款自定义仪表布局，并查看渲染状态。实验测试按原版驻车条件执行。",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "artifact": {
+        "name": "custom_cluster@0.7.201.tgz",
+        "size": 706251,
+        "sha256": "0a2ef908e74aa8fc9f167b02d7e471e9e8fecd7d1789f55189b2ac130666bae6",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/custom_cluster%400.7.201.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.4.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/custom_cluster.png",
+      "iconSha256": "62212751f5b71747aea307d35cf340df699cfe257ddccb9aa1c413c1a46c1c5b",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "mgu_video_hub",
+      "upstreamVersion": "0.2.0",
+      "version": "0.2.1",
+      "language": "zh-CN",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "MGU 视频中心",
+      "description": "驻车时播放车机本地视频，也可从手机发送 YouTube 链接。播放需要相应组件。",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "artifact": {
+        "name": "mgu_video_hub@0.2.1.tgz",
+        "size": 630209,
+        "sha256": "cd87572b12e25dbe5252a3921d0099e911029c392204d7e598a7958867f5521f",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu_video_hub%400.2.1.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0",
+        "mgu-equalizer-dsp": "0.2.3",
+        "mgu-video-net": "0.1.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu_video_hub.png",
+      "iconSha256": "0a911414baf0b8332c7516d87ff15b62bb808e9ac4f528e3ee6d8d265ebddd2c",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "active_sound",
+      "upstreamVersion": "0.5.6",
+      "version": "0.5.601",
+      "language": "zh-CN",
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "主动声浪",
+      "description": "为支持的车辆信号合成发动机声浪，提供多种发动机模型、音量和负载响应设置。",
+      "author": "NamelsMissing / 小白科技杂物社",
+      "artifact": {
+        "name": "active_sound@0.5.601.tgz",
+        "size": 845280,
+        "sha256": "485e335ae14a12e81ae427e6f2b504ae9857f1d7b6ae259768e55418661ac503",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/active_sound%400.5.601.tgz"
+      },
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0",
+        "mgu-sound-net": "0.1.0",
+        "mgu-sound-pcm": "0.1.0"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/active_sound.png",
+      "iconSha256": "3bc86808d1bb1eae4edcd69e082ed615c2c7ed487ec50ff6e786a5b2e51fb3f1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "mgu-equalizer-dsp",
+      "kind": "tool",
+      "title": "七段 PCM 音效后台",
+      "description": "为已接入的 PCM 音源提供七段均衡滤波，仅供支持的车机应用调用。",
+      "author": "NamelsMissing",
+      "mguHmi": [
+        "ID7"
+      ],
+      "version": "0.2.3",
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-equalizer-dsp@0.2.3.tgz",
+        "size": 23846,
+        "sha256": "190b476b308f1f9c55934ad60cd8e18fc712abaf54ee10bcd1485f46b5879d4c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu-equalizer-dsp%400.2.3.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "mgu-video-net",
+      "kind": "tool",
+      "title": "视频中心局域网组件",
+      "description": "为视频中心从手机导入链接和文件提供局域网访问。",
+      "author": "NamelsMissing",
+      "mguHmi": [
+        "ID7"
+      ],
+      "version": "0.1.0",
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-video-net@0.1.0.tgz",
+        "size": 15737,
+        "sha256": "21c0a5e4919f4151e1d226bbbe61091ca54f277784d84d9d9e9ef4ed8d92e7fb",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu-video-net%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "mgu-gif-net",
+      "kind": "tool",
+      "title": "GIF 小组件局域网组件",
+      "description": "为 GIF 首页小组件提供手机连接和导入所需的局域网服务。",
+      "author": "NamelsMissing",
+      "mguHmi": [
+        "ID7"
+      ],
+      "version": "0.1.0",
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-gif-net@0.1.0.tgz",
+        "size": 16009,
+        "sha256": "3551d55115bcb51ac8953f2f381ca592b50f0543f5fac10a186bc4e6e403baa2",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu-gif-net%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "mgu-sound-net",
+      "kind": "tool",
+      "title": "主动声浪局域网组件",
+      "description": "提供主动声浪应用与手机页面之间的局域网连接。",
+      "author": "NamelsMissing",
+      "mguHmi": [
+        "ID7"
+      ],
+      "version": "0.1.0",
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-sound-net@0.1.0.tgz",
+        "size": 15811,
+        "sha256": "801dff95020f8e215111be4345b6f7c8ac9080a28731d0b3536b6d1cf0f022aa",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu-sound-net%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
+    },
+    {
+      "id": "mgu-sound-pcm",
+      "kind": "tool",
+      "title": "主动声浪 PCM 输出",
+      "description": "支持主动声浪向车机所选的音频端点发送立体声 PCM。",
+      "author": "NamelsMissing",
+      "mguHmi": [
+        "ID7"
+      ],
+      "version": "0.1.0",
+      "uninstallable": true,
+      "source": "https://github.com/NamelsMissing/mgu-apps",
+      "sourceCommit": "64c686b4bc330632de65cc8f99afed314938a265",
+      "artifact": {
+        "name": "mgu-sound-pcm@0.1.0.tgz",
+        "size": 12028,
+        "sha256": "1b01f82cba2ef0bdda6f7f223d5d4d0f7e530c4b1ffb15563ab07a251caf9ca0",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/mgu-sound-pcm%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/untagged-a95c316c0f96fe520472/corresponding-source-2026-12-02.zip"
     }
   ]
 }
