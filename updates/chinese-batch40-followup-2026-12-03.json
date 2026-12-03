@@ -1,0 +1,669 @@
+{
+  "published": [
+    {
+      "id": "x5_drive",
+      "title": "X5 驾驶与混动数据",
+      "version": "1.0.401",
+      "upstreamVersion": "1.0.4",
+      "upstreamPullRequest": "https://github.com/ahmad-abuzeineh/x5-mgu-companion/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "x5_cluster_themes",
+      "title": "X5 驾驶仪表",
+      "version": "1.8.301",
+      "upstreamVersion": "1.8.3",
+      "upstreamPullRequest": "https://github.com/ahmad-abuzeineh/x5-mgu-companion/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "aref_drivelog",
+      "title": "驾驶日志",
+      "version": "0.3.201",
+      "upstreamVersion": "0.3.2",
+      "upstreamPullRequest": "https://github.com/arefahmad/idrive7-apps/pull/6",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "aref_faultwatch",
+      "title": "故障监视",
+      "version": "0.2.201",
+      "upstreamVersion": "0.2.2",
+      "upstreamPullRequest": "https://github.com/arefahmad/idrive7-apps/pull/6",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "aref_misfire",
+      "title": "失火监视",
+      "version": "0.1.101",
+      "upstreamVersion": "0.1.1",
+      "upstreamPullRequest": "https://github.com/arefahmad/idrive7-apps/pull/6",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "ix3_themes",
+      "title": "iX3 仪表主题",
+      "version": "0.25.1",
+      "upstreamVersion": "0.25.0",
+      "upstreamPullRequest": "https://github.com/c3ms3n/ix3/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "weather_bmw",
+      "title": "车机天气",
+      "version": "1.2.1",
+      "upstreamVersion": "1.2.0",
+      "upstreamPullRequest": "https://github.com/chriskilagmail/bmw-weather-idrive7/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "kurdbimmer_themes",
+      "title": "KurdBimmer 仪表主题",
+      "version": "0.35.1",
+      "upstreamVersion": "0.35.0",
+      "upstreamPullRequest": "https://github.com/Cloudys111/CLSTR/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "i4ev_charge",
+      "title": "电动车充电曲线",
+      "version": "0.2.1",
+      "upstreamVersion": "0.2.0",
+      "upstreamPullRequest": "https://github.com/Freeway6/BMWeDriveApps/pull/1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "i4ev_coach",
+      "title": "电动车能效助手",
+      "version": "0.2.1",
+      "upstreamVersion": "0.2.0",
+      "upstreamPullRequest": "https://github.com/Freeway6/BMWeDriveApps/pull/1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "i4ev_precond",
+      "title": "电池预调节",
+      "version": "0.2.1",
+      "upstreamVersion": "0.2.0",
+      "upstreamPullRequest": "https://github.com/Freeway6/BMWeDriveApps/pull/1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "i4ev_regen",
+      "title": "能量回收数据",
+      "version": "0.2.1",
+      "upstreamVersion": "0.2.0",
+      "upstreamPullRequest": "https://github.com/Freeway6/BMWeDriveApps/pull/1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "glnulled_customizer",
+      "title": "仪表自定义",
+      "version": "1.0.101",
+      "upstreamVersion": "1.0.1",
+      "upstreamPullRequest": "https://github.com/glnulled/bmw-apps/pull/2",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "hr_diesel",
+      "title": "柴油车数据",
+      "version": "0.10.201",
+      "upstreamVersion": "0.10.2",
+      "upstreamPullRequest": "https://github.com/Hubert-Rybak/bmw-apps/pull/2",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "justg20_m340i_track",
+      "title": "M340i 赛道仪表",
+      "version": "0.19.1201",
+      "upstreamVersion": "0.19.12",
+      "upstreamPullRequest": "https://github.com/JustG20/g20-sport-plus-cluster/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "cluster_centre",
+      "title": "仪表中央显示",
+      "version": "0.6.201",
+      "upstreamVersion": "0.6.2",
+      "upstreamPullRequest": "https://github.com/ka9187/Idrive7-Mario-cluster/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "cluster_info",
+      "title": "仪表信息",
+      "version": "1.5.101",
+      "upstreamVersion": "1.5.1",
+      "upstreamPullRequest": "https://github.com/ka9187/Idrive7-Mario-cluster/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "cluster_layouts",
+      "title": "仪表布局",
+      "version": "0.13.1",
+      "upstreamVersion": "0.13.0",
+      "upstreamPullRequest": "https://github.com/ka9187/Idrive7-Mario-cluster/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "amn_sideview",
+      "title": "侧向视图",
+      "version": "0.5.401",
+      "upstreamVersion": "0.5.4",
+      "upstreamPullRequest": "https://github.com/M850i-amn/idrive7-apps/pull/3",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "mdev_homeassistant",
+      "title": "Home Assistant 车机面板",
+      "version": "0.1.1",
+      "upstreamVersion": "0.1.0",
+      "upstreamPullRequest": "https://github.com/markoni1408/mgu-homeassistant/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "onur_bmw_id_cockpit_tube",
+      "title": "CockpitTube",
+      "version": "0.3.901",
+      "upstreamVersion": "0.3.9",
+      "upstreamPullRequest": "https://github.com/onurciner/bmw-id-cockpit-tube/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "roi_news",
+      "title": "新闻摘要",
+      "version": "1.0.501",
+      "upstreamVersion": "1.0.5",
+      "upstreamPullRequest": "https://github.com/onurciner/roi-mgu-news/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "custom_logo",
+      "title": "仪表自定义标志",
+      "version": "0.2.101",
+      "upstreamVersion": "0.2.1",
+      "upstreamPullRequest": "https://github.com/ovcearsasha-svg/custom-logo/pull/2",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "p96_datalog",
+      "title": "Paget96 数据记录",
+      "version": "1.3.2301",
+      "upstreamVersion": "1.3.23",
+      "upstreamPullRequest": "https://github.com/Paget96/Paget96-Garage/pull/2",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "p96_health",
+      "title": "Paget96 车辆健康",
+      "version": "1.3.2401",
+      "upstreamVersion": "1.3.24",
+      "upstreamPullRequest": "https://github.com/Paget96/Paget96-Garage/pull/2",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "p96_standby",
+      "title": "Paget96 待机显示",
+      "version": "1.1.3301",
+      "upstreamVersion": "1.1.33",
+      "upstreamPullRequest": "https://github.com/Paget96/Paget96-Garage/pull/2",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "pps_drag",
+      "title": "Proven 加速计时",
+      "version": "1.0.201",
+      "upstreamVersion": "1.0.2",
+      "upstreamPullRequest": "https://github.com/Provenperformancesolutions/proven-apps/pull/1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "pps_gauges",
+      "title": "Proven 实时仪表",
+      "version": "1.1.201",
+      "upstreamVersion": "1.1.2",
+      "upstreamPullRequest": "https://github.com/Provenperformancesolutions/proven-apps/pull/1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "pps_warmup",
+      "title": "Proven 暖机助手",
+      "version": "1.3.201",
+      "upstreamVersion": "1.3.2",
+      "upstreamPullRequest": "https://github.com/Provenperformancesolutions/proven-apps/pull/1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ]
+    },
+    {
+      "id": "drive_mode",
+      "title": "驾驶模式显示",
+      "version": "0.1.101",
+      "upstreamVersion": "0.1.1",
+      "upstreamPullRequest": "https://github.com/romeoatoyandeveloper/sakura-cluster/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "idrive7_dpf_app",
+      "title": "颗粒捕集器监测",
+      "version": "0.1.1601",
+      "upstreamVersion": "0.1.16",
+      "upstreamPullRequest": "https://github.com/sas46/idrive7_dpf_app/pull/2",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "swc_cluster",
+      "title": "SWC 仪表",
+      "version": "0.7.101",
+      "upstreamVersion": "0.7.1",
+      "upstreamPullRequest": "https://github.com/StepwiseCord804/Idrive_7_new_apps/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "swc_flex",
+      "title": "SWC 燃料数据",
+      "version": "0.11.201",
+      "upstreamVersion": "0.11.2",
+      "upstreamPullRequest": "https://github.com/StepwiseCord804/Idrive_7_new_apps/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "swc_karaoke",
+      "title": "驻车卡拉 OK",
+      "version": "0.2.1",
+      "upstreamVersion": "0.2.0",
+      "upstreamPullRequest": "https://github.com/StepwiseCord804/Idrive_7_new_apps/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "swc_tasks",
+      "title": "车机任务管理器",
+      "version": "0.1.1",
+      "upstreamVersion": "0.1.0",
+      "upstreamPullRequest": "https://github.com/StepwiseCord804/Idrive_7_new_apps/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "getproger_eq_config",
+      "title": "音频均衡器",
+      "version": "0.0.501",
+      "upstreamVersion": "0.0.5",
+      "upstreamPullRequest": "https://github.com/timokhin/id7-eq-config/pull/1",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "woodr_ambient",
+      "title": "Woody 氛围灯工作室",
+      "version": "0.1.701",
+      "upstreamVersion": "0.1.7",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/3",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "woodr_launch",
+      "title": "Woody 起步数据",
+      "version": "0.7.101",
+      "upstreamVersion": "0.7.1",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/3",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "woodr_link",
+      "title": "Woody Link",
+      "version": "0.2.1",
+      "upstreamVersion": "0.2.0",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/3",
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "woodr_hud",
+      "title": "Woody 抬头显示",
+      "version": "0.9.701",
+      "upstreamVersion": "0.9.7",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/3",
+      "mguHmi": [
+        "ID7"
+      ]
+    }
+  ],
+  "upstreamPullRequests": [
+    {
+      "repo": "ahmad-abuzeineh/x5-mgu-companion",
+      "url": "https://github.com/ahmad-abuzeineh/x5-mgu-companion/pull/1",
+      "head": "664ab6498cd5067e3ed60854ff156f224d94c9a8",
+      "base": "026b6119760a4f80b02bd5944d8421a7c9ed70f6",
+      "apps": [
+        "x5_drive",
+        "x5_cluster_themes"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "arefahmad/idrive7-apps",
+      "url": "https://github.com/arefahmad/idrive7-apps/pull/6",
+      "head": "12e78ccff1905d961488773fea4016cb3858434d",
+      "base": "213169f4ea953608aa38c69ac5060bd4ffbe7a10",
+      "apps": [
+        "aref_drivelog",
+        "aref_faultwatch",
+        "aref_misfire"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "c3ms3n/ix3",
+      "url": "https://github.com/c3ms3n/ix3/pull/1",
+      "head": "e66c1719b892edfcd57faf727f0d739cbe22c849",
+      "base": "810dc69de953d7c9137ce17757b0dc9265fd0746",
+      "apps": [
+        "ix3_themes"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "chriskilagmail/bmw-weather-idrive7",
+      "url": "https://github.com/chriskilagmail/bmw-weather-idrive7/pull/1",
+      "head": "7fc9258cf0fcce749a8429ffbc6fb6a3e42d45d4",
+      "base": "01155f47c66af5a4f502006b6d0686ceac141eff",
+      "apps": [
+        "weather_bmw"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "Cloudys111/CLSTR",
+      "url": "https://github.com/Cloudys111/CLSTR/pull/1",
+      "head": "36a9b1c8670ea0562cd2952dad5a8dfe75e09fd6",
+      "base": "c613fb7d06d093147a34ab7462f13cd96fb2b0d2",
+      "apps": [
+        "kurdbimmer_themes"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "Freeway6/BMWeDriveApps",
+      "url": "https://github.com/Freeway6/BMWeDriveApps/pull/1",
+      "head": "442b7a9d8ec510c802c777bc7d2872c9c3784b31",
+      "base": "f6489f19afcc2ba27ee44b3269419d4a3bd42dd8",
+      "apps": [
+        "i4ev_charge",
+        "i4ev_coach",
+        "i4ev_precond",
+        "i4ev_regen"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "glnulled/bmw-apps",
+      "url": "https://github.com/glnulled/bmw-apps/pull/2",
+      "head": "28adb448f5d887b210c85a9695b0d6a0c923a230",
+      "base": "9253565546a44697c6a1ef2550116cf9695ef651",
+      "apps": [
+        "glnulled_customizer"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "Hubert-Rybak/bmw-apps",
+      "url": "https://github.com/Hubert-Rybak/bmw-apps/pull/2",
+      "head": "8e4b8b31b606b3fc9b395fa8acbe98b7aa06ba99",
+      "base": "9ad296aa513712035ac2b979a16bce8dbea9df78",
+      "apps": [
+        "hr_diesel"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "JustG20/g20-sport-plus-cluster",
+      "url": "https://github.com/JustG20/g20-sport-plus-cluster/pull/1",
+      "head": "516487b5462d5c08268fcbb26c4557fa3af33d5f",
+      "base": "9780750ebc6d00c880088fbac34e52395b4c286c",
+      "apps": [
+        "justg20_m340i_track"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "ka9187/Idrive7-Mario-cluster",
+      "url": "https://github.com/ka9187/Idrive7-Mario-cluster/pull/1",
+      "head": "51dfda531a10bf555b9b85831cb2a1532f945922",
+      "base": "0273720d95271cd42b8efc642fa51a16d61c2dae",
+      "apps": [
+        "cluster_centre",
+        "cluster_info",
+        "cluster_layouts"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "M850i-amn/idrive7-apps",
+      "url": "https://github.com/M850i-amn/idrive7-apps/pull/3",
+      "head": "9273507774b2a34ec03b97e8c6811385d7d485f5",
+      "base": "0dfa583151e0c59ba8d2a8d9272a1d8685b66d2a",
+      "apps": [
+        "amn_sideview"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "markoni1408/mgu-homeassistant",
+      "url": "https://github.com/markoni1408/mgu-homeassistant/pull/1",
+      "head": "0e470cf0371aec8b9866fcb656074c2fd3444013",
+      "base": "49f3c93ce844626f0548e371a1cc36aaf79b3dfe",
+      "apps": [
+        "mdev_homeassistant"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "onurciner/bmw-id-cockpit-tube",
+      "url": "https://github.com/onurciner/bmw-id-cockpit-tube/pull/1",
+      "head": "4a420d936f9f0bb9d3a4c92478e07250d2ca87af",
+      "base": "3e4aab88528eb2711b054dfa56ec00bc9cc56c3a",
+      "apps": [
+        "onur_bmw_id_cockpit_tube"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "onurciner/roi-mgu-news",
+      "url": "https://github.com/onurciner/roi-mgu-news/pull/1",
+      "head": "ea00bb252c719bc1f8a03cc9ed30ef6f691485cf",
+      "base": "495f1ad4a1fd3d24efa2a25cf9c665fef94a03fd",
+      "apps": [
+        "roi_news"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "ovcearsasha-svg/custom-logo",
+      "url": "https://github.com/ovcearsasha-svg/custom-logo/pull/2",
+      "head": "3e9ceb553f3f993ef8d39d4db443a57de97f7817",
+      "base": "1fb19f3060f8a116b95934e0c25f7cd2b02cc9b2",
+      "apps": [
+        "custom_logo"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "Paget96/Paget96-Garage",
+      "url": "https://github.com/Paget96/Paget96-Garage/pull/2",
+      "head": "47fe0d77fc57576c5b168f66cec254ddfce2ce85",
+      "base": "2f9d99cda4a1632d2f4302d6d8e09d5902842da1",
+      "apps": [
+        "p96_datalog",
+        "p96_health",
+        "p96_standby"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "Provenperformancesolutions/proven-apps",
+      "url": "https://github.com/Provenperformancesolutions/proven-apps/pull/1",
+      "head": "46a90e850cf805ad9e0a1da226d2217fa1018911",
+      "base": "0241dca0f8c1d7dd7f38fb97a04c1b924ae1fa12",
+      "apps": [
+        "pps_drag",
+        "pps_gauges",
+        "pps_warmup"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "romeoatoyandeveloper/sakura-cluster",
+      "url": "https://github.com/romeoatoyandeveloper/sakura-cluster/pull/1",
+      "head": "d4633d43f1eac90e71bfcb65a96a332ef41f2322",
+      "base": "769fa09870f6951dafca00703d9f18a0f75d67ec",
+      "apps": [
+        "drive_mode"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "sas46/idrive7_dpf_app",
+      "url": "https://github.com/sas46/idrive7_dpf_app/pull/2",
+      "head": "8076a8d0b3dca5eb43be87d9bd6a889b9a18ea5b",
+      "base": "5a4dac0f382a3610f73e5b6929cb66253961f9c0",
+      "apps": [
+        "idrive7_dpf_app"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "StepwiseCord804/Idrive_7_new_apps",
+      "url": "https://github.com/StepwiseCord804/Idrive_7_new_apps/pull/1",
+      "head": "9878319679a42cd1098f0cac08a7c4ad0eab6ffe",
+      "base": "04024f316c05f9dfd0638b7a92220b6005fbe8fa",
+      "apps": [
+        "swc_cluster",
+        "swc_flex",
+        "swc_karaoke",
+        "swc_tasks"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "timokhin/id7-eq-config",
+      "url": "https://github.com/timokhin/id7-eq-config/pull/1",
+      "head": "430a1bbdaca903c6fa111d83ac7cd8e31a0db896",
+      "base": "90793c8287056c4352885d04d9d1744230f87a26",
+      "apps": [
+        "getproger_eq_config"
+      ],
+      "state": "open"
+    },
+    {
+      "repo": "WoodyCode23/woody-apps",
+      "url": "https://github.com/WoodyCode23/woody-apps/pull/3",
+      "head": "13f2ed5bb13c9445f2d79f3506942baddd57f4b0",
+      "base": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "apps": [
+        "woodr_ambient",
+        "woodr_launch",
+        "woodr_link",
+        "woodr_hud"
+      ],
+      "state": "open"
+    }
+  ],
+  "newDependencies": [
+    "amn-sideview-cam",
+    "glnulled-cluster-slot",
+    "woodr-link"
+  ],
+  "updatedDependencies": [
+    "p96-renderd"
+  ],
+  "counts": {
+    "app": 200,
+    "tool": 57
+  },
+  "validation": "Desktop builds. Node 8 syntax, package entry point, dependency graph and catalog parser checked. In-vehicle validation pending.",
+  "anonymousFilesVerified": 106
+}
