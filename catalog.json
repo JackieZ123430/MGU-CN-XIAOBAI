@@ -5133,6 +5133,1497 @@
       "source": "https://github.com/NamelsMissing/mgu-apps-beta",
       "sourceCommit": "a5d283e7fdce280568323daf4d2b7301d5ae8323",
       "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip"
+    },
+    {
+      "id": "car_profile",
+      "title": "车辆参数配置",
+      "description": "统一整理转速红线、换挡提示、暖机阈值及单位等仪表参数。",
+      "kind": "app",
+      "version": "1.17.701",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/akakingj/myapp-id7",
+      "sourceCommit": "0a1c321ffb7ad7f739109f2d67f0fca8939fad38",
+      "upstreamVersion": "1.17.7",
+      "author": "akakingj / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "car_profile@1.17.701.tgz",
+        "size": 1332234,
+        "sha256": "28724e84cdc45902cd88f95384245ba59f2443398518625db8db3f8c46c36fc0",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/car_profile%401.17.701.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/car_profile.png",
+      "iconSha256": "2bf1c4c8d6487515f33ae6b974f271096583455f2e78e5b21c2667e5bd3c203e",
+      "upstreamPullRequest": "https://github.com/akakingj/myapp-id7/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-akakingj--myapp-id7.zip"
+    },
+    {
+      "id": "mgu_storage",
+      "title": "车机存储管理",
+      "description": "查看各文件系统的可用容量、内存和应用占用。",
+      "kind": "app",
+      "version": "1.4.2301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/akakingj/myapp-id7",
+      "sourceCommit": "0a1c321ffb7ad7f739109f2d67f0fca8939fad38",
+      "upstreamVersion": "1.4.23",
+      "author": "akakingj / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "mgu_storage@1.4.2301.tgz",
+        "size": 1316975,
+        "sha256": "0d7743e8cd7992d2ab72988e34590589254c26a138c28e734314300aaeb98cea",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/mgu_storage%401.4.2301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/mgu_storage.png",
+      "iconSha256": "2f8aa22c56824e3a8b03068169722ddaf7a6e1bc03ffe2d33946c28d2f6eab25",
+      "upstreamPullRequest": "https://github.com/akakingj/myapp-id7/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-akakingj--myapp-id7.zip"
+    },
+    {
+      "id": "aar_cluster_themes",
+      "title": "AAR 仪表主题",
+      "description": "提供 Curved、Apex 等布局，配色跟随驾驶模式。",
+      "kind": "app",
+      "version": "1.3.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/alexarghir98/AAR",
+      "sourceCommit": "4c7fa7c3fad5983b5266f55e492b845f96d8ca51",
+      "upstreamVersion": "1.3.0",
+      "author": "alexarghir98 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "aar_cluster_themes@1.3.1.tgz",
+        "size": 3339769,
+        "sha256": "0696042133f01c182953545e058c15a14b5995bf542f3b11b5301c261b00ec51",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/aar_cluster_themes%401.3.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/aar_cluster_themes.png",
+      "iconSha256": "9ffa4858a28dff574f2e33a4e9e34435a62332d9f6acfd32c147484319cc1a7d",
+      "upstreamPullRequest": "https://github.com/alexarghir98/AAR/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-alexarghir98--aar.zip"
+    },
+    {
+      "id": "alexp50_store_update_reader",
+      "title": "商店更新记录",
+      "description": "汇总已配置软件源的更新，在车机查看版本历史。",
+      "kind": "app",
+      "version": "0.1.201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/alexp50/bmw-apps",
+      "sourceCommit": "7c0f28517d3b5d98800b31395478e9079797ceef",
+      "upstreamVersion": "0.1.2",
+      "author": "alexp50 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "alexp50_store_update_reader@0.1.201.tgz",
+        "size": 866943,
+        "sha256": "7d943afd2e93d87886ad402c2e2c69296b1fc3746861c34877238f13c7889d7a",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/alexp50_store_update_reader%400.1.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/alexp50_store_update_reader.png",
+      "iconSha256": "8153b87dc657522d30b280edbc9646c5ac22f9476da6ff18ba3bcce719b96c9c",
+      "upstreamPullRequest": "https://github.com/alexp50/bmw-apps/pull/6",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-alexp50--bmw-apps.zip"
+    },
+    {
+      "id": "alvis_ethanol",
+      "title": "乙醇含量监测",
+      "description": "读取燃油乙醇比例，显示目标区间、趋势和最值。",
+      "kind": "app",
+      "version": "0.3.201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/Alvis1337/mgu-ethanol",
+      "sourceCommit": "688f3f8832c3af6e9230a0453a319b710e33e4a2",
+      "upstreamVersion": "0.3.2",
+      "author": "Alvis1337 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "alvis_ethanol@0.3.201.tgz",
+        "size": 1012235,
+        "sha256": "7ba10b471fa21abf63e24eb3abee9007bcc5bebd089720fdea039ad1379c6d2d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/alvis_ethanol%400.3.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/alvis_ethanol.png",
+      "iconSha256": "95939a32f6958349bc09475528a949003e8cac00f12aa482448dea4cdb2e84e6",
+      "upstreamPullRequest": "https://github.com/Alvis1337/mgu-ethanol/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-alvis1337--mgu-ethanol.zip"
+    },
+    {
+      "id": "mystrip_climate",
+      "version": "0.2.201",
+      "upstreamVersion": "0.2.2",
+      "source": "https://github.com/CarlMeehanIE/climate-strip",
+      "sourceCommit": "50f332f39f3ada39f4461462d502d6d5e8fe83e0",
+      "language": "zh-CN",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "Climate Strip",
+      "description": "显示并调节驾驶席、副驾驶席和方向盘的加热等级。",
+      "requires": {},
+      "author": "CarlMeehanIE / 汉化 小白科技杂物社",
+      "uninstallable": true,
+      "mguHmi": [
+        "ID8"
+      ],
+      "build": "unit",
+      "artifact": {
+        "name": "mystrip_climate@0.2.201.tgz",
+        "size": 20966,
+        "sha256": "0321f1cd42fc0b93f3bad8e9014c64108a0df11068496e26cd98d69957a061f3",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/mystrip_climate%400.2.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/mystrip_climate.png",
+      "iconSha256": "7dc98733c9a434bb988e7350916f7b7385428709c68fa1ad79608cf1e350b880",
+      "upstreamPullRequest": "https://github.com/CarlMeehanIE/climate-strip/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-carlmeehanie--climate-strip.zip"
+    },
+    {
+      "id": "cluster_metrics",
+      "title": "Cluster+ 仪表覆盖层",
+      "description": "在原厂仪表和 HUD 上显示效率、动力、挡位和温度。",
+      "kind": "app",
+      "version": "0.9.301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.4.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/chyiz/idrive7-cluster-plus",
+      "sourceCommit": "815652e748e472e41b32e73041aefe2087912622",
+      "upstreamVersion": "0.9.3",
+      "author": "chyiz / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "cluster_metrics@0.9.301.tgz",
+        "size": 3711961,
+        "sha256": "e8e83787edb1ddf6e301decde4d6b40c98fdec3c6bf6a9046904e99315a2225d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/cluster_metrics%400.9.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/cluster_metrics.png",
+      "iconSha256": "fabb58a63910ef3d33af1b69eba09ada86787bad9948639bd79ca19cd6c667fe",
+      "upstreamPullRequest": "https://github.com/chyiz/idrive7-cluster-plus/pull/3",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-chyiz--idrive7-cluster-plus.zip"
+    },
+    {
+      "id": "hybrid_capture",
+      "title": "混动数据记录",
+      "description": "记录插混动力介入、滑行和路线相关的遥测信息。",
+      "kind": "app",
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/chyiz/idrive7-hybrid-capture",
+      "sourceCommit": "6a54d7b4a965dfad56cff5c0a7f653a3517a26c2",
+      "upstreamVersion": "0.1.0",
+      "author": "chyiz / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "hybrid_capture@0.1.1.tgz",
+        "size": 1129024,
+        "sha256": "11c18d2e7f25546e2b83043ebe5ecc2acf4fc2b1e6f03541cde6f811fac63861",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/hybrid_capture%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/hybrid_capture.png",
+      "iconSha256": "6b54eb981a5ecc0e0faddf5c671dd83152eabc0ff8289c67528df457eab013dd",
+      "upstreamPullRequest": "https://github.com/chyiz/idrive7-hybrid-capture/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-chyiz--idrive7-hybrid-capture.zip"
+    },
+    {
+      "id": "clucraft_halflife",
+      "title": "Half-Life 启动器",
+      "description": "驻车运行开源引擎移植，游戏资源由用户自行提供。",
+      "kind": "app",
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "clucraft-halflife": "0.1.0",
+        "mgu-render": "0.6.11"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/clucraft/halflife-idrive",
+      "sourceCommit": "b72bda5851aea975bb5ff047d5f21778b94168fe",
+      "upstreamVersion": "0.1.0",
+      "author": "clucraft / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "clucraft_halflife@0.1.1.tgz",
+        "size": 1066859,
+        "sha256": "c0fe5c86b12e6f7ae9280928d8a60c1570397cb493a48d502e713676760df065",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft_halflife%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft_halflife.png",
+      "iconSha256": "a4bd51503ff6b7c412158e0e21aeb666605e844af7a74adfeca1c68e54f71f7b",
+      "upstreamPullRequest": "https://github.com/clucraft/halflife-idrive/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-clucraft--halflife-idrive.zip"
+    },
+    {
+      "id": "clucraft_jellyfin",
+      "title": "Drivefin",
+      "description": "连接自己的 Jellyfin 服务器，浏览电影和剧集。",
+      "kind": "app",
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "clucraft-jellyfin": "0.1.0",
+        "mgu-render": "0.6.11"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/clucraft/jellyfin-idrive",
+      "sourceCommit": "f594ab61f417698146ca4214bbf6d1bf056ed2d1",
+      "upstreamVersion": "0.1.0",
+      "author": "clucraft / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "clucraft_jellyfin@0.1.1.tgz",
+        "size": 1110036,
+        "sha256": "e3174acda39d59f0d7d0fa894800feda62a25f46b8f8d4d59e79d508c8371c7b",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft_jellyfin%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft_jellyfin.png",
+      "iconSha256": "df977161f3b4702d454c96876078afc1400e7addb83bc3e40014f8b51e65ac8a",
+      "upstreamPullRequest": "https://github.com/clucraft/jellyfin-idrive/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-clucraft--jellyfin-idrive.zip"
+    },
+    {
+      "id": "clucraft_plex",
+      "title": "Drive-In",
+      "description": "连接自己的 Plex 服务器，浏览媒体库和继续播放。",
+      "kind": "app",
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "clucraft-plex": "0.1.0",
+        "mgu-render": "0.6.11"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/clucraft/plex-idrive",
+      "sourceCommit": "ddb5819e4efef1bc9f32e7b2b56e20b88e174044",
+      "upstreamVersion": "0.1.0",
+      "author": "clucraft / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "clucraft_plex@0.1.1.tgz",
+        "size": 1104460,
+        "sha256": "c45e5a09f893b791802d28fc83d6aad6eecf3351ba3879b3e4849252277d5727",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft_plex%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft_plex.png",
+      "iconSha256": "5fff5276e4bc9911e488d9d7a9a67fa0671d61dcf58d34b73135c4c49ca9169f",
+      "upstreamPullRequest": "https://github.com/clucraft/plex-idrive/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-clucraft--plex-idrive.zip"
+    },
+    {
+      "id": "clucraft_swarm",
+      "title": "Swarm Drive",
+      "description": "使用 iDrive 旋钮控制飞船的驻车街机射击游戏。",
+      "kind": "app",
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/clucraft/swarm-idrive",
+      "sourceCommit": "b4ce2af8e5cb8dff28137fda82bf7b0167da92c8",
+      "upstreamVersion": "0.1.0",
+      "author": "clucraft / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "clucraft_swarm@0.1.1.tgz",
+        "size": 1027739,
+        "sha256": "5849062e87fb580886e91d35bedb39a3d1819d62a3eee69869ade7960ea4a9ce",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft_swarm%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft_swarm.png",
+      "iconSha256": "04561ac302e0bbacce486d8ad5a508e09e9a3420415a310b7fef8d67d296cb80",
+      "upstreamPullRequest": "https://github.com/clucraft/swarm-idrive/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-clucraft--swarm-idrive.zip"
+    },
+    {
+      "id": "rtsp_viewer8",
+      "title": "RTSP 摄像头",
+      "description": "浏览自有 RTSP 摄像头的 H.264 视频流。",
+      "kind": "app",
+      "version": "0.1.1301",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "rtsp-viewer": "0.1.21",
+        "mgu-render": "0.6.11",
+        "mgu-uplink": "0.7.0",
+        "iteriodev-tailscale": "1.104.9"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/dapharsyde/iDrive8-RTSP",
+      "sourceCommit": "adea5b458a7918c8211002698cca09db9da3fc9c",
+      "upstreamVersion": "0.1.13",
+      "author": "dapharsyde / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "rtsp_viewer8@0.1.1301.tgz",
+        "size": 919844,
+        "sha256": "26a78035ed0d0305d82a72cc5ae84abb389c2bfa8f3e051b57d82fe29a6e8c84",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/rtsp_viewer8%400.1.1301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/rtsp_viewer.png",
+      "iconSha256": "5fb0e7edd63854c0a6374bc4d8b0726db704231016f6db80e4b7140adefff1d4",
+      "build": "unit",
+      "upstreamPullRequest": "https://github.com/dapharsyde/iDrive8-RTSP/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-dapharsyde--idrive8-rtsp.zip"
+    },
+    {
+      "id": "dorin_mguhome",
+      "title": "MGU 首页小组件入口",
+      "description": "给商店应用提供单独的原厂小组件选择入口。",
+      "kind": "app",
+      "version": "0.2.901",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.11",
+        "dorin-mgu-home": "0.2.9"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/dorindumitras/mgu-widget-app",
+      "sourceCommit": "12cca3301f9ea6963e923ac4ba692ba63495fba6",
+      "upstreamVersion": "0.2.9",
+      "author": "dorindumitras / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "dorin_mguhome@0.2.901.tgz",
+        "size": 860211,
+        "sha256": "55f6b4894ae3f424c9beeafa3947e6e03b86b9d39f1369111aef652e4ac93f10",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/dorin_mguhome%400.2.901.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/dorin_mguhome.png",
+      "iconSha256": "2109ebabb8ec6d66b1536fa69662059cd8a7e9d18e86a6c7c18ad0cea91d5a27",
+      "upstreamPullRequest": "https://github.com/dorindumitras/mgu-widget-app/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-dorindumitras--mgu-widget-app.zip"
+    },
+    {
+      "id": "owner_cluster_control",
+      "title": "Cluster 组件编辑器",
+      "description": "配置仪表中央布局和轮胎、发动机、音乐、地图等组件。",
+      "kind": "app",
+      "version": "0.4.101",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-render": "0.6.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/efzer1337-VP/idrive7-cluster",
+      "sourceCommit": "c6c7de282f29b3ee9bcca69e868f4440503e4c07",
+      "upstreamVersion": "0.4.1",
+      "author": "efzer1337-VP / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "owner_cluster_control@0.4.101.tgz",
+        "size": 1014218,
+        "sha256": "9cdf668f4efeb5eb41e62a8ca015d5668fd9d66b4d8739356e98bd6bdadac38f",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/owner_cluster_control%400.4.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/owner_cluster_control.png",
+      "iconSha256": "2169b9bc9af03498c2815341f9d2bd0dbcf1e613bf142a36c398a2b246e27612",
+      "upstreamPullRequest": "https://github.com/efzer1337-VP/idrive7-cluster/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-efzer1337-vp--idrive7-cluster.zip"
+    },
+    {
+      "id": "glnulled_driver_profiles",
+      "title": "驾驶员配置管理",
+      "description": "查看、新建、重命名和删除原车驾驶员配置。",
+      "kind": "app",
+      "version": "1.0.101",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/glnulled/bmw-apps",
+      "sourceCommit": "9253565546a44697c6a1ef2550116cf9695ef651",
+      "upstreamVersion": "1.0.1",
+      "author": "glnulled / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "glnulled_driver_profiles@1.0.101.tgz",
+        "size": 1018196,
+        "sha256": "ebd9fae7a59a1593174da477fc462b2fa858899c1023e291f06f52fd36760821",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/glnulled_driver_profiles%401.0.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/glnulled_driver_profiles.png",
+      "iconSha256": "c04f315e9430f63316c32061022e943f03c1ab3a964021adcba9257bd1bec70a",
+      "upstreamPullRequest": "https://github.com/glnulled/bmw-apps/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-glnulled--bmw-apps.zip"
+    },
+    {
+      "id": "gotham_cluster",
+      "title": "Gotham 仪表",
+      "description": "蝙蝠侠风格的主题，涵盖车速、转速、燃油和温度。",
+      "kind": "app",
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/GothamMGU/gotham-community",
+      "sourceCommit": "23b99e9e713363b0c9c00275dc5c0b681423f5a8",
+      "upstreamVersion": "0.1.0",
+      "author": "GothamMGU / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "gotham_cluster@0.1.1.tgz",
+        "size": 1428475,
+        "sha256": "2fc18cc221c9de77bb6a540e24329d765aef9e500506a76fc06601b7d566b4be",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/gotham_cluster%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/gotham_cluster.png",
+      "iconSha256": "edd63d5594c7be34d6c0ef8e6241abe11b4039bf16da79a36a68886db007629a",
+      "upstreamPullRequest": "https://github.com/GothamMGU/gotham-community/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-gothammgu--gotham-community.zip"
+    },
+    {
+      "id": "storage",
+      "title": "MGU 资源监视器",
+      "description": "追踪应用 CPU、内存和存储占用历史。",
+      "kind": "app",
+      "version": "1.1.1001",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.17",
+        "mgu-monitor-names": "0.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/jaimeen77-cmyk/apps",
+      "sourceCommit": "ec1e5b8f4de0941f4c12b8fea2fdd06321cbbe42",
+      "upstreamVersion": "1.1.10",
+      "author": "jaimeen77-cmyk / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "storage@1.1.1001.tgz",
+        "size": 848842,
+        "sha256": "127270e9fbd9216b8859ac88aad72977d399b0a31343182e08691812695de6d7",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/storage%401.1.1001.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/storage.png",
+      "iconSha256": "a95975332023d03508dfed3958052fe9de58b5d0c66c04e283f399f65c45c169",
+      "upstreamPullRequest": "https://github.com/jaimeen77-cmyk/apps/pull/180",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-jaimeen77-cmyk--apps.zip"
+    },
+    {
+      "id": "parked_games",
+      "title": "Parked Games",
+      "description": "支持 iDrive 旋钮和触屏的驻车小游戏合集。",
+      "kind": "app",
+      "version": "0.2.401",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.17",
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/jaimeen77-cmyk/apps",
+      "sourceCommit": "ec1e5b8f4de0941f4c12b8fea2fdd06321cbbe42",
+      "upstreamVersion": "0.2.4",
+      "author": "jaimeen77-cmyk / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "parked_games@0.2.401.tgz",
+        "size": 982857,
+        "sha256": "5ae4a005df04b9e968fcdff56feb12acbe1ddb8de44cae7492502db72e67889d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/parked_games%400.2.401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/parked_games.png",
+      "iconSha256": "90aabfce9a071d5c70c289f7ff20fc2a38a761ee26e9b97bb185e397b40fc60e",
+      "upstreamPullRequest": "https://github.com/jaimeen77-cmyk/apps/pull/180",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-jaimeen77-cmyk--apps.zip"
+    },
+    {
+      "id": "custom_hud",
+      "title": "自定义 HUD",
+      "description": "提供不同主题，并显示车速、挡位、增压和油温。",
+      "kind": "app",
+      "version": "0.1.6901",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/james10424/idrive7-custom",
+      "sourceCommit": "33bfa7f2c632822efa5c88a2379a4243c5e1ca35",
+      "upstreamVersion": "0.1.69",
+      "author": "james10424 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "custom_hud@0.1.6901.tgz",
+        "size": 1105013,
+        "sha256": "0bd2379d98afb4a5bba9e1910c63fd8c9db90a7daef26b6c745247535cc3489f",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/custom_hud%400.1.6901.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/custom_hud.png",
+      "iconSha256": "fa424965ae218c2778596a5673a1cecf5556bb3731aba473158b8bf1aac10dd5",
+      "upstreamPullRequest": "https://github.com/james10424/idrive7-custom/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-james10424--idrive7-custom.zip"
+    },
+    {
+      "id": "m240_track_day",
+      "title": "Track Day Mode",
+      "description": "集中显示轮胎、机油、变速箱、进气、增压和燃油等赛道数据。",
+      "kind": "app",
+      "version": "0.6.101",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/juaneteavilan-spec/track-day-mode",
+      "sourceCommit": "ffa4687e4979fbd2151cd621fa51309870191a86",
+      "upstreamVersion": "0.6.1",
+      "author": "juaneteavilan-spec / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "m240_track_day@0.6.101.tgz",
+        "size": 1043360,
+        "sha256": "162c4fd7e952dc78f6efbd877669b9230007e862fed83f1d810c439eab0b492d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/m240_track_day%400.6.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/m240_track_day.png",
+      "iconSha256": "89abd8b860a82ac4a59976425561f07d1d6b6a255effc2cbd26d6504554eec03",
+      "upstreamPullRequest": "https://github.com/juaneteavilan-spec/track-day-mode/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-juaneteavilan-spec--track-day-mode.zip"
+    },
+    {
+      "id": "kxrxh_doodle_jump",
+      "title": "Doodle Jump",
+      "description": "在车机上使用控制器向上跳跃的平台小游戏。",
+      "kind": "app",
+      "version": "0.14.601",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-render": "0.6.26"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/kxrxh/doodle-jump-mgu",
+      "sourceCommit": "2f78c77e2e76272954ab663d943d769b6d5129cd",
+      "upstreamVersion": "0.14.6",
+      "author": "kxrxh / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "kxrxh_doodle_jump@0.14.601.tgz",
+        "size": 893189,
+        "sha256": "e7b896c2fd5cca3b65aeed742977123005b3524dc9304f34f76c160ad18a28b4",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/kxrxh_doodle_jump%400.14.601.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/kxrxh_doodle_jump.png",
+      "iconSha256": "0524193555ae1fda1675962ba0724efb1d289422bf4a2dd6c02fd4bdbf6fc98f",
+      "upstreamPullRequest": "https://github.com/kxrxh/doodle-jump-mgu/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-kxrxh--doodle-jump-mgu.zip"
+    },
+    {
+      "id": "manuk_retro_cluster",
+      "title": "Retro Cluster",
+      "description": "复古仪表，原版提供俄语和英语界面及单位选项。",
+      "kind": "app",
+      "version": "0.3.401",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/m1abramyan/m1cluster",
+      "sourceCommit": "18f935a5427ef6754304b934a6a3b92f6374413f",
+      "upstreamVersion": "0.3.4",
+      "author": "m1abramyan / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "manuk_retro_cluster@0.3.401.tgz",
+        "size": 1147934,
+        "sha256": "817a72da5186c7bdb5458b1a82a447ac2f714835a465c3916412385a052a91e6",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/manuk_retro_cluster%400.3.401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/manuk_retro_cluster.png",
+      "iconSha256": "a560c4cb677b2c2e296a3623709cba83dbb1c121bc4eca7bd9a6825849eb593d",
+      "upstreamPullRequest": "https://github.com/m1abramyan/m1cluster/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-m1abramyan--m1cluster.zip"
+    },
+    {
+      "id": "amn_hudlyrics",
+      "title": "CarPlay HUD 歌词",
+      "description": "在 HUD 和仪表显示正在播放的 CarPlay 歌曲歌词。",
+      "kind": "app",
+      "version": "0.7.201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/M850i-amn/idrive7-apps",
+      "sourceCommit": "0dfa583151e0c59ba8d2a8d9272a1d8685b66d2a",
+      "upstreamVersion": "0.7.2",
+      "author": "M850i-amn / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "amn_hudlyrics@0.7.201.tgz",
+        "size": 1170192,
+        "sha256": "1410eb90ba2977670598523566b9291c50b9fdad988447dbc33a085fc67e290d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/amn_hudlyrics%400.7.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/amn_hudlyrics.png",
+      "iconSha256": "c7697b120ec7db0e9e152bca1079289b8160d660c328bf425757fe7fd1dfeee3",
+      "upstreamPullRequest": "https://github.com/M850i-amn/idrive7-apps/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-m850i-amn--idrive7-apps.zip"
+    },
+    {
+      "id": "amn_iptv",
+      "title": "IPTV 播放器",
+      "description": "浏览自己有权使用的 IPTV 账号中的直播、电影或剧集。",
+      "kind": "app",
+      "version": "0.4.201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "amn-iptv": "0.3.7",
+        "mgu-render": "0.6.11"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/M850i-amn/idrive7-apps",
+      "sourceCommit": "0dfa583151e0c59ba8d2a8d9272a1d8685b66d2a",
+      "upstreamVersion": "0.4.2",
+      "author": "M850i-amn / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "amn_iptv@0.4.201.tgz",
+        "size": 1154122,
+        "sha256": "c1edda57578b6b24896c5dd6375cca2928b1669f2e451af03be6023d68ded09e",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/amn_iptv%400.4.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/amn_iptv.png",
+      "iconSha256": "3300ea0ace23e9677675a03daae77fa65397a55f6b6ae470483a4591f7824e00",
+      "upstreamPullRequest": "https://github.com/M850i-amn/idrive7-apps/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-m850i-amn--idrive7-apps.zip"
+    },
+    {
+      "id": "anh_dai_dien",
+      "title": "MGU Studio",
+      "description": "自定义车机中的车辆图片和启动显示资源。",
+      "kind": "app",
+      "version": "1.0.301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "anh-dai-dien": "1.0.3",
+        "bimmer-drive": "1.0.3",
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/marilykinson-glitch/bimmer-drive",
+      "sourceCommit": "3990f63bee2bc6a98563cdaf8f231cd39012d16f",
+      "upstreamVersion": "1.0.3",
+      "author": "marilykinson-glitch / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "anh_dai_dien@1.0.301.tgz",
+        "size": 967408,
+        "sha256": "77efd9ca41c70d3db7ac8d5e136577a67b7db96a01d4fe94e9be3255e55f1e91",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/anh_dai_dien%401.0.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/anh_dai_dien.png",
+      "iconSha256": "97169191056a3e9f0e20934594aa76f5e50c94ac3be75f3d088e785c1186459d",
+      "upstreamPullRequest": "https://github.com/marilykinson-glitch/bimmer-drive/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-marilykinson-glitch--bimmer-drive.zip"
+    },
+    {
+      "id": "p96_hud",
+      "title": "Paget96 HUD",
+      "description": "显示挡位、转速、换挡点及自选车辆读数。",
+      "kind": "app",
+      "version": "0.1.701",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "p96-renderd": "0.2.2",
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "bc2af0bb20b528ddc316672a5aa11c9c4346c10e",
+      "upstreamVersion": "0.1.7",
+      "author": "Paget96 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "p96_hud@0.1.701.tgz",
+        "size": 1137820,
+        "sha256": "4f40bebad7c37089edf55bb1c5b733891a561b6827c533cb4ed18f309b33ced6",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/p96_hud%400.1.701.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/p96_hud.png",
+      "iconSha256": "26c9c7fa243a1e4f20ba23d5d6a91224cd28c4412f538e3b0158be53bab31702",
+      "upstreamPullRequest": "https://github.com/Paget96/Paget96-Garage/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-paget96--paget96-garage.zip"
+    },
+    {
+      "id": "p96_electric",
+      "title": "Paget96 电驱数据",
+      "description": "查看高压电池、估算电动续航和能耗。",
+      "kind": "app",
+      "version": "0.1.301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "p96-renderd": "0.2.2",
+        "idrive7-renderd": "2.1.18"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "bc2af0bb20b528ddc316672a5aa11c9c4346c10e",
+      "upstreamVersion": "0.1.3",
+      "author": "Paget96 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "p96_electric@0.1.301.tgz",
+        "size": 1146031,
+        "sha256": "899262d7cfd9203e8d8760cb15a9b9966a00081d796d145c86f4f44c2db31932",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/p96_electric%400.1.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/p96_electric.png",
+      "iconSha256": "c0cfa5969b1c9495ed59b92b8f98a93f59ef6b81bcbd51f77446dcc8aeb8e3d2",
+      "upstreamPullRequest": "https://github.com/Paget96/Paget96-Garage/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-paget96--paget96-garage.zip"
+    },
+    {
+      "id": "p96_lights",
+      "title": "Paget96 灯光面板",
+      "description": "配置氛围灯配色和驻车灯光场景。",
+      "kind": "app",
+      "version": "0.6.2501",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "p96-renderd": "0.2.2",
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "bc2af0bb20b528ddc316672a5aa11c9c4346c10e",
+      "upstreamVersion": "0.6.25",
+      "author": "Paget96 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "p96_lights@0.6.2501.tgz",
+        "size": 1167898,
+        "sha256": "a7b9e9ea9bb5e3904ae89fedc2440bdaec1ac63f934dcd76ce76b90a6c93e9ad",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/p96_lights%400.6.2501.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/p96_lights.png",
+      "iconSha256": "fc1f6820201af11481d7800945ef395dc3f8431f1176ce885ef3ff74a0965c0f",
+      "upstreamPullRequest": "https://github.com/Paget96/Paget96-Garage/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-paget96--paget96-garage.zip"
+    },
+    {
+      "id": "samagotia_clusters",
+      "title": "Samagotia 仪表主题",
+      "description": "提供 F8X 等主题，并包含驻车预览。",
+      "kind": "app",
+      "version": "0.16.901",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.3"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/samagotia/idrive7",
+      "sourceCommit": "effcb874a6d51312be7c6b8553660ad3538627e1",
+      "upstreamVersion": "0.16.9",
+      "author": "samagotia / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "samagotia_clusters@0.16.901.tgz",
+        "size": 5706389,
+        "sha256": "0116a8eb5c62f33f6d3dcfe15046a44c72ed9a6a149dbd244a8872a0314828dc",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/samagotia_clusters%400.16.901.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/samagotia_clusters.png",
+      "iconSha256": "2421cc7d6a8c223fd5c2e858de267f099b131a4cce2a19a205f342fc00766731",
+      "upstreamPullRequest": "https://github.com/samagotia/idrive7/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-samagotia--idrive7.zip"
+    },
+    {
+      "id": "shez_cluster_themes",
+      "title": "Shez 仪表主题",
+      "description": "提供 GT3、Apex、M 风格和简约等布局。",
+      "kind": "app",
+      "version": "0.1.301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.9"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/shezj/bmw-cluter-themes",
+      "sourceCommit": "a891dcc4cb5c68b66cd8c1f2eee10ac1b7ded5ed",
+      "upstreamVersion": "0.1.3",
+      "author": "shezj / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "shez_cluster_themes@0.1.301.tgz",
+        "size": 3374805,
+        "sha256": "f8870aa903c3e0fa0a1af5a01cd0b7ce4e22d8f9c34a2a24b8b7d9ba06c679fd",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/shez_cluster_themes%400.1.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/shez_cluster_themes.png",
+      "iconSha256": "c9979f5799b3a980a546e5082fb83ea7a00552fdcbd4ae8053f240a8858a79a4",
+      "upstreamPullRequest": "https://github.com/shezj/bmw-cluter-themes/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-shezj--bmw-cluter-themes.zip"
+    },
+    {
+      "id": "penky_g20",
+      "title": "Penky G20",
+      "description": "在线纸牌游戏客户端。",
+      "kind": "app",
+      "version": "0.1.101",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/solefir-org/penky_g20-mgu",
+      "sourceCommit": "223c34f8bc7f00408521b938da8f0f5d57580063",
+      "upstreamVersion": "0.1.1",
+      "author": "solefir-org / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "penky_g20@0.1.101.tgz",
+        "size": 940343,
+        "sha256": "0539226ef74b6b157dab9602fa05928a0c821fc03b17730a4d145fe462bb7b9d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/penky_g20%400.1.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/penky_g20.png",
+      "iconSha256": "ae3ed1fc5346d79c8321da17c6fcdd4c071fc4ec14b6e709d6900ec8619b46d0",
+      "upstreamPullRequest": "https://github.com/solefir-org/penky_g20-mgu/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-solefir-org--penky_g20-mgu.zip"
+    },
+    {
+      "id": "gs_ambient",
+      "title": "氛围灯调色盘",
+      "description": "用色轮管理上下两区氛围灯、亮度和收藏颜色。",
+      "kind": "app",
+      "version": "0.1.1001",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/T3RRORTOAST/ambient-colorwheel",
+      "sourceCommit": "48f023716f3deea6aacf6346e9f800f9b09d6f17",
+      "upstreamVersion": "0.1.10",
+      "author": "T3RRORTOAST / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "gs_ambient@0.1.1001.tgz",
+        "size": 932455,
+        "sha256": "81ae0416a79a5aa8018e1005c9bc673f7e622c308aa4503da1654a06b522150d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/gs_ambient%400.1.1001.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/gs_ambient.png",
+      "iconSha256": "331e5edcfebae023bad50a180df528f4e5061b342c8e633fb6fd3e7106ee6dfb",
+      "upstreamPullRequest": "https://github.com/T3RRORTOAST/ambient-colorwheel/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-t3rrortoast--ambient-colorwheel.zip"
+    },
+    {
+      "id": "g21_airplay",
+      "version": "0.1.13301",
+      "upstreamVersion": "0.1.133",
+      "source": "https://github.com/thexozzz/idrive7-apps",
+      "sourceCommit": "c05e0b8879e0be63eb1f97d9e85fdd1cd081199b",
+      "language": "zh-CN",
+      "translation": "小白科技杂物社",
+      "kind": "app",
+      "title": "G21 AirPlay 与投屏",
+      "description": "支持 AirPlay、Miracast、远程桌面和 VNC 等显示入口。",
+      "requires": {
+        "g21-airplay-open": "0.1.52",
+        "cluster-render": "0.5.4",
+        "jap-ridetube-d": "0.3.9"
+      },
+      "author": "thexozzz / 汉化 小白科技杂物社",
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "build": "unit",
+      "artifact": {
+        "name": "g21_airplay@0.1.13301.tgz",
+        "size": 1195091,
+        "sha256": "f880a116985c514eeb474f2a55c93862a7ebe9cc125cba0736f67234560c0d09",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/g21_airplay%400.1.13301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/g21_airplay.png",
+      "iconSha256": "617eeb921ecb5762fcd7865c771ab29c0ec44c41e3664ee3bc3026fb7c3b2ba1",
+      "upstreamPullRequest": "https://github.com/thexozzz/idrive7-apps/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-thexozzz--idrive7-apps.zip"
+    },
+    {
+      "id": "jap_airplay8",
+      "title": "ID8 AirPlay",
+      "description": "驻车时在中控显示 iPhone 镜像，依赖配套接收组件。",
+      "kind": "app",
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "jap-airplay-d": "0.1.2",
+        "mgu-render": "0.6.11"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/trnaslan/airplay-idrive8",
+      "sourceCommit": "45a7b6ee8b1848a0c925949c885aa4ca04b1d939",
+      "upstreamVersion": "0.1.0",
+      "author": "trnaslan / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "jap_airplay8@0.1.1.tgz",
+        "size": 902548,
+        "sha256": "0eeed920ea6eac496bc991300b6b3500c4018c2fe399afb2da25777e3057d2a2",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/jap_airplay8%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/jap_airplay.png",
+      "iconSha256": "d567af041e84e6406ed167f2895d3a0f18a8432fb4c57bf2b52d297861c33735",
+      "build": "unit",
+      "upstreamPullRequest": "https://github.com/trnaslan/airplay-idrive8/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-trnaslan--airplay-idrive8.zip"
+    },
+    {
+      "id": "woodr_devhud",
+      "title": "Dev HUD",
+      "description": "在 HUD 查看商店安装、网络、电量和后台任务进度。",
+      "kind": "app",
+      "version": "0.1.501",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/WoodyCode23/woody-apps",
+      "sourceCommit": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "upstreamVersion": "0.1.5",
+      "author": "WoodyCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "woodr_devhud@0.1.501.tgz",
+        "size": 1004024,
+        "sha256": "e5a93164eea929d1f1910c4eef4757d9a0b28f6653d0f13aca39a6b5b1862c87",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/woodr_devhud%400.1.501.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/woodr_devhud.png",
+      "iconSha256": "31fbf9a789f173adcd84edb040aba244c31c788b4c25e47db17f4724ffc0c688",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-woodycode23--woody-apps.zip"
+    },
+    {
+      "id": "woodr_inputlab",
+      "title": "输入事件查看器",
+      "description": "实时显示车机接收到的方向盘、拨杆、旋钮等输入事件。",
+      "kind": "app",
+      "version": "0.1.301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/WoodyCode23/woody-apps",
+      "sourceCommit": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "upstreamVersion": "0.1.3",
+      "author": "WoodyCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "woodr_inputlab@0.1.301.tgz",
+        "size": 994267,
+        "sha256": "c04f9bae462696f8a73465a9299e22585f57e3154e87d39f07116cb9c5567c62",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/woodr_inputlab%400.1.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/woodr_inputlab.png",
+      "iconSha256": "2519855f5c8e5d7f2c02d19552daaa6123584041930a3ef051d3308eee610574",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-woodycode23--woody-apps.zip"
+    },
+    {
+      "id": "woodr_warmhud",
+      "title": "暖机 HUD",
+      "description": "在 HUD 依次显示机油、变速箱和轮胎的暖机状态。",
+      "kind": "app",
+      "version": "0.7.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/WoodyCode23/woody-apps",
+      "sourceCommit": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "upstreamVersion": "0.7.0",
+      "author": "WoodyCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "woodr_warmhud@0.7.1.tgz",
+        "size": 1014647,
+        "sha256": "e31f9e73d365f61e8578fb7f2f5690f1c6ef54647d6609b53f8c0a7e710ec145",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/woodr_warmhud%400.7.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/woodr_warmhud.png",
+      "iconSha256": "13cbd83e96be40fb49e50e284740f86d12262b2726f459493c175de0275c43ff",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-woodycode23--woody-apps.zip"
+    },
+    {
+      "id": "woodr_diag",
+      "title": "Woody 只读诊断",
+      "description": "查看车辆控制单元响应、12 V 电池、实时值和保养记录。",
+      "kind": "app",
+      "version": "0.2.201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/WoodyCode23/woody-apps",
+      "sourceCommit": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "upstreamVersion": "0.2.2",
+      "author": "WoodyCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "woodr_diag@0.2.201.tgz",
+        "size": 1006942,
+        "sha256": "8981debe34054794401cd32b5b5c4be7cbe4e002309ee8533ed96948008aea01",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/woodr_diag%400.2.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/woodr_diag.png",
+      "iconSha256": "ed5abc34ee889fb1615017a0926bea09af5c047e5bc4678db3fe73ee485acddb",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-woodycode23--woody-apps.zip"
+    },
+    {
+      "id": "nrp_dash",
+      "title": "NRP 发动机面板",
+      "description": "查看实时发动机读数，适合做只读数据显示的汉化。",
+      "kind": "app",
+      "version": "1.0.101",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/Yaz210g/nrp-idrive-apps",
+      "sourceCommit": "6f9dc9960a3f10a71936fba083abbafe554bfb31",
+      "upstreamVersion": "1.0.1",
+      "author": "Yaz210g / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "nrp_dash@1.0.101.tgz",
+        "size": 1016421,
+        "sha256": "d91e0ac32b2d25b309636f3aad162e4fe29b54dbe7648db04249a4fe5ce4bc27",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/nrp_dash%401.0.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/nrp_dash.png",
+      "iconSha256": "49faf36e089a97b4c35964201e1e5a5beca49efd01d90dffe95fdb4e287b4e5c",
+      "upstreamPullRequest": "https://github.com/Yaz210g/nrp-idrive-apps/pull/1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-yaz210g--nrp-idrive-apps.zip"
+    },
+    {
+      "id": "amn-iptv",
+      "kind": "tool",
+      "version": "0.3.7",
+      "title": "IPTV 媒体服务",
+      "description": "For the app IPTV: the live channels, films and series of your own Xtream Codes IPTV account on the head unit. A channel's MPEG-TS stream is decoded on the GPU into mgu-render's frame file (the app shows it) and played into SmartXbar's CarLife input. Sign in once from the phone (a page on the car Wi-Fi, opened from the app's QR code); the server, user and password are kept on this head unit only (root's, 0600), never in the app or its repository. Its internet goes through mgu-uplink, as uid 13161 only; the player runs as nobody. Based on aurelmarius' TVH Player service and tvh-player (GPL-3.0-or-later).",
+      "source": "https://github.com/M850i-amn/idrive7-apps",
+      "sourceCommit": "0dfa583151e0c59ba8d2a8d9272a1d8685b66d2a",
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "amn-iptv@0.3.7.tgz",
+        "size": 1141185,
+        "sha256": "167682320a572363b136096c3fc432e1e2aaafb0a7f6da1e76e233dd9a2459e6",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/amn-iptv%400.3.7.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-m850i-amn--idrive7-apps.zip"
+    },
+    {
+      "id": "anh-dai-dien",
+      "kind": "tool",
+      "version": "1.0.3",
+      "title": "MGU Studio 辅助组件",
+      "description": "Mở trang web QR cho điện thoại khi mở app MGU Studio trên màn hình xe để đổi hình chiếc xe, màn hình khởi động và ảnh đại diện hồ sơ; tự động ngủ đông (0 MB RAM, 0% CPU, đóng cổng mạng) khi không sử dụng.",
+      "source": "https://github.com/marilykinson-glitch/bimmer-drive",
+      "sourceCommit": "3990f63bee2bc6a98563cdaf8f231cd39012d16f",
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "anh-dai-dien@1.0.3.tgz",
+        "size": 68699,
+        "sha256": "72ff19935fb357d382fafe19fa5b2e62d667e08bd4531ef9af5ee59f9ddd5ebe",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/anh-dai-dien%401.0.3.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-marilykinson-glitch--bimmer-drive.zip"
+    },
+    {
+      "id": "bimmer-drive",
+      "kind": "tool",
+      "version": "1.3.3",
+      "title": "Bimmer Drive 服务",
+      "description": "Dịch vụ gốc hợp nhất cho Camera xi nhan, Camera trước AR dẫn đường, Biển báo tốc độ & cảnh báo camera VietMap HUD (USB/BLE) / KAFAS / Bản đồ BMW (kèm biển --- chuẩn hãng) và Đưa màn giữa lên đồng hồ; đồng thời kích hoạt MGU Studio theo yêu cầu (0 MB RAM khi không mở).",
+      "source": "https://github.com/marilykinson-glitch/bimmer-drive",
+      "sourceCommit": "3990f63bee2bc6a98563cdaf8f231cd39012d16f",
+      "requires": {
+        "mgu-deploy": "0.7.11",
+        "cluster-render": "0.5.10"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "bimmer-drive@1.3.3.tgz",
+        "size": 1392220,
+        "sha256": "70e13e13ff37789cd1f12b6b403cc1771606c512945181a28cfcfe97fe510439",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/bimmer-drive%401.3.3.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-marilykinson-glitch--bimmer-drive.zip"
+    },
+    {
+      "id": "clucraft-halflife",
+      "kind": "tool",
+      "version": "0.1.1",
+      "title": "Half-Life 驻车游戏服务",
+      "description": "For the app Half-Life: runs the game natively on the head unit with the Xash3D FWGS engine, while the app is open and the car is parked. The picture goes to mgu-render's frame file (the app shows it), the sound to SmartXbar's CarLife input. No game data is included: it reads your own copy of Half-Life (the valve folder) from a USB stick and copies none of it to the head unit. Saves go to the stick when it is writable, else to this tool's folder. A USB gamepad (an Xbox One or Series pad on a cable) is read while a game runs. Runs as nobody, never as root, with CPU and memory limits; no internet. Uninstalling removes everything it put on the head unit.",
+      "source": "https://github.com/clucraft/halflife-idrive",
+      "sourceCommit": "b72bda5851aea975bb5ff047d5f21778b94168fe",
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "clucraft-halflife@0.1.1.tgz",
+        "size": 5961285,
+        "sha256": "381e646d69f0f5b272c3e2605df008df6990565717c32fef16f7f6ba6be87ef0",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft-halflife%400.1.1.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-clucraft--halflife-idrive.zip"
+    },
+    {
+      "id": "clucraft-jellyfin",
+      "kind": "tool",
+      "version": "0.1.0",
+      "title": "Drivefin 媒体服务",
+      "description": "For the app Drivefin: the films and series of your own Jellyfin server on the head unit. The server's stream (H.264 with AAC, as HLS) is decoded on the GPU into mgu-render's frame file (the app shows it) and played into SmartXbar's CarLife input. Sign in with Jellyfin's Quick Connect (a code you enter in a Jellyfin you are already signed in to): no password is typed in the car, and this car's token is kept on this head unit only (root's, 0600), never in the app or its repository. Its internet goes through mgu-uplink, as uid 13272 only; the player runs as nobody. Built on amn-iptv's service and tvh-player (GPL-3.0-or-later).",
+      "source": "https://github.com/clucraft/jellyfin-idrive",
+      "sourceCommit": "f594ab61f417698146ca4214bbf6d1bf056ed2d1",
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "clucraft-jellyfin@0.1.0.tgz",
+        "size": 1164067,
+        "sha256": "78e9fcd3724aaa93bea57adb675b9199ac58e2f8dfc6096c48030fe9bb0b5651",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft-jellyfin%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-clucraft--jellyfin-idrive.zip"
+    },
+    {
+      "id": "clucraft-plex",
+      "kind": "tool",
+      "version": "0.1.0",
+      "title": "Drive-In 媒体服务",
+      "description": "For the app Drive-In: the films and series of your own Plex Media Server on the head unit. The server's stream (H.264 with AAC, as HLS) is decoded on the GPU into mgu-render's frame file (the app shows it) and played into SmartXbar's CarLife input. Sign in once with Plex's link code (plex.tv/link on your phone): no password is typed in the car, and the account's token is kept on this head unit only (root's, 0600), never in the app or its repository. Its internet goes through mgu-uplink, as uid 13271 only; the player runs as nobody. Built on amn-iptv's service and tvh-player (GPL-3.0-or-later).",
+      "source": "https://github.com/clucraft/plex-idrive",
+      "sourceCommit": "ddb5819e4efef1bc9f32e7b2b56e20b88e174044",
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "clucraft-plex@0.1.0.tgz",
+        "size": 1154939,
+        "sha256": "fe598bfdfede4b277ce3478427852a8e0d39f315fe238c3cba42cfb597dda13d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/clucraft-plex%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-clucraft--plex-idrive.zip"
+    },
+    {
+      "id": "dorin-mgu-home",
+      "kind": "tool",
+      "title": "MGU 首页小组件服务",
+      "version": "0.2.9",
+      "description": "Maintains separate MGU Store app entries in the BMW Home widget picker. Test release.",
+      "author": "Dorin Dumitras",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "icon": "https://github.com/dorindumitras/mgu-widget-app/releases/download/v0.2.9/mgu-home.png",
+      "iconSha256": "a5b379f36c3513befcc66d789986309089feaad573bde6b8e5d367165b740c6b",
+      "artifact": {
+        "name": "dorin-mgu-home@0.2.9.tgz",
+        "url": "https://github.com/dorindumitras/mgu-widget-app/releases/download/v0.2.9/dorin-mgu-home@0.2.9.tgz",
+        "size": 19277,
+        "sha256": "db72cbdea0e0b3da590b55582ba131ba45c03196ede9ae5f845294806df90242"
+      },
+      "source": "https://github.com/dorindumitras/mgu-widget-app"
+    },
+    {
+      "id": "g21-airplay-open",
+      "kind": "tool",
+      "version": "0.1.52",
+      "title": "G21 投屏接收组件",
+      "description": "Backend AirPlay (UxPlay+avahi) dla THEiPlay — lustro iPhone na MGU.",
+      "source": "https://github.com/thexozzz/idrive7-apps",
+      "sourceCommit": "c05e0b8879e0be63eb1f97d9e85fdd1cd081199b",
+      "requires": {},
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "g21-airplay-open@0.1.52.tgz",
+        "size": 60311036,
+        "sha256": "489fa8c9016ba1a8748a993c2be0c35f16798936b823576f12da621439cf2c99",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/g21-airplay-open%400.1.52.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-thexozzz--idrive7-apps.zip"
+    },
+    {
+      "id": "iteriodev-tailscale",
+      "kind": "tool",
+      "version": "1.104.9",
+      "title": "IterioDev Tailscale 组件",
+      "description": "Remote access to the head unit over your tailnet (Tailscale in userspace networking, through the internet uplink)",
+      "source": "https://github.com/dapharsyde/car-apps",
+      "sourceCommit": "bec90c41c8748285c66dde3012d210f66d2e47e9",
+      "requires": {
+        "mgu-uplink": "0.4.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": {
+        "name": "iteriodev-tailscale@1.104.9.tgz",
+        "size": 7439614,
+        "sha256": "655ce27ab88b3fccda3a207ad9a84bfa7156a3ac40b56dc2a8fa5a502d7b1e5a",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/iteriodev-tailscale%401.104.9.tgz"
+      },
+      "optional": true
+    },
+    {
+      "id": "jap-airplay-d",
+      "kind": "tool",
+      "title": "ID8 AirPlay 接收组件",
+      "description": "AirPlay screen mirroring from an iPhone to the iDrive 8 display: runs h4m4d's AirPlay receiver (airplay-rx, UxPlay's AirPlay library) only while the AirPlay app is open, and opens the car Wi-Fi's firewall for it meanwhile. Video only: the sound stays on Bluetooth to the car.",
+      "version": "0.1.2",
+      "artifact": {
+        "name": "jap-airplay-d@0.1.2.tgz",
+        "size": 3318894,
+        "sha256": "ded5d9065eb0a0fb4c4b2559391418d551072da1e57955ef9a64b2fc816ccd2b",
+        "url": "https://github.com/trnaslan/airplay-idrive8/releases/download/catalog/jap-airplay-d@0.1.2.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID8"
+      ],
+      "source": "https://github.com/trnaslan/airplay-idrive8"
+    },
+    {
+      "id": "mgu-monitor-names",
+      "kind": "tool",
+      "version": "0.1.0",
+      "title": "资源监视器应用名称组件",
+      "description": "Read-only installed app name export for MGU Monitor; no app permission changes",
+      "source": "https://github.com/jaimeen77-cmyk/apps",
+      "sourceCommit": "ec1e5b8f4de0941f4c12b8fea2fdd06321cbbe42",
+      "requires": {
+        "mgu-deploy": "0.7.17"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": {
+        "name": "mgu-monitor-names@0.1.0.tgz",
+        "size": 3348,
+        "sha256": "935171f3c828a4172f3133cf3c643dddd9acca80768e6da7987e3258296c780e",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/mgu-monitor-names%400.1.0.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-2026-12-03/sources-jaimeen77-cmyk--apps.zip"
+    },
+    {
+      "id": "p96-renderd",
+      "kind": "tool",
+      "version": "0.2.2",
+      "title": "Paget96 渲染组件",
+      "description": "The GPU renderer of Paget96 Garage. Needed for every Garage app to work well: full screen, touch on every button, smooth 60 fps. Installed with any Garage app. It runs beside the Store's renderer and idrive7-renderd and takes nothing of theirs (its own socket, layers and touch).",
+      "author": "Danijel Markov (Paget96)",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "mgu-deploy": "0.6.1"
+      },
+      "artifact": {
+        "name": "p96-renderd@0.2.2.tgz",
+        "size": 109965,
+        "sha256": "dd2ca801fa46ddac97c7acdf48e6093f62ad3ffe495d604fe4fada7c6ce493ef",
+        "url": "https://github.com/Paget96/Paget96-Garage/releases/download/catalog/p96-renderd@0.2.2.tgz"
+      },
+      "source": "https://github.com/Paget96/Paget96-Garage"
+    },
+    {
+      "id": "rtsp-viewer",
+      "kind": "tool",
+      "title": "RTSP 摄像头接收组件",
+      "description": "Native RTSP/RTP H.264 receiver using the MGU Intel Media SDK; no FFmpeg dependency.",
+      "version": "0.1.21",
+      "artifact": {
+        "size": 470379,
+        "url": "https://raw.githubusercontent.com/dapharsyde/iDrive8-RTSP/adea5b458a7918c8211002698cca09db9da3fc9c/packages/rtsp-viewer@0.1.21.tgz",
+        "sha256": "c6fdbba2a142a993a3503f09448ede0339b7a81afaf626534ce9c4d47be99c0c",
+        "name": "rtsp-viewer@0.1.21.tgz"
+      },
+      "icon": "https://raw.githubusercontent.com/dapharsyde/iDrive8-RTSP/adea5b458a7918c8211002698cca09db9da3fc9c/packages/rtsp-camera.png",
+      "iconSha256": "288b87c65dd73904800f3b3a3b31ed52e24d659ad11fed8c610532cfd423b9a8",
+      "uninstallable": true,
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "mgu-render": "0.6.11"
+      },
+      "mguNeeds": [
+        "renderer"
+      ],
+      "sha256": "c6fdbba2a142a993a3503f09448ede0339b7a81afaf626534ce9c4d47be99c0c",
+      "source": "https://github.com/dapharsyde/iDrive8-RTSP"
     }
   ]
 }
