@@ -4797,12 +4797,12 @@
       "kind": "app",
       "title": "小白远程支持",
       "description": "用服务人员提供的一次性密码授权本次车机远程支持",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "artifact": {
-        "name": "xiaobai_remote_support@0.1.0.tgz",
-        "url": "packages/xiaobai_remote_support@0.1.0.tgz",
-        "size": 980723,
-        "sha256": "f323913f1d427dba34697eb429a3a6cf8b44796788638daa5a6e46ed4fe82224"
+        "name": "xiaobai_remote_support@0.1.1.tgz",
+        "url": "packages/xiaobai_remote_support@0.1.1.tgz",
+        "size": 982134,
+        "sha256": "61df5b9410c460163aaceb0a08a8be98ba7fec5d931a46aca5f4c3ba36f6b489"
       },
       "uninstallable": true,
       "mguHmi": [
