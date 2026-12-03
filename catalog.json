@@ -4791,6 +4791,26 @@
         "sha256": "e82b77e280ab62e8f5f0b844744569521fd0aa46874462d37c2e0a83a72bdb06",
         "url": "https://raw.githubusercontent.com/istt1899/bmw-kaluga-cameras/fab6a5d5af34af6b815bf84107e06eaedba9b877/marku-kaluga-cameras%400.8.0.tgz"
       }
+    },
+    {
+      "id": "xiaobai_remote_support",
+      "kind": "app",
+      "title": "小白远程支持",
+      "description": "用服务人员提供的一次性密码授权本次车机远程支持",
+      "version": "0.1.0",
+      "artifact": {
+        "name": "xiaobai_remote_support@0.1.0.tgz",
+        "url": "packages/xiaobai_remote_support@0.1.0.tgz",
+        "size": 980723,
+        "sha256": "f323913f1d427dba34697eb429a3a6cf8b44796788638daa5a6e46ed4fe82224"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "xiaobai_remote_support.png",
+      "iconSha256": "ef8f43b36e0b0ab96017d18dde5aa2007c9be719049a127b4e75612940701e0e",
+      "author": "小白科技杂物社"
     }
   ]
 }
