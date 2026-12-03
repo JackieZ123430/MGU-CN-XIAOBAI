@@ -1,0 +1,157 @@
+{
+  "added": [
+    {
+      "id": "remote_start_diagnostics",
+      "title": "远程启动诊断",
+      "version": "0.2.201",
+      "upstreamVersion": "0.2.2",
+      "upstreamPullRequest": "https://github.com/NamelsMissing/mgu-apps-beta/pull/1"
+    },
+    {
+      "id": "mgu_gamesnacks",
+      "title": "驻车小游戏",
+      "version": "0.2.1",
+      "upstreamVersion": "0.2.0",
+      "upstreamPullRequest": "https://github.com/NamelsMissing/mgu-apps-beta/pull/1"
+    },
+    {
+      "id": "blitzer_status",
+      "title": "Blitzer 状态",
+      "version": "0.1.1",
+      "upstreamVersion": "0.1.0",
+      "upstreamPullRequest": "https://github.com/NamelsMissing/mgu-apps-beta/pull/1"
+    },
+    {
+      "id": "vehicle_data",
+      "title": "车辆数据总览",
+      "version": "0.2.1501",
+      "upstreamVersion": "0.2.15",
+      "upstreamPullRequest": "https://github.com/NamelsMissing/mgu-chatgpt-bridge/pull/1"
+    },
+    {
+      "id": "woodr_dashcam",
+      "title": "行车录像",
+      "version": "0.4.401",
+      "upstreamVersion": "0.4.4",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/1"
+    },
+    {
+      "id": "woodr_hass",
+      "title": "智能家居",
+      "version": "0.8.201",
+      "upstreamVersion": "0.8.2",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/1"
+    },
+    {
+      "id": "woodr_screenlab",
+      "title": "屏幕校准工具",
+      "version": "0.2.401",
+      "upstreamVersion": "0.2.4",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/1"
+    },
+    {
+      "id": "woodr_drivelog",
+      "title": "行程数据记录",
+      "version": "0.1.101",
+      "upstreamVersion": "0.1.1",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/1"
+    },
+    {
+      "id": "ak_water_cup",
+      "title": "加速度水杯",
+      "version": "1.3.1801",
+      "upstreamVersion": "1.3.18",
+      "upstreamPullRequest": "https://github.com/akakingj/myapp-id7/pull/1"
+    },
+    {
+      "id": "cmocan_tidal",
+      "title": "TIDAL 音乐",
+      "version": "0.1.401",
+      "upstreamVersion": "0.1.4",
+      "upstreamPullRequest": "https://github.com/cosminmocan/idrive7-tidal/pull/1"
+    }
+  ],
+  "updated": [
+    {
+      "id": "cluster-render",
+      "title": "仪表与 HUD 渲染器",
+      "version": "0.8.21"
+    },
+    {
+      "id": "waze-on-cluster",
+      "title": "Maps on cluster",
+      "version": "0.14.26"
+    },
+    {
+      "id": "idv7lol",
+      "title": "idv7lol 自定义仪表",
+      "version": "0.2.3201"
+    }
+  ],
+  "dependencies": [
+    "cmocan-tidal",
+    "mgu-cluster-net"
+  ],
+  "upstreamPullRequests": [
+    {
+      "repository": "ALMSTRA/idv7lol",
+      "url": "https://github.com/ALMSTRA/idv7lol/pull/23",
+      "head": "3413a6a5c89b973acffff8e7f99cdd1c723a8f6e",
+      "base": "975f8d17a94e39a28e252b94eefaa7a2c864528d",
+      "apps": [
+        "idv7lol"
+      ]
+    },
+    {
+      "repository": "NamelsMissing/mgu-apps-beta",
+      "url": "https://github.com/NamelsMissing/mgu-apps-beta/pull/1",
+      "head": "edf673f033348a7a4b698a307e51866605173bd6",
+      "base": "a5d283e7fdce280568323daf4d2b7301d5ae8323",
+      "apps": [
+        "remote_start_diagnostics",
+        "mgu_gamesnacks",
+        "blitzer_status"
+      ]
+    },
+    {
+      "repository": "NamelsMissing/mgu-chatgpt-bridge",
+      "url": "https://github.com/NamelsMissing/mgu-chatgpt-bridge/pull/1",
+      "head": "9ebdd919036393b22a4d5890653799da3d206b96",
+      "base": "25e96a0acd07c40b79856c53fef7c1df229c613e",
+      "apps": [
+        "vehicle_data"
+      ]
+    },
+    {
+      "repository": "WoodyCode23/woody-apps",
+      "url": "https://github.com/WoodyCode23/woody-apps/pull/1",
+      "head": "131f93b8187ea7fa3b9a02f9f0e99a100ca93d07",
+      "base": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "apps": [
+        "woodr_dashcam",
+        "woodr_hass",
+        "woodr_screenlab",
+        "woodr_drivelog"
+      ]
+    },
+    {
+      "repository": "akakingj/myapp-id7",
+      "url": "https://github.com/akakingj/myapp-id7/pull/1",
+      "head": "f4ff814da31f6b20293ff12f997293dec490657a",
+      "base": "0a1c321ffb7ad7f739109f2d67f0fca8939fad38",
+      "apps": [
+        "ak_water_cup"
+      ]
+    },
+    {
+      "repository": "cosminmocan/idrive7-tidal",
+      "url": "https://github.com/cosminmocan/idrive7-tidal/pull/1",
+      "head": "870b68069e6f2cfbc4842e1305fbb0725522e9fe",
+      "base": "7c2ab40b099197d5059d2e5abc3dc64316d3599f",
+      "apps": [
+        "cmocan_tidal"
+      ]
+    }
+  ],
+  "verification": "English and Chinese local builds, Node 8 syntax, preservation of interface manifests and setting values, font coverage, and anonymous download verification. In-vehicle validation pending."
+}

@@ -1836,12 +1836,12 @@
       "kind": "tool",
       "title": "仪表与 HUD 渲染器",
       "description": "为仪表和 HUD 绘制应用图层，并管理显示位置和上传预算。",
-      "version": "0.8.20",
+      "version": "0.8.21",
       "artifact": {
-        "name": "cluster-render@0.8.20.tgz",
-        "size": 1067679,
-        "sha256": "6369678fd2d25463e5444a644e379ae9f48f24f9bb9f55fbbf25773f990533b8",
-        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.20/cluster-render%400.8.20.tgz"
+        "name": "cluster-render@0.8.21.tgz",
+        "size": 1076256,
+        "sha256": "a56fe73e5bfd2294dd6ad44bafc055c00275fc3617ac640b6ba7f1c257c8190e",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.21/cluster-render%400.8.21.tgz"
       },
       "requires": {
         "mgu-deploy": "0.4.0"
@@ -3396,26 +3396,32 @@
     {
       "id": "idv7lol",
       "title": "idv7lol 自定义仪表",
-      "version": "0.2.1901",
-      "description": "在 iDrive 7 预览并选择自定义仪表主题、配色和单位，支持导入 U 盘主题。默认关闭仪表覆盖。",
-      "author": "ALMSTRA / 汉化 小白科技杂物社",
-      "requires": {
-        "cluster-render": "0.6.9",
-        "mgu-deploy": "0.8.27"
-      },
-      "artifact": {
-        "name": "idv7lol@0.2.1901.tgz",
-        "size": 2252659,
-        "sha256": "db22e9d9774eb7faaae19e9ac8a6cb9857d4f989e233913542e21657d5311524",
-        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/idv7lol-zh-cn-2026-11-23/idv7lol%400.2.1901.tgz"
-      },
-      "iconSha256": "bd5998c4316a0de0488888fcf66b0cfda5e08adf180c3394d033e0151309c7e6",
+      "description": "在 iDrive 7 预览、选择和导入自定义仪表主题，支持在线主题。默认关闭仪表覆盖。",
       "kind": "app",
+      "version": "0.2.3201",
+      "author": "ALMSTRA / 汉化 小白科技杂物社",
       "mguHmi": [
         "ID7"
       ],
       "uninstallable": true,
-      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/idv7lol-zh-cn-2026-11-23/idv7lol.png"
+      "requires": {
+        "cluster-render": "0.8.7",
+        "mgu-deploy": "0.8.27"
+      },
+      "artifact": {
+        "name": "idv7lol@0.2.3201.tgz",
+        "size": 2467803,
+        "sha256": "833c3133fbde527a92fd1f15284eac0cb3c860eb69c85faa0a388d316f2b92df",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/idv7lol%400.2.3201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/idv7lol.png",
+      "iconSha256": "bd5998c4316a0de0488888fcf66b0cfda5e08adf180c3394d033e0151309c7e6",
+      "source": "https://github.com/ALMSTRA/idv7lol",
+      "sourceCommit": "1f2599475d74d6c71ea8164bea2cb7c6c6ce7c10",
+      "language": "zh-CN",
+      "upstreamVersion": "0.2.32",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/ALMSTRA/idv7lol/pull/23"
     },
     {
       "id": "suhailpatel_ixcluster",
@@ -4621,12 +4627,12 @@
       "kind": "tool",
       "title": "Maps on cluster",
       "description": "Runs the cluster map in the background. It is installed with the Maps on cluster app, which you use to control it.",
-      "version": "0.14.25",
+      "version": "0.14.26",
       "artifact": {
-        "name": "waze-on-cluster@0.14.25.tgz",
-        "size": 448451,
-        "sha256": "41a6e8f061501b3cdca3ab14a5f0a163d57260db9e026541dc3275a7cf0d05e4",
-        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.14.25/waze-on-cluster%400.14.25.tgz"
+        "name": "waze-on-cluster@0.14.26.tgz",
+        "size": 448526,
+        "sha256": "3779093e43a184c5121147261a0ae7bb21dc120c4d52f2576a342a24321e46e2",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.14.26/waze-on-cluster%400.14.26.tgz"
       },
       "requires": {
         "mgu-deploy": "0.8.35",
@@ -4791,6 +4797,342 @@
         "sha256": "e82b77e280ab62e8f5f0b844744569521fd0aa46874462d37c2e0a83a72bdb06",
         "url": "https://raw.githubusercontent.com/istt1899/bmw-kaluga-cameras/fab6a5d5af34af6b815bf84107e06eaedba9b877/marku-kaluga-cameras%400.8.0.tgz"
       }
+    },
+    {
+      "id": "remote_start_diagnostics",
+      "title": "远程启动诊断",
+      "description": "只读查看车辆对远程启动的支持和相关状态。",
+      "kind": "app",
+      "version": "0.2.201",
+      "author": "NamelsMissing / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {},
+      "artifact": {
+        "name": "remote_start_diagnostics@0.2.201.tgz",
+        "size": 623289,
+        "sha256": "947501c20090e547dd08dfa6f48a33d1b47347019628c992f0d1172f92ec4137",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/remote_start_diagnostics%400.2.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/remote_start_diagnostics.png",
+      "iconSha256": "359ec64fba1bb5ebfa8ba0d5479efd13da27180408c1007ea3ca0c15bb6a7658",
+      "source": "https://github.com/NamelsMissing/mgu-apps-beta",
+      "sourceCommit": "a5d283e7fdce280568323daf4d2b7301d5ae8323",
+      "language": "zh-CN",
+      "upstreamVersion": "0.2.2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/NamelsMissing/mgu-apps-beta/pull/1"
+    },
+    {
+      "id": "mgu_gamesnacks",
+      "title": "驻车小游戏",
+      "description": "在驻车条件满足时打开 GameSnacks 小游戏。",
+      "kind": "app",
+      "version": "0.2.1",
+      "author": "NamelsMissing / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "idrive7-renderd": "2.1.6",
+        "mgu-inputgate": "1.0.0"
+      },
+      "artifact": {
+        "name": "mgu_gamesnacks@0.2.1.tgz",
+        "size": 631344,
+        "sha256": "ebc2dda79f66b4693225f90aa1c7927a1efc538a621f9acbca8cb377d42d3cc0",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/mgu_gamesnacks%400.2.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/mgu_gamesnacks.png",
+      "iconSha256": "4769506384226aad5b7e3aed634614569e07650257e01922bc4537d766f81a4f",
+      "source": "https://github.com/NamelsMissing/mgu-apps-beta",
+      "sourceCommit": "a5d283e7fdce280568323daf4d2b7301d5ae8323",
+      "language": "zh-CN",
+      "upstreamVersion": "0.2.0",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/NamelsMissing/mgu-apps-beta/pull/1"
+    },
+    {
+      "id": "blitzer_status",
+      "title": "Blitzer 状态",
+      "description": "显示手机快捷指令报告的 Blitzer.de 运行状态。",
+      "kind": "app",
+      "version": "0.1.1",
+      "author": "NamelsMissing / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "cluster-render": "0.4.0",
+        "mgu-cluster-net": "0.1.1"
+      },
+      "artifact": {
+        "name": "blitzer_status@0.1.1.tgz",
+        "size": 631321,
+        "sha256": "6098a4cdad970bce2d407e4dd43217f2e869932eef6e70f53feb0f314b613fe4",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/blitzer_status%400.1.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/blitzer_status.png",
+      "iconSha256": "d8e39ec3fb65a40e76c9fcdb5cb09ccdd2e31a33126e2d6b68da5393c45c079b",
+      "source": "https://github.com/NamelsMissing/mgu-apps-beta",
+      "sourceCommit": "a5d283e7fdce280568323daf4d2b7301d5ae8323",
+      "language": "zh-CN",
+      "upstreamVersion": "0.1.0",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/NamelsMissing/mgu-apps-beta/pull/1"
+    },
+    {
+      "id": "vehicle_data",
+      "title": "车辆数据总览",
+      "description": "查看里程、胎压、保养记录和车辆数据。",
+      "kind": "app",
+      "version": "0.2.1501",
+      "author": "NamelsMissing / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {},
+      "artifact": {
+        "name": "vehicle_data@0.2.1501.tgz",
+        "size": 572864,
+        "sha256": "802979e0ab86a019c70badc2024df06ec4f5f47076cc2867306c1897120f9552",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/vehicle_data%400.2.1501.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/vehicle_data.png",
+      "iconSha256": "4973eabe4364cdcc2730b676a3df7b7aa564c3d7a39ca1c1094a9e02b37b5da2",
+      "source": "https://github.com/NamelsMissing/mgu-chatgpt-bridge",
+      "sourceCommit": "25e96a0acd07c40b79856c53fef7c1df229c613e",
+      "language": "zh-CN",
+      "upstreamVersion": "0.2.15",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/NamelsMissing/mgu-chatgpt-bridge/pull/1"
+    },
+    {
+      "id": "woodr_dashcam",
+      "title": "行车录像",
+      "description": "用支持的原车录像功能循环保存片段，并可复制到 U 盘。",
+      "kind": "app",
+      "version": "0.4.401",
+      "author": "WoodyCode23 / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "artifact": {
+        "name": "woodr_dashcam@0.4.401.tgz",
+        "size": 1012709,
+        "sha256": "4ecb6ac9d2e731ff4753b0ed9ab3aa5c7cdadf77d25eab1fb34d2e7de914120d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/woodr_dashcam%400.4.401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/woodr_dashcam.png",
+      "iconSha256": "a0dc49ac192630b8b5ceaa7a9eedabe65acc90f30bb082030d5aef19e030b7b4",
+      "source": "https://github.com/WoodyCode23/woody-apps",
+      "sourceCommit": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "language": "zh-CN",
+      "upstreamVersion": "0.4.4",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/1"
+    },
+    {
+      "id": "woodr_hass",
+      "title": "智能家居",
+      "description": "通过 Car Relay 查看 Home Assistant 的设备状态和门铃。",
+      "kind": "app",
+      "version": "0.8.201",
+      "author": "WoodyCode23 / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "artifact": {
+        "name": "woodr_hass@0.8.201.tgz",
+        "size": 1057372,
+        "sha256": "0b33f3b2beeb06af4418cf08d42cf81a27661d9f503c07504acccf38b01cecc1",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/woodr_hass%400.8.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/woodr_hass.png",
+      "iconSha256": "db0e4b5e0ef5f19b43a4b008787dd7e2ff219c039ec77a11f39314c5e4acab02",
+      "source": "https://github.com/WoodyCode23/woody-apps",
+      "sourceCommit": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "language": "zh-CN",
+      "upstreamVersion": "0.8.2",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/1"
+    },
+    {
+      "id": "woodr_screenlab",
+      "title": "屏幕校准工具",
+      "description": "在受支持的中控、仪表或抬头显示区域显示测试图案和定位辅助线。",
+      "kind": "app",
+      "version": "0.2.401",
+      "author": "WoodyCode23 / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "artifact": {
+        "name": "woodr_screenlab@0.2.401.tgz",
+        "size": 1010395,
+        "sha256": "d605330d6a833c2a6b91cdb388a9c851e2ff9ac68d34e4c917319b52278b0b13",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/woodr_screenlab%400.2.401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/woodr_screenlab.png",
+      "iconSha256": "86ed6d04280af6abe19567fa2f94665d1dde464c66a0a5f32c14e6752cd36b60",
+      "source": "https://github.com/WoodyCode23/woody-apps",
+      "sourceCommit": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "language": "zh-CN",
+      "upstreamVersion": "0.2.4",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/1"
+    },
+    {
+      "id": "woodr_drivelog",
+      "title": "行程数据记录",
+      "description": "记录转速、温度和踏板等车辆数据，并支持与录像时间对照。",
+      "kind": "app",
+      "version": "0.1.101",
+      "author": "WoodyCode23 / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "artifact": {
+        "name": "woodr_drivelog@0.1.101.tgz",
+        "size": 1000539,
+        "sha256": "7cf8c5597042987e408f80565dbd93ed10561690a242820b8b75738ad3bda904",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/woodr_drivelog%400.1.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/woodr_drivelog.png",
+      "iconSha256": "a0d24a933aeb25a744566a9abe1990e9edf029f9878a8e94698c78963cc77146",
+      "source": "https://github.com/WoodyCode23/woody-apps",
+      "sourceCommit": "75855adb4d704e4b4434f28f667b1791f5b7a8a6",
+      "language": "zh-CN",
+      "upstreamVersion": "0.1.1",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/WoodyCode23/woody-apps/pull/1"
+    },
+    {
+      "id": "ak_water_cup",
+      "title": "加速度水杯",
+      "description": "用水杯液面动画显示车辆加速度与横向力。",
+      "kind": "app",
+      "version": "1.3.1801",
+      "author": "akakingj / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "artifact": {
+        "name": "ak_water_cup@1.3.1801.tgz",
+        "size": 1336014,
+        "sha256": "1d741b5bde8a531d27a74daef8eda4c46921d5a110bc219eb32ae9dd2f6a4ea1",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/ak_water_cup%401.3.1801.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/ak_water_cup.png",
+      "iconSha256": "42318d62b39cf507b9bb4fe6fba4b57df956e20c0f6285e8bdef1f4239c43880",
+      "source": "https://github.com/akakingj/myapp-id7",
+      "sourceCommit": "0a1c321ffb7ad7f739109f2d67f0fca8939fad38",
+      "language": "zh-CN",
+      "upstreamVersion": "1.3.18",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/akakingj/myapp-id7/pull/1"
+    },
+    {
+      "id": "cmocan_tidal",
+      "title": "TIDAL 音乐",
+      "description": "使用自己的 TIDAL 账户浏览收藏、歌单、推荐与搜索结果。",
+      "kind": "app",
+      "version": "0.1.401",
+      "author": "cosminmocan / 汉化 小白科技杂物社",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "cmocan-tidal": "0.1.5",
+        "mgu-deploy": "0.7.0",
+        "mgu-render": "0.6.26"
+      },
+      "artifact": {
+        "name": "cmocan_tidal@0.1.401.tgz",
+        "size": 1215387,
+        "sha256": "7bdad1a442dd5724f6224a33c445343b6a5c51099cc444ca695bd45e816e3bc7",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/cmocan_tidal%400.1.401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/cmocan_tidal.png",
+      "iconSha256": "eaf1153bab85dce0006d48a0e5c2afa4f117dcc5daffef42bb98c68de98f35da",
+      "source": "https://github.com/cosminmocan/idrive7-tidal",
+      "sourceCommit": "7c2ab40b099197d5059d2e5abc3dc64316d3599f",
+      "language": "zh-CN",
+      "upstreamVersion": "0.1.4",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip",
+      "upstreamPullRequest": "https://github.com/cosminmocan/idrive7-tidal/pull/1"
+    },
+    {
+      "id": "cmocan-tidal",
+      "kind": "tool",
+      "version": "0.1.5",
+      "title": "TIDAL service",
+      "description": "For the app cmocan_tidal: TIDAL's music on the head unit. Logs in with TIDAL's device login (the phone approves the app's QR code over its own internet) and keeps the login (root's, 0600). The track is played by tidal-player into SmartXbar's CarLife input; a music video by tidal-video (the picture to the app's frame file, the sound the same way). Started by the app, never at boot; ends 10 minutes after the app's last request while nothing plays. Its internet goes through mgu-uplink, as uid 13150 only; the player runs as nobody.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "cmocan-tidal@0.1.5.tgz",
+        "size": 2101684,
+        "sha256": "cf3dcce4fdd79bfe1b5d67c532b81b18609365569c6bbff1feb142b4a3dd1577",
+        "url": "https://github.com/cosminmocan/idrive7-tidal/releases/download/catalog/cmocan-tidal%400.1.5.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "uninstallable": true
+    },
+    {
+      "id": "mgu-cluster-net",
+      "kind": "tool",
+      "version": "0.1.1",
+      "title": "Blitzer 手机连接组件",
+      "description": "用于接收 iPhone 快捷指令发送的 Blitzer 状态。",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "artifact": {
+        "name": "mgu-cluster-net@0.1.1.tgz",
+        "size": 15646,
+        "sha256": "7cee51a1d69b602d3876512a64d9816f9c2c7eb95e17874b7758edd8d786b9bb",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/mgu-cluster-net%400.1.1.tgz"
+      },
+      "source": "https://github.com/NamelsMissing/mgu-apps-beta",
+      "sourceCommit": "a5d283e7fdce280568323daf4d2b7301d5ae8323",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-10-2026-12-03/corresponding-source-zh-cn-apps-2026-12-03.zip"
     }
   ]
 }
