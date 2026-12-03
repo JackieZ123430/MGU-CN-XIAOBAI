@@ -1,5 +1,15 @@
 # MGU-CN-XIAOBAI
 
+## 原作者发布的中文版本
+
+本源直接引用 RideBili 0.1.21（ID7）及 ZD8 性能调校 3.2.25（ID7、ID8）的原发布文件。安装包、图标及版本沿用原作者的发布记录。 [RideBili 发布](https://github.com/SleepyK911/RideBili/releases/tag/v0.1.21) · [ZD8 官方源](https://github.com/EikeMahuan26/zd8-mgu-store)
+
+下列项目可使用作者的独立来源。
+
+- Cockpit+ 提供原生简中界面，与其专用仪表渲染器及地图组件配套。请在 MGU Store 中使用 Cockpit+ 的发布目录。 [Cockpit+ 发布目录](https://github.com/Hyperionism/idrive7-cockpit-plus/releases/download/catalog/catalog.json)
+- IterioDev 按原作者的许可证从原源安装。Overlays 简中版 1.4.3 由 justethan 发布，依赖原版 Overlays 工具。 [IterioDev 原源](https://github.com/IterioDev/car-apps) · [Overlays 简中发布](https://github.com/justethan/overlays-zh-cn)
+- TJM 仪表盘导航卡片 0.9.204 是从 GitHub 源码构建的中文版本，可在商店添加该作者的 GitHub 来源。 [TJM 导航卡片](https://github.com/Marlboro-cc/tjm-nav-card-zh)
+
 ## 感谢上游作者与贡献者
 
 感谢把代码、工具和文档开放出来的原作者，也感谢愿意审阅、测试、合并中文译文的维护者和车友。小白 MGU 中文源上的很多应用和组件，都是在这些项目的基础上做汉化、打包和维护的。

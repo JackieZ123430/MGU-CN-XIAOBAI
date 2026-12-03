@@ -7872,6 +7872,109 @@
       },
       "optional": true,
       "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-apps-40-followup-2026-12-03/sources-woodycode23--woody-apps.zip"
+    },
+    {
+      "id": "ride_bili",
+      "title": "RideBili",
+      "description": "BMW iDrive 7 非官方 B 站客户端，支持扫码登录、视频搜索和流畅优先播放。",
+      "version": "0.1.21",
+      "kind": "app",
+      "artifact": {
+        "name": "ride_bili@0.1.21.tgz",
+        "size": 1463102,
+        "sha256": "e2c36f434c544092cfa18aebcfd2456fb818058e69f04fd6e9b74db36c23a2e7",
+        "url": "https://github.com/SleepyK911/RideBili/releases/download/v0.1.21/ride_bili@0.1.21.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "ride-bili-d": "0.1.21",
+        "mgu-render": "0.6.16",
+        "mgu-inputgate": "1.0.0"
+      },
+      "icon": "https://github.com/SleepyK911/RideBili/releases/download/catalog/ride_bili.png",
+      "iconSha256": "fd85b1d774863b67d4f0a2151b84f8759a0e64fa43e1dc70d05ab81fb5308b41",
+      "author": "Kan Ning",
+      "source": "https://github.com/SleepyK911/RideBili",
+      "sourceCommit": "d6e849b1efa702b9f13380511bee271030efb129",
+      "upstreamCatalog": "https://github.com/SleepyK911/RideBili/releases/download/catalog/catalog.json",
+      "sourceArchive": "https://github.com/SleepyK911/RideBili/releases/download/v0.1.21/RideBili-0.1.21-Source.zip"
+    },
+    {
+      "id": "ride-bili-d",
+      "title": "RideBili 播放服务",
+      "description": "B 站接口、音频及 H.264 硬解码。",
+      "version": "0.1.21",
+      "kind": "tool",
+      "artifact": {
+        "name": "ride-bili-d@0.1.21.tgz",
+        "size": 4625400,
+        "sha256": "65ff7643f369a2720bdbe1edf1591e6fb413c619486b4768ce2f2752511a65f3",
+        "url": "https://github.com/SleepyK911/RideBili/releases/download/v0.1.21/ride-bili-d@0.1.21.tgz"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-python": "1.0.2",
+        "jap-node22": "22.23.4",
+        "mgu-render": "0.6.16"
+      },
+      "author": "Kan Ning",
+      "source": "https://github.com/SleepyK911/RideBili",
+      "sourceCommit": "d6e849b1efa702b9f13380511bee271030efb129",
+      "upstreamCatalog": "https://github.com/SleepyK911/RideBili/releases/download/catalog/catalog.json",
+      "sourceArchive": "https://github.com/SleepyK911/RideBili/releases/download/v0.1.21/RideBili-0.1.21-Source.zip"
+    },
+    {
+      "id": "zd8_performance",
+      "kind": "app",
+      "title": "ZD8 性能调校",
+      "description": "ZD8 性能调校（iDrive 7）：程序切换、排气阀门、回火、主动声浪、马力机、加速计时、变速箱实时页、仪表、主屏小组件",
+      "author": "ZD8",
+      "version": "3.2.25",
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "zd8_performance@3.2.25.tgz",
+        "size": 1041601,
+        "sha256": "f1c1001d93b6fe29a5edfd69049ed872cf76c90d577acf68f55b638088eb1dac",
+        "url": "https://raw.githubusercontent.com/EikeMahuan26/zd8-mgu-store/e2c053a00a176d983f11351c2e7c433a1c760926/id7/zd8_performance@3.2.25.tgz"
+      },
+      "icon": "https://raw.githubusercontent.com/EikeMahuan26/zd8-mgu-store/e2c053a00a176d983f11351c2e7c433a1c760926/id7/zd8_performance_icon.png",
+      "iconSha256": "09b674b77149b60c72fddc7ef9a760800fa913540a90f8fe2f9d68cbddf8cfb2",
+      "source": "https://github.com/EikeMahuan26/zd8-mgu-store",
+      "sourceCommit": "e2c053a00a176d983f11351c2e7c433a1c760926",
+      "upstreamCatalog": "https://raw.githubusercontent.com/EikeMahuan26/zd8-mgu-store/e2c053a00a176d983f11351c2e7c433a1c760926/id7/catalog.json"
+    },
+    {
+      "id": "zd8_performance_id8",
+      "kind": "app",
+      "title": "ZD8 性能调校",
+      "description": "ZD8 性能调校（iDrive 8）：程序切换、排气阀门、回火、主动声浪、马力机、加速计时、变速箱实时页、仪表、主屏大号小组件",
+      "author": "ZD8",
+      "version": "3.2.25",
+      "uninstallable": true,
+      "mguHmi": [
+        "ID8"
+      ],
+      "artifact": {
+        "name": "zd8_performance_id8@3.2.25.tgz",
+        "size": 1039993,
+        "sha256": "5012b84e9f92f7d4a146f9baf2a7f06dc4726f33b3f72c7e9fe36e4950c686f5",
+        "url": "https://raw.githubusercontent.com/EikeMahuan26/zd8-mgu-store/e2c053a00a176d983f11351c2e7c433a1c760926/id8/zd8_performance_id8@3.2.25.tgz"
+      },
+      "icon": "https://raw.githubusercontent.com/EikeMahuan26/zd8-mgu-store/e2c053a00a176d983f11351c2e7c433a1c760926/id8/zd8_performance_id8_icon.png",
+      "iconSha256": "09b674b77149b60c72fddc7ef9a760800fa913540a90f8fe2f9d68cbddf8cfb2",
+      "source": "https://github.com/EikeMahuan26/zd8-mgu-store",
+      "sourceCommit": "e2c053a00a176d983f11351c2e7c433a1c760926",
+      "upstreamCatalog": "https://raw.githubusercontent.com/EikeMahuan26/zd8-mgu-store/e2c053a00a176d983f11351c2e7c433a1c760926/id8/catalog.json"
     }
   ]
 }
