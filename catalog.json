@@ -8563,6 +8563,154 @@
       "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/perea_mhd_flex.png",
       "iconSha256": "772306f7deeb2988cb482286cd265c407832c7adf9dd9b6e2598fa7cafb73b39",
       "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-alexpereap--pereaperformance-idrive7-apps.zip"
+    },
+    {
+      "id": "boostline_id8",
+      "title": "ECU 实时数据 ID8 测试版",
+      "description": "在 iDrive 8 上查看发动机实时数据并记录行程读数。实车兼容性待验证。",
+      "kind": "app",
+      "version": "1.0.1",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "mgu-render": "0.3.1"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "1.0.0",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "boostline_id8@1.0.1.tgz",
+        "size": 1015798,
+        "sha256": "4792b8e27ec0804f1bd29bd1732cbece865f0a1cc35127246e5461d9cff96484",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/boostline_id8%401.0.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/boostline_id8.png",
+      "iconSha256": "6c7b3b661d8e8f5048fdd2955db112b065797686bb366b11b916321413f45568",
+      "snapshot": "apps/_sources/giuseppe-mgu-apps-id8",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/sources-giuseppe-mgu-apps-id8.zip"
+    },
+    {
+      "id": "dpf_id8",
+      "title": "DPF 监测 ID8 测试版",
+      "description": "在 iDrive 8 上查看柴油颗粒捕集器和再生数据。实车兼容性待验证。",
+      "kind": "app",
+      "version": "1.0.1",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "mgu-render": "0.3.1"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "1.0.0",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "dpf_id8@1.0.1.tgz",
+        "size": 776520,
+        "sha256": "5edf6666c13956c4503fcbf6961c7d0b80bb264251cc1ab403d8764efc84ce9c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/dpf_id8%401.0.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/dpf_id8.png",
+      "iconSha256": "3e6eba3261fc35385b75983e72555fce8ad3dbe946c50ecd54b05f6680826053",
+      "snapshot": "apps/_sources/giuseppe-mgu-apps-id8",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/sources-giuseppe-mgu-apps-id8.zip"
+    },
+    {
+      "id": "ida_lightlog",
+      "version": "1.3.101",
+      "upstreamVersion": "1.3.1",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "snapshot": "apps/_sources/grabandrey-idrive-apps/packages/lightlog/app",
+      "language": "zh-CN",
+      "kind": "app",
+      "title": "灯光记录器",
+      "description": "在 iDrive 8 上查看车辆照明状态和记录。",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {},
+      "author": "Andrei Grab / 汉化 小白科技杂物社",
+      "uninstallable": true,
+      "build": "unit",
+      "artifact": {
+        "name": "ida_lightlog@1.3.101.tgz",
+        "size": 336433,
+        "sha256": "26855aeadc077f1f1e486964bc99707abde11517d839a657aae793f4f09d534f",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/ida_lightlog%401.3.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/ida_lightlog.png",
+      "iconSha256": "101a582e462592e62bfaaf69a8943850bd1785eec3d08d45aaecb60213f20754",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/sources-grabandrey-idrive-apps.zip"
+    },
+    {
+      "id": "ida_seatlights",
+      "version": "1.3.201",
+      "upstreamVersion": "1.3.2",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "snapshot": "apps/_sources/grabandrey-idrive-apps/packages/seatlights/app",
+      "language": "zh-CN",
+      "kind": "app",
+      "title": "座椅照明",
+      "description": "在 iDrive 8 上查看并管理支持的座椅照明选项。",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "mgu-render": "0.6.11"
+      },
+      "author": "Andrei Grab / 汉化 小白科技杂物社",
+      "uninstallable": true,
+      "build": "unit",
+      "artifact": {
+        "name": "ida_seatlights@1.3.201.tgz",
+        "size": 1776153,
+        "sha256": "2c451d32464a92e9258798cf3a88a60a74429698b0a966eda47c24ec4595b5c7",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/ida_seatlights%401.3.201.tgz"
+      },
+      "mguNeeds": [
+        "renderer"
+      ],
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/ida_seatlights.png",
+      "iconSha256": "909d6c41c6b1a70e975621b654fbb0272fb54cfb453b928bef3505c0cd3dfd9f",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/sources-grabandrey-idrive-apps.zip"
+    },
+    {
+      "id": "true_time_id8",
+      "title": "精准计时 ID8 测试版",
+      "description": "在 iDrive 8 上记录封闭场地的加速和制动测试。实车兼容性待验证。",
+      "kind": "app",
+      "version": "1.0.1",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {
+        "mgu-render": "0.3.1"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "1.0.0",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "true_time_id8@1.0.1.tgz",
+        "size": 795769,
+        "sha256": "395c81692449bc8b1687917c0e93d04e3e72fb7523f4cc73eb8fe18baa8ba598",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/true_time_id8%401.0.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/true_time_id8.png",
+      "iconSha256": "4f015c74bec0de15a99583d78f603b43cddcafdceb7653885bc078668c55c7df",
+      "snapshot": "apps/_sources/giuseppe-mgu-apps-id8",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/sources-giuseppe-mgu-apps-id8.zip"
     }
   ]
 }
