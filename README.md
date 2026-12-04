@@ -217,3 +217,8 @@ ETA 的仪表显示需要 cluster-render，并可能与其他仪表显示应用�
 
 https://github.com/hexlay/idrive7-system-monitor/pull/1
 https://github.com/JustAnotherPU/mgu-apps/pull/7
+
+
+## 上游版本同步（2026-12-04）
+
+本轮上游版本同步更新 45 个现有条目。具体上游版本及安装包版本见[同步记录](updates/upstream-sync-2026-12-04.json)。

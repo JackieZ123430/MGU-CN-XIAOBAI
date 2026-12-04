@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-04",
+  "base": "31f3761c17ea41f2477f46dcdfc2df5cbb0d661a",
+  "counts": {
+    "app": 203,
+    "tool": 58
+  },
+  "updates": [
+    {
+      "id": "ambient_config",
+      "kind": "app",
+      "title": "氛围灯设置",
+      "previous": "2.8.701",
+      "version": "2.8.1001",
+      "upstreamVersion": "2.8.10",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "brake_test",
+      "kind": "app",
+      "title": "制动测试",
+      "previous": "1.5.3201",
+      "version": "1.5.3401",
+      "upstreamVersion": "1.5.34",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "car_vitals",
+      "kind": "app",
+      "title": "M 车辆仪表",
+      "previous": "2.28.501",
+      "version": "2.28.601",
+      "upstreamVersion": "2.28.6",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "doom",
+      "kind": "app",
+      "title": "毁灭战士",
+      "previous": "1.7.3101",
+      "version": "1.7.3301",
+      "upstreamVersion": "1.7.33",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "draggy",
+      "kind": "app",
+      "title": "加速计时",
+      "previous": "2.7.1001",
+      "version": "2.7.1301",
+      "upstreamVersion": "2.7.13",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "dtc_scanner",
+      "kind": "app",
+      "title": "故障检测",
+      "previous": "2.15.601",
+      "version": "2.15.801",
+      "upstreamVersion": "2.15.8",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "dyno",
+      "kind": "app",
+      "title": "虚拟马力机",
+      "previous": "1.6.1301",
+      "version": "1.6.1501",
+      "upstreamVersion": "1.6.15",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "edrive",
+      "kind": "app",
+      "title": "EDrive助手",
+      "previous": "2.11.1601",
+      "version": "2.11.1901",
+      "upstreamVersion": "2.11.19",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "gforce",
+      "kind": "app",
+      "title": "G 值仪表",
+      "previous": "1.7.601",
+      "version": "1.7.801",
+      "upstreamVersion": "1.7.8",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "live_adjustments",
+      "kind": "app",
+      "title": "发动机配置",
+      "previous": "0.9.2101",
+      "version": "0.9.2401",
+      "upstreamVersion": "0.9.24",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "live_data",
+      "kind": "app",
+      "title": "实时数据",
+      "previous": "1.2.901",
+      "version": "1.2.1101",
+      "upstreamVersion": "1.2.11",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "redline",
+      "kind": "app",
+      "title": "换挡转速",
+      "previous": "2.1.901",
+      "version": "2.1.1001",
+      "upstreamVersion": "2.1.10",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "service",
+      "kind": "app",
+      "title": "保养信息",
+      "previous": "1.7.601",
+      "version": "1.7.701",
+      "upstreamVersion": "1.7.7",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "warmup",
+      "kind": "app",
+      "title": "暖机助手",
+      "previous": "1.12.1001",
+      "version": "1.12.1101",
+      "upstreamVersion": "1.12.11",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "zf8hp",
+      "kind": "app",
+      "title": "变速箱配置",
+      "previous": "1.5.1701",
+      "version": "1.5.1901",
+      "upstreamVersion": "1.5.19",
+      "source": "https://github.com/cauliflowermossgrape/idrive7-apps",
+      "sourceCommit": "22f120edf29b9e2e6f1c3cd768c96ed98105ab82"
+    },
+    {
+      "id": "aref_carcare",
+      "kind": "app",
+      "title": "车辆养护",
+      "previous": "0.2.801",
+      "version": "0.2.901",
+      "upstreamVersion": "0.2.9",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_carlyrics",
+      "kind": "app",
+      "title": "车载歌词",
+      "previous": "0.22.301",
+      "version": "0.24.101",
+      "upstreamVersion": "0.24.1",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_carwatch",
+      "kind": "app",
+      "title": "车辆监控",
+      "previous": "0.1.801",
+      "version": "0.1.901",
+      "upstreamVersion": "0.1.9",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_eta",
+      "kind": "app",
+      "title": "导航到达时间",
+      "previous": "1.32.601",
+      "version": "1.32.701",
+      "upstreamVersion": "1.32.7",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_explorer",
+      "kind": "app",
+      "title": "车机接口浏览器",
+      "previous": "0.2.901",
+      "version": "0.2.1001",
+      "upstreamVersion": "0.2.10",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_tires",
+      "kind": "app",
+      "title": "轮胎与胎压设置",
+      "previous": "0.2.601",
+      "version": "0.2.701",
+      "upstreamVersion": "0.2.7",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_apps",
+      "kind": "app",
+      "title": "应用管理器",
+      "previous": "0.1.601",
+      "version": "0.1.701",
+      "upstreamVersion": "0.1.7",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_hud",
+      "kind": "app",
+      "title": "抬头显示",
+      "previous": "0.5.401",
+      "version": "0.5.501",
+      "upstreamVersion": "0.5.5",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_ambient",
+      "kind": "app",
+      "title": "座舱氛围灯",
+      "previous": "0.3.501",
+      "version": "0.3.701",
+      "upstreamVersion": "0.3.7",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_startclimate",
+      "kind": "app",
+      "title": "远程启动空调设置",
+      "previous": "0.6.101",
+      "version": "0.6.201",
+      "upstreamVersion": "0.6.2",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_drivelog",
+      "kind": "app",
+      "title": "驾驶日志",
+      "previous": "0.3.201",
+      "version": "0.3.301",
+      "upstreamVersion": "0.3.3",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_faultwatch",
+      "kind": "app",
+      "title": "故障监视",
+      "previous": "0.2.201",
+      "version": "0.2.301",
+      "upstreamVersion": "0.2.3",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "aref_misfire",
+      "kind": "app",
+      "title": "失火监视",
+      "previous": "0.1.101",
+      "version": "0.1.201",
+      "upstreamVersion": "0.1.2",
+      "source": "https://github.com/arefahmad/idrive7-apps",
+      "sourceCommit": "5ba29b22daf7512d5a6db0eb6fc7fe6475d36c42"
+    },
+    {
+      "id": "speed_limit",
+      "kind": "app",
+      "title": "限速提示（格鲁吉亚）",
+      "previous": "1.0.1201",
+      "version": "1.0.1301",
+      "upstreamVersion": "1.0.13",
+      "source": "https://github.com/hexlay/idrive7-custom-apps",
+      "sourceCommit": "190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01"
+    },
+    {
+      "id": "eco_coach",
+      "kind": "app",
+      "title": "节能驾驶教练",
+      "previous": "0.1.1",
+      "version": "0.2.1",
+      "upstreamVersion": "0.2.0",
+      "source": "https://github.com/namelsmissing/mgu-apps",
+      "sourceCommit": "dc748ba3bed76b93ef8c9e47627978606a01fbe4"
+    },
+    {
+      "id": "custom_cluster",
+      "kind": "app",
+      "title": "自定义仪表",
+      "previous": "0.7.201",
+      "version": "0.8.101",
+      "upstreamVersion": "0.8.1",
+      "source": "https://github.com/namelsmissing/mgu-apps",
+      "sourceCommit": "dc748ba3bed76b93ef8c9e47627978606a01fbe4"
+    },
+    {
+      "id": "mgu_video_hub",
+      "kind": "app",
+      "title": "MGU 视频中心",
+      "previous": "0.2.1",
+      "version": "0.3.1",
+      "upstreamVersion": "0.3.0",
+      "source": "https://github.com/namelsmissing/mgu-apps",
+      "sourceCommit": "dc748ba3bed76b93ef8c9e47627978606a01fbe4"
+    },
+    {
+      "id": "p96_hud",
+      "kind": "app",
+      "title": "Paget96 HUD",
+      "previous": "0.1.701",
+      "version": "0.1.2601",
+      "upstreamVersion": "0.1.26",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "53a8de313a48d37ab4c9504c6a30a75ab676a2b4"
+    },
+    {
+      "id": "p96_electric",
+      "kind": "app",
+      "title": "Paget96 电驱数据",
+      "previous": "0.1.301",
+      "version": "0.1.2201",
+      "upstreamVersion": "0.1.22",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "53a8de313a48d37ab4c9504c6a30a75ab676a2b4"
+    },
+    {
+      "id": "p96_lights",
+      "kind": "app",
+      "title": "Paget96 灯光面板",
+      "previous": "0.6.2501",
+      "version": "0.6.4801",
+      "upstreamVersion": "0.6.48",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "53a8de313a48d37ab4c9504c6a30a75ab676a2b4"
+    },
+    {
+      "id": "p96_datalog",
+      "kind": "app",
+      "title": "Paget96 数据记录",
+      "previous": "1.3.2301",
+      "version": "1.3.4201",
+      "upstreamVersion": "1.3.42",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "53a8de313a48d37ab4c9504c6a30a75ab676a2b4"
+    },
+    {
+      "id": "p96_health",
+      "kind": "app",
+      "title": "Paget96 车辆健康",
+      "previous": "1.3.2401",
+      "version": "1.3.4301",
+      "upstreamVersion": "1.3.43",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "53a8de313a48d37ab4c9504c6a30a75ab676a2b4"
+    },
+    {
+      "id": "p96_standby",
+      "kind": "app",
+      "title": "Paget96 待机显示",
+      "previous": "1.1.3301",
+      "version": "1.1.5101",
+      "upstreamVersion": "1.1.51",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "53a8de313a48d37ab4c9504c6a30a75ab676a2b4"
+    },
+    {
+      "id": "idrive7_dpf_app",
+      "kind": "app",
+      "title": "颗粒捕集器监测",
+      "previous": "0.1.1601",
+      "version": "0.1.1701",
+      "upstreamVersion": "0.1.17",
+      "source": "https://github.com/sas46/idrive7_dpf_app",
+      "sourceCommit": "58b1f3e1229ecbaaca441d003355a8a462e87ced"
+    },
+    {
+      "id": "bimmer-drive",
+      "kind": "tool",
+      "title": "Bimmer Drive 服务",
+      "previous": "1.3.3",
+      "version": "1.3.8",
+      "upstreamVersion": "1.3.8",
+      "source": "https://github.com/marilykinson-glitch/bimmer-drive",
+      "sourceCommit": "53891db823b46657f0c8cef8403da05736667a01"
+    },
+    {
+      "id": "robertn_store",
+      "kind": "app",
+      "title": "MGU 商店",
+      "previous": "0.9.48",
+      "version": "0.9.49",
+      "upstreamVersion": "0.9.49",
+      "source": "https://github.com/robertnisipeanu/mgu-store",
+      "sourceCommit": null
+    },
+    {
+      "id": "mgu-updater",
+      "kind": "tool",
+      "title": "更新组件",
+      "previous": "0.8.65",
+      "version": "0.8.66",
+      "upstreamVersion": "0.8.66",
+      "source": "https://github.com/robertnisipeanu/mgu-store",
+      "sourceCommit": null
+    },
+    {
+      "id": "cluster-render",
+      "kind": "tool",
+      "title": "仪表与 HUD 渲染器",
+      "previous": "0.8.21",
+      "version": "0.8.23",
+      "upstreamVersion": "0.8.23",
+      "source": "https://github.com/robertnisipeanu/idrive-apps",
+      "sourceCommit": null
+    },
+    {
+      "id": "waze-on-cluster",
+      "kind": "tool",
+      "title": "Maps on cluster",
+      "previous": "0.14.26",
+      "version": "0.14.28",
+      "upstreamVersion": "0.14.28",
+      "source": "https://github.com/robertnisipeanu/idrive-apps",
+      "sourceCommit": null
+    },
+    {
+      "id": "p96-renderd",
+      "kind": "tool",
+      "title": "Paget96 渲染组件",
+      "previous": "0.2.3",
+      "version": "0.3.2",
+      "upstreamVersion": "0.3.2",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": null
+    }
+  ],
+  "stillPending": [
+    {
+      "id": "jap_ridewatch",
+      "upstream": "0.5.5"
+    },
+    {
+      "id": "jap-ridewatch",
+      "upstream": "0.5.5"
+    },
+    {
+      "id": "base_player",
+      "upstream": "0.4.11"
+    },
+    {
+      "id": "base-player-receiver",
+      "upstream": "0.4.11"
+    }
+  ],
+  "release": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/tag/upstream-sync-2026-12-04"
+}
