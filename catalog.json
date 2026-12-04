@@ -8040,6 +8040,529 @@
       "source": "https://github.com/EikeMahuan26/zd8-mgu-store",
       "sourceCommit": "e2c053a00a176d983f11351c2e7c433a1c760926",
       "upstreamCatalog": "https://raw.githubusercontent.com/EikeMahuan26/zd8-mgu-store/e2c053a00a176d983f11351c2e7c433a1c760926/id8/catalog.json"
+    },
+    {
+      "id": "ahg_control_center",
+      "title": "AHG 控制中心",
+      "description": "集中查看车辆数据并管理 AHG 套件的功能。",
+      "kind": "app",
+      "version": "1.4.201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "1.4.2",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "ahg_control_center@1.4.201.tgz",
+        "size": 1992750,
+        "sha256": "9d563f0f87380eeac5694904c7ea010671e75bff3061fd9e10943bf1838c35e6",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/ahg_control_center%401.4.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/ahg_control_center.png",
+      "iconSha256": "fde8949f4b8321f2899ed4f152ed1383921fd92537e589b92253b4c09f397d65",
+      "snapshot": "apps/_sources/dinerboy-ahg-mgu",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-dinerboy-ahg-mgu.zip"
+    },
+    {
+      "id": "ahg_digital_garage",
+      "title": "AHG 数字车库",
+      "description": "在车机上查看数字车库里的车辆资料。",
+      "kind": "app",
+      "version": "0.1.101",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.1.1",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "ahg_digital_garage@0.1.101.tgz",
+        "size": 939572,
+        "sha256": "cc7eac3d08e78925796e7c7013fbbc8daba7f8780e5782480998a904375fdf93",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/ahg_digital_garage%400.1.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/ahg_digital_garage.png",
+      "iconSha256": "c7db8475f115047872fe46c5d8bbdea43f0da82807816f32e2d7aae5a821123e",
+      "snapshot": "apps/_sources/dinerboy-ahg-mgu",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-dinerboy-ahg-mgu.zip"
+    },
+    {
+      "id": "andrei_mdrive",
+      "title": "M Drive 驾驶设置",
+      "description": "在支持的车辆上查看和管理 M Drive 配置。",
+      "kind": "app",
+      "version": "0.4.1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.4.0",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "andrei_mdrive@0.4.1.tgz",
+        "size": 735034,
+        "sha256": "573a62ecc4219bf0ece70e8ed25d52480f925c440c018d5b78b7ecd07aff89df",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/andrei_mdrive%400.4.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/andrei_mdrive.png",
+      "iconSha256": "25dc5749ae257bb78318003f37dced636621e7c47c781a63124761f500029364",
+      "snapshot": "apps/_sources/grabandrey-m-drive-control",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-grabandrey-m-drive-control.zip"
+    },
+    {
+      "id": "apex_dash",
+      "title": "E39 M5 仪表",
+      "description": "在兼容的仪表上显示 E39 M5 风格的布局。",
+      "kind": "app",
+      "version": "1.2.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "1.2.0",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "apex_dash@1.2.1.tgz",
+        "size": 889325,
+        "sha256": "efc008d0b901b0f824b17beccaf3a396697ca6d37260f89abe944d11f1f98484",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/apex_dash%401.2.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/apex_dash.png",
+      "iconSha256": "e9b8c44419a1bac6a3b100520d5c26774293d3553024db99b7085d09919d93d3",
+      "snapshot": "apps/_sources/markoni-e39-m5-cluster",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-markoni-e39-m5-cluster.zip"
+    },
+    {
+      "id": "climate-comfort",
+      "title": "空调舒适设置",
+      "description": "查看并调整支持的座舱空调舒适功能。",
+      "kind": "app",
+      "version": "0.1.6001",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.19",
+        "mgu-inputgate": "1.2.1"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.1.60",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "climate-comfort@0.1.6001.tgz",
+        "size": 11943377,
+        "sha256": "352fe2ad29190ef9a629637a53511f74be4afeb145ee921a59bea2fd1a341f12",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/climate-comfort%400.1.6001.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/climate-comfort.png",
+      "iconSha256": "992c3f6a877dcca63c2aea27d448a348ab0bc92876079baa83c90b7b2f36a4cc",
+      "snapshot": "apps/_sources/collection-dzooky-bmrmodz-f141b7fb7476",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-collection-dzooky-bmrmodz-f141b7fb7476.zip"
+    },
+    {
+      "id": "dk_tetris",
+      "version": "0.1.101",
+      "upstreamVersion": "0.1.1",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "snapshot": "apps/_sources/mistergahan-mgu-backgammon/apps/dk_tetris",
+      "language": "zh-CN",
+      "kind": "app",
+      "title": "俄罗斯方块",
+      "description": "驻车时在车机上游玩俄罗斯方块。",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "author": "dk / 汉化 小白科技杂物社",
+      "uninstallable": true,
+      "build": "unit",
+      "artifact": {
+        "name": "dk_tetris@0.1.101.tgz",
+        "size": 21944,
+        "sha256": "540442ddf8b3a720409b96ef99b58c519282c7bb1fde8427170df35dec92c916",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/dk_tetris%400.1.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/dk_tetris.png",
+      "iconSha256": "48d759afeabc6dd6a815f2e416bdf19bf6ce453e17a45b99cbe8cd90890ea132",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-mistergahan-mgu-backgammon.zip"
+    },
+    {
+      "id": "dpf",
+      "title": "柴油颗粒捕集器状态",
+      "description": "查看 DPF 状态、测量值和再生情况。",
+      "kind": "app",
+      "version": "0.1.3301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.19",
+        "mgu-inputgate": "1.2.1",
+        "mgu-deploy": "0.8.23"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.1.33",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "dpf@0.1.3301.tgz",
+        "size": 1526286,
+        "sha256": "563e9f9670dff3b9830e281ff325b4d9c142faa60d3366289b851d95949a7a0c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/dpf%400.1.3301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/dpf.png",
+      "iconSha256": "f7c54530d5d7d9588e9025e8d1938a7fc9716b7f1d6930f3414365bb7a1bbd45",
+      "snapshot": "apps/_sources/collection-dzooky-bmrmodz-f141b7fb7476",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-collection-dzooky-bmrmodz-f141b7fb7476.zip"
+    },
+    {
+      "id": "driver_profiles",
+      "title": "F30 驾驶员配置",
+      "description": "查看和管理 F30 套件的驾驶员配置。",
+      "kind": "app",
+      "version": "0.2.201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.2.2",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "driver_profiles@0.2.201.tgz",
+        "size": 663248,
+        "sha256": "9c34ca2218df10b51efcd2ec9e87a63d104cd8e512136926764f7cecbfda4af3",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/driver_profiles%400.2.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/driver_profiles.png",
+      "iconSha256": "c04f315e9430f63316c32061022e943f03c1ab3a964021adcba9257bd1bec70a",
+      "snapshot": "apps/_sources/sergey-olefir-f30-cluster",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-sergey-olefir-f30-cluster.zip"
+    },
+    {
+      "id": "f30_cluster",
+      "title": "F30 仪表",
+      "description": "在兼容仪表上显示 F30 套件的车辆数据和主题。",
+      "kind": "app",
+      "version": "0.7.2201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.7.22",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "f30_cluster@0.7.2201.tgz",
+        "size": 5780970,
+        "sha256": "ae7ed975763c880710c589596418e727590fb4031ca11772d740e183e9a7bb02",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/f30_cluster%400.7.2201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/f30_cluster.png",
+      "iconSha256": "034a3853af1a6d612c1d9727f8f4bad2e1860db3c44ae2ce8dc7d5dc2728af03",
+      "snapshot": "apps/_sources/sergey-olefir-f30-cluster",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-sergey-olefir-f30-cluster.zip"
+    },
+    {
+      "id": "km_motordaten",
+      "title": "发动机数据",
+      "description": "查看可用的发动机实时数据和仪表读数。",
+      "kind": "app",
+      "version": "0.4.101",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.18"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.4.1",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "km_motordaten@0.4.101.tgz",
+        "size": 1158031,
+        "sha256": "1b033c72a697406356ec1d874d98f763dc5e92e683e53cd8ed3dab02305496df",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/km_motordaten%400.4.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/km_motordaten.png",
+      "iconSha256": "2169b9bc9af03498c2815341f9d2bd0dbcf1e613bf142a36c398a2b246e27612",
+      "snapshot": "apps/_sources/prototype019-idrive7-motordaten",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-prototype019-idrive7-motordaten.zip"
+    },
+    {
+      "id": "light_flasher",
+      "title": "闪灯配置",
+      "description": "管理上游应用提供的灯光闪烁设置。",
+      "kind": "app",
+      "version": "0.1.1501",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.1.15",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "light_flasher@0.1.1501.tgz",
+        "size": 671283,
+        "sha256": "756729347d665dcaed2faa096fdcfa2aab687e6bf352adb81c45641af0364afe",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/light_flasher%400.1.1501.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/light_flasher.png",
+      "iconSha256": "ce117e781efdfd9e44c3a490093c8d5ba4dc7e5c9d0765d8bc2d40916ccab765",
+      "snapshot": "apps/_sources/namels-mgu-apps-full",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-namels-mgu-apps-full.zip"
+    },
+    {
+      "id": "mx_classic_cluster",
+      "title": "经典仪表",
+      "description": "在兼容仪表上显示经典风格的车辆信息。",
+      "kind": "app",
+      "version": "0.14.201",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.4.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.14.2",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "mx_classic_cluster@0.14.201.tgz",
+        "size": 940973,
+        "sha256": "9a3bd677bb4dc5cb21996265aa59dfe7e92cb427584ad481063e01f9264b210c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/mx_classic_cluster%400.14.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/mx_classic_cluster.png",
+      "iconSha256": "2169b9bc9af03498c2815341f9d2bd0dbcf1e613bf142a36c398a2b246e27612",
+      "snapshot": "apps/_sources/cruzen991-cluster",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-cruzen991-cluster.zip"
+    },
+    {
+      "id": "osa",
+      "title": "机油保养助手",
+      "description": "查看机油保养记录和服务信息。",
+      "kind": "app",
+      "version": "0.2.5101",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.19",
+        "mgu-inputgate": "1.2.1",
+        "mgu-deploy": "0.8.23"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.2.51",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "osa@0.2.5101.tgz",
+        "size": 1422929,
+        "sha256": "922d7da8eb99f727334c53df4754c197999e44decfb0e024228eb23d97ba9b83",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/osa%400.2.5101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/osa.png",
+      "iconSha256": "99a4238b5aca5cb91685cdb856a325458d84fef1ec816b2d0b2bf6988285f72e",
+      "snapshot": "apps/_sources/collection-dzooky-bmrmodz-f141b7fb7476",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-collection-dzooky-bmrmodz-f141b7fb7476.zip"
+    },
+    {
+      "id": "sys_monitor",
+      "title": "系统监控 ID7 / ID8",
+      "description": "查看车机内存、CPU 和进程的资源占用。",
+      "kind": "app",
+      "version": "1.0.401",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "mgu-render": "0.6.24",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "1.0.4",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "sys_monitor@1.0.401.tgz",
+        "size": 907008,
+        "sha256": "3961969eecdd5c816c7cdd9e76545b65de1cbec3631fb67c03e728a0b8ac5ebf",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sys_monitor%401.0.401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sys_monitor.png",
+      "iconSha256": "ca75d43de9b8918a85560d6029b872fe0b2ba95b0a90077a5c5a34e7d767ecd1",
+      "mguNeeds": [
+        "renderer"
+      ],
+      "snapshot": "apps/_ports/hexlay-idrive8",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-hexlay-idrive8.zip"
+    },
+    {
+      "id": "twin_dial",
+      "title": "双表盘仪表",
+      "description": "在兼容仪表上显示双表盘布局。",
+      "kind": "app",
+      "version": "0.1.501",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.1.5",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "twin_dial@0.1.501.tgz",
+        "size": 1627053,
+        "sha256": "6e83b6944020dac6380eaf59ba0f27b7b02cfadbf329b289a458579aa6a584ac",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/twin_dial%400.1.501.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/twin_dial.png",
+      "iconSha256": "070a6bdf41c9f8585f56174eec37531daf30841374a22d78b63f4d4d6a57a0be",
+      "snapshot": "apps/_sources/sergey-olefir-f30-cluster",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-sergey-olefir-f30-cluster.zip"
+    },
+    {
+      "id": "zekai_cluster_themes",
+      "title": "TJM 仪表主题",
+      "description": "浏览和设置兼容的 TJM 仪表主题。",
+      "kind": "app",
+      "version": "0.8.701",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tiraUnderCode23/AQ_MGU",
+      "sourceCommit": "abb478abc1a187c2b26f7d8bd76ebb769b241b71",
+      "upstreamVersion": "0.8.7",
+      "author": "tiraUnderCode23 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "zekai_cluster_themes@0.8.701.tgz",
+        "size": 817491,
+        "sha256": "7a4b28651474c5231893e087e85992739f64a2b518f389ec808b7efce97f62be",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/zekai_cluster_themes%400.8.701.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/zekai_cluster_themes.png",
+      "iconSha256": "22e25f278f7770afd1cb28c1f6a26b37ee8d643c4456ffd691b58d0c05d9552a",
+      "snapshot": "apps/_sources/tjmodsss-tjm-apps",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-tjmodsss-tjm-apps.zip"
+    },
+    {
+      "id": "perea_cluster_themes",
+      "title": "Perea 仪表主题",
+      "description": "提供 Perea Performance 自定义仪表主题。",
+      "kind": "app",
+      "version": "0.19.901",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.5.1"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/alexpereap/pereaperformance-idrive7-apps",
+      "sourceCommit": "d78239a80e047dbdf02331c13efeae89b9d4b2f9",
+      "upstreamVersion": "0.19.9",
+      "author": "alexpereap / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "perea_cluster_themes@0.19.901.tgz",
+        "size": 2086342,
+        "sha256": "fd0987c0c4f33666a216ee1157671ccfe6094ed54490ecc4e6ab88040b95a9bf",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/perea_cluster_themes%400.19.901.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/perea_cluster_themes.png",
+      "iconSha256": "c9979f5799b3a980a546e5082fb83ea7a00552fdcbd4ae8053f240a8858a79a4",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-alexpereap--pereaperformance-idrive7-apps.zip"
+    },
+    {
+      "id": "perea_mhd_flex",
+      "title": "Perea 乙醇燃料数据",
+      "description": "查看 MHD 柔性燃料相关的实时数据。",
+      "kind": "app",
+      "version": "1.6.1",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/alexpereap/pereaperformance-idrive7-apps",
+      "sourceCommit": "d78239a80e047dbdf02331c13efeae89b9d4b2f9",
+      "upstreamVersion": "1.6.0",
+      "author": "alexpereap / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "perea_mhd_flex@1.6.1.tgz",
+        "size": 537926,
+        "sha256": "1235b0038b22cd65a890fe808b945572928956d8841e8def9a05598a6e0e74af",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/perea_mhd_flex%401.6.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/perea_mhd_flex.png",
+      "iconSha256": "772306f7deeb2988cb482286cd265c407832c7adf9dd9b6e2598fa7cafb73b39",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-2026-12-04/sources-alexpereap--pereaperformance-idrive7-apps.zip"
     }
   ]
 }

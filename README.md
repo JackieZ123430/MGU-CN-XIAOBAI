@@ -222,3 +222,8 @@ https://github.com/JustAnotherPU/mgu-apps/pull/7
 ## 上游版本同步（2026-12-04）
 
 本轮上游版本同步更新 45 个现有条目。具体上游版本及安装包版本见[同步记录](updates/upstream-sync-2026-12-04.json)。
+
+
+## AQ 缺项简中应用
+
+本批加入 18 款简中应用，应用、版本和源码见[发布记录](updates/zh-cn-aq-2026-12-04.json)。
