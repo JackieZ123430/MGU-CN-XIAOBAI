@@ -8711,6 +8711,26 @@
       "iconSha256": "4f015c74bec0de15a99583d78f603b43cddcafdceb7653885bc078668c55c7df",
       "snapshot": "apps/_sources/giuseppe-mgu-apps-id8",
       "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/zh-cn-aq-id8-2026-12-04/sources-giuseppe-mgu-apps-id8.zip"
+    },
+    {
+      "id": "xiaobai_remote_support",
+      "kind": "app",
+      "title": "小白远程支持",
+      "description": "用服务人员提供的一次性密码授权本次车机远程支持",
+      "version": "0.1.7",
+      "artifact": {
+        "name": "xiaobai_remote_support@0.1.7.tgz",
+        "url": "https://gitee.com/xiaobai-151/mgu-cn-xiaobai/raw/main/packages/xiaobai_remote_support%400.1.7.tgz",
+        "size": 983688,
+        "sha256": "665f0bf19959a90c9261d742599ba2d6cc6a4449e550111ce031c108620d9745"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "https://gitee.com/xiaobai-151/mgu-cn-xiaobai/raw/main/packages/xiaobai_remote_support%400.1.7.png",
+      "iconSha256": "ef8f43b36e0b0ab96017d18dde5aa2007c9be719049a127b4e75612940701e0e",
+      "author": "小白科技杂物社"
     }
   ]
 }
