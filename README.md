@@ -232,3 +232,8 @@ https://github.com/JustAnotherPU/mgu-apps/pull/7
 ## AQ 缺项 ID8 简中应用
 
 本批加入 5 款简中应用，应用、版本和源码见[发布记录](updates/zh-cn-aq-id8-2026-12-04.json)。
+
+
+## 2026-12-06 新增应用
+
+新增 50 款应用，版本、来源和语言见[发布记录](updates/mgu-apps-50-2026-12-06.json)。
