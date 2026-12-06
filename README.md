@@ -237,3 +237,8 @@ https://github.com/JustAnotherPU/mgu-apps/pull/7
 ## 2026-12-06 新增应用
 
 新增 50 款应用，版本、来源和语言见[发布记录](updates/mgu-apps-50-2026-12-06.json)。
+
+
+## 应用目录扩充 · 第 1 批
+
+新增 70 款应用，当前共有 345 个可安装 App。应用和来源见[发布记录](updates/mgu-road-to-400-batch-1-2026-12-06.json)。

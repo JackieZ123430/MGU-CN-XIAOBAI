@@ -1,0 +1,2277 @@
+{
+  "date": "2026-12-06",
+  "batch": 1,
+  "base": "6f8c2cf191810ea5289ae1f36e4e23416f523292",
+  "beforeInstallableApps": 275,
+  "installableApps": 345,
+  "goal": 400,
+  "counts": {
+    "app": 347,
+    "tool": 88
+  },
+  "apps": [
+    {
+      "id": "cockpit_combo",
+      "title": "Cockpit 综合面板",
+      "description": "在同一个面板查看车辆数据和原作者支持的设置。",
+      "kind": "app",
+      "version": "3.1.701",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-inputgate": "1.1.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/snorkmitzumi/idrive-apps",
+      "sourceCommit": "081760923809e2ff8b7682a1ec57f08afe3a63de",
+      "upstreamVersion": "3.1.7",
+      "author": "snorkmitzumi / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "cockpit_combo@3.1.701.tgz",
+        "size": 1047647,
+        "sha256": "2d1bb2b0aaa671e53fe9005e3a82f034f7d7ba5df3eaea211bade51c2a888a8b",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/cockpit_combo%403.1.701.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/cockpit_combo.png",
+      "iconSha256": "4f2b1e39d0205ad2645bcb5fb2a455d6b94c5257abf601946dfd8391dcb9b2f2",
+      "mguNeeds": [
+        "renderer"
+      ],
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-snorkmitzumi--idrive-apps-build-155927.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "flex_fuel",
+      "title": "Flex Fuel 乙醇配比",
+      "description": "读取上游支持的燃油和乙醇数据并计算配比。",
+      "kind": "app",
+      "version": "0.2.201",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.15"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/trnaslan/flexfuel-idrive8",
+      "sourceCommit": "8dac05db0706869c9b90e629d236473f19ba72ce",
+      "upstreamVersion": "0.2.2",
+      "author": "trnaslan / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "flex_fuel@0.2.201.tgz",
+        "size": 741785,
+        "sha256": "df5316bb02b611b9d1daaa7cb3e6798137833d3c31e7f612078bf3d5330fe71d",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/flex_fuel%400.2.201.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/flex_fuel.png",
+      "iconSha256": "97a49bac508199a9dcf1fb9dfdb94f4b659fd0b40fb0dd69728e7d119e3fd41b",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-trnaslan--flexfuel-idrive8-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "mdev_flap",
+      "title": "MDEV 排气阀门",
+      "description": "查看和调节上游支持的排气阀门。",
+      "kind": "app",
+      "version": "0.1.501",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/mfreitas84/id8_motorsportDash",
+      "sourceCommit": "9577c4e792628bfd666bc444502fdf0d000cef2c",
+      "upstreamVersion": "0.1.5",
+      "author": "mfreitas84 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "mdev_flap@0.1.501.tgz",
+        "size": 791861,
+        "sha256": "97901b7a70d9c2c95ee2bdbda6523128503bd5bb4e6ff7a3792a672d80bf5afd",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mdev_flap%400.1.501.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mdev_flap.png",
+      "iconSha256": "2169b9bc9af03498c2815341f9d2bd0dbcf1e613bf142a36c398a2b246e27612",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-mfreitas84--id8_motorsportdash-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "mdev_perf",
+      "title": "MDEV 场地性能测试",
+      "description": "在封闭场地借助支持的 USB GPS 记录加速用时。",
+      "kind": "app",
+      "version": "0.1.601",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/mfreitas84/id8_motorsportDash",
+      "sourceCommit": "9577c4e792628bfd666bc444502fdf0d000cef2c",
+      "upstreamVersion": "0.1.6",
+      "author": "mfreitas84 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "mdev_perf@0.1.601.tgz",
+        "size": 877971,
+        "sha256": "6a50f94627d88cebceb9556851b6d8e2e7e82ee26d120a6d1e887cba66c6d066",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mdev_perf%400.1.601.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mdev_perf.png",
+      "iconSha256": "89abd8b860a82ac4a59976425561f07d1d6b6a255effc2cbd26d6504554eec03",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-mfreitas84--id8_motorsportdash-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "mdev_trackdash",
+      "title": "MDEV 赛道数据",
+      "description": "显示赛道地图、车辆位置与温度等数据。",
+      "kind": "app",
+      "version": "0.1.4401",
+      "mguHmi": [
+        "ID8"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/mfreitas84/id8_motorsportDash",
+      "sourceCommit": "9577c4e792628bfd666bc444502fdf0d000cef2c",
+      "upstreamVersion": "0.1.44",
+      "author": "mfreitas84 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "mdev_trackdash@0.1.4401.tgz",
+        "size": 1056494,
+        "sha256": "f90a1029271eee3bd37c6c64e8d175934b044007fc4e8fbdb0e5413956b1a9ef",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mdev_trackdash%400.1.4401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mdev_trackdash.png",
+      "iconSha256": "89abd8b860a82ac4a59976425561f07d1d6b6a255effc2cbd26d6504554eec03",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-mfreitas84--id8_motorsportdash-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "ng_gsdash",
+      "title": "GS Drive 多主题仪表",
+      "description": "在六种上游主题之间切换并查看车辆数据。",
+      "kind": "app",
+      "version": "0.13.701",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/KhiSpec/idrive7-apps",
+      "sourceCommit": "0a340d5e710804bd8c5f89cc9b4d231ab523c3b2",
+      "upstreamVersion": "0.13.7",
+      "author": "KhiSpec / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "ng_gsdash@0.13.701.tgz",
+        "size": 4065330,
+        "sha256": "72d2138562b3eed93d846407681cede43b55d06bb2a50661e6b23ce8566891fd",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/ng_gsdash%400.13.701.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/ng_gsdash.png",
+      "iconSha256": "70f8a9e05d398ad66698b1090a5effcbd8fd52c8b455225f2847019cdbd318fd",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-khispec--idrive7-apps-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "ng_spotify",
+      "title": "NG Spotify 全屏播放器",
+      "description": "使用上游全屏 Spotify 界面并查看唱片封面和歌词。",
+      "kind": "app",
+      "version": "0.7.701",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/KhiSpec/idrive7-apps",
+      "sourceCommit": "0a340d5e710804bd8c5f89cc9b4d231ab523c3b2",
+      "upstreamVersion": "0.7.7",
+      "author": "KhiSpec / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "ng_spotify@0.7.701.tgz",
+        "size": 807631,
+        "sha256": "e68a1eab8bb41b22e0bc335396a007809328b571bc8044d660089cca540fbf32",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/ng_spotify%400.7.701.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/ng_spotify.png",
+      "iconSha256": "6a4f4e886db3e18f9f300b5829f3fd688143fb7b5cd1f559f6d0427c8d2ee13f",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-khispec--idrive7-apps-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "ogni",
+      "title": "Ogni 灯光",
+      "description": "查看和管理上游提供的灯光设置。",
+      "kind": "app",
+      "version": "0.4.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "ogni-net": "0.1.1"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/sargsyanvlad/ogni",
+      "sourceCommit": "6daae89dc85c296044a4b5bf22118a38c4a8570d",
+      "upstreamVersion": "0.4.0",
+      "author": "sargsyanvlad / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "ogni@0.4.1.tgz",
+        "size": 991280,
+        "sha256": "843aaab181aaa3053d69bafb97f6425e3842932286616a2003052132e4e2e7cf",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/ogni%400.4.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/ogni.png",
+      "iconSha256": "bb2af14b267afb4af009c14edfec683fc551d82fb98a16e032e7bbaac7218372",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-sargsyanvlad--ogni-build-155927.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "p96_exhaust",
+      "title": "Paget96 排气状态",
+      "description": "查看 Paget96 套件提供的排气状态和设置。",
+      "kind": "app",
+      "version": "1.2.6401",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "p96-renderd": "0.3.3",
+        "idrive7-renderd": "2.1.18"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "0a6212766e8898d9a857ee1aa1eec287dac755f6",
+      "upstreamVersion": "1.2.64",
+      "author": "Paget96 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "p96_exhaust@1.2.6401.tgz",
+        "size": 1368565,
+        "sha256": "b30120946e00226c35ff65e08594655846ef9d48eb7a90f2fb57c3e8fea0987c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/p96_exhaust%401.2.6401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/p96_exhaust.png",
+      "iconSha256": "539b0dacc9d20c0f5396983c4c2f62f169991941ae7eb5133e652279a06f9410",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-paget96--paget96-garage-build-160647.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "qm_motorsport",
+      "title": "QM Motorsport 赛道仪表",
+      "description": "查看上游提供的赛道驾驶数据。",
+      "kind": "app",
+      "version": "0.34.101",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/schnimo/qm-apps",
+      "sourceCommit": "d3fce08bb54b90f871eb8e811b22a016ee3f9a6b",
+      "upstreamVersion": "0.34.1",
+      "author": "schnimo / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "qm_motorsport@0.34.101.tgz",
+        "size": 1961715,
+        "sha256": "c90ce8b6076c0273ec6c0f57c4801d9b16fd1fc692ad9d761d587205d1b8f533",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/qm_motorsport%400.34.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/qm_motorsport.png",
+      "iconSha256": "1d1d951b15e6eea4b88d254f137ed2b352aeb7aea46ab8c265ce6bac1356cb55",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-schnimo--qm-apps-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "szs_ecoquest",
+      "title": "Eco Quest 节能驾驶",
+      "description": "按照平稳驾驶行为记录混动车型的节能分数。",
+      "kind": "app",
+      "version": "0.1.801",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.4.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/SzymonStach19/eco-quest",
+      "sourceCommit": "693b227967f9245e07b36794376a27614417bcf9",
+      "upstreamVersion": "0.1.8",
+      "author": "SzymonStach19 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "szs_ecoquest@0.1.801.tgz",
+        "size": 1461685,
+        "sha256": "8ef9797a866bd828a123eead1a21b1b84b037ab68faf4f342853cf220059fa92",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/szs_ecoquest%400.1.801.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/szs_ecoquest.png",
+      "iconSha256": "8fe674fd35653f9fadc8cdf53edbdda0904855247a10d6fede5d75d72b28ac8c",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-szymonstach19--eco-quest-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "szs_engine",
+      "title": "SZS 发动机仪表",
+      "description": "查看上游支持的 B58 温度和发动机读数。",
+      "kind": "app",
+      "version": "0.1.401",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/SzymonStach19/engine-gauges",
+      "sourceCommit": "259382ba90f1bf6ab75a3c745655137a0ca33516",
+      "upstreamVersion": "0.1.4",
+      "author": "SzymonStach19 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "szs_engine@0.1.401.tgz",
+        "size": 1416251,
+        "sha256": "db3bb06f7f753d24d0f1b96a6a0908f0a93e0294e430a3bb7be81a1026d2c698",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/szs_engine%400.1.401.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/szs_engine.png",
+      "iconSha256": "d163a703714131bdaa4e68284bcc564fcec5314c08f174f8c04cbeb3fe0c2424",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-szymonstach19--engine-gauges-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "szs_horology",
+      "title": "Horology 机械腕表仪表",
+      "description": "以机械腕表样式显示速度、转速和温度。",
+      "kind": "app",
+      "version": "0.2.301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.4.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/SzymonStach19/horology-cluster",
+      "sourceCommit": "75f49073e4fb1aebcbc84404701ddf9e1affd66e",
+      "upstreamVersion": "0.2.3",
+      "author": "SzymonStach19 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "szs_horology@0.2.301.tgz",
+        "size": 3358667,
+        "sha256": "1b947191e519929655a4b65e96715765f2064e5f2f52e10f506c843647cb2a2b",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/szs_horology%400.2.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/szs_horology.png",
+      "iconSha256": "369cde23b6dbf57c91ea35aa52745c927c0646c93eb6155f5bf4f72964983dda",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-szymonstach19--horology-cluster-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "szs_mlogo",
+      "title": "SZS M 标志",
+      "description": "在上游支持的原厂仪表上显示 M 标志。",
+      "kind": "app",
+      "version": "0.1.301",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "idrive7-renderd": "2.1.7",
+        "mgu-inputgate": "1.0.0",
+        "cluster-render": "0.4.0"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/SzymonStach19/m-logo-overlay",
+      "sourceCommit": "c3cd517b0b7c9cf7d9b4cc387c17b489da932585",
+      "upstreamVersion": "0.1.3",
+      "author": "SzymonStach19 / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "szs_mlogo@0.1.301.tgz",
+        "size": 706691,
+        "sha256": "ea9b0b5bcc75415558056bdd3c7e3b70720067cda31024521829707e0d05a0aa",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/szs_mlogo%400.1.301.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/szs_mlogo.png",
+      "iconSha256": "4266e09244b98134063eb3e06f00351c0605c3103cc61553306b84b8899476ad",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-szymonstach19--m-logo-overlay-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "vgp_indicator_cinema",
+      "title": "VGP 指示灯动画",
+      "description": "在支持的仪表和 HUD 区域显示指示灯动画。",
+      "kind": "app",
+      "version": "0.2.101",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.6.5"
+      },
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/VladislavPenchev/mgu-indicator-cinema",
+      "sourceCommit": "e68596227f5f7858c93a03c35f5c9a49ab5e45f1",
+      "upstreamVersion": "0.2.1",
+      "author": "VladislavPenchev / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "vgp_indicator_cinema@0.2.101.tgz",
+        "size": 18504308,
+        "sha256": "3ea32cafeffc7811d5977de02c3de6ad43fa3920aa99eabc5c1c3115deabdb1f",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/vgp_indicator_cinema%400.2.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/vgp_indicator_cinema.png",
+      "iconSha256": "4924ae4bcdc23465c941a3426878248831de68753096f52e7b062c858a250f72",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-vladislavpenchev--mgu-indicator-cinema-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "vgp_light_inspector",
+      "title": "VGP 灯光模块检查",
+      "description": "只读查看上游支持的车身和大灯模块。",
+      "kind": "app",
+      "version": "0.1.101",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/VladislavPenchev/mgu-light-inspector",
+      "sourceCommit": "081f907e650c24eda26db3fd6abd334330c08074",
+      "upstreamVersion": "0.1.1",
+      "author": "VladislavPenchev / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "vgp_light_inspector@0.1.101.tgz",
+        "size": 671534,
+        "sha256": "e6828a9a9c1ab54f3e2290714dc296fd4cc99b6962264a582f28fa536150762c",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/vgp_light_inspector%400.1.101.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/vgp_light_inspector.png",
+      "iconSha256": "3b48f685822109659bc401ce1ba365508fb77c46b71fa651e4401709b9574d21",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-vladislavpenchev--mgu-light-inspector-build-161930.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "id": "xtraboost_guard",
+      "title": "TJM XtraBoost 监控",
+      "description": "显示 XtraBoost 状态和相关设置。",
+      "kind": "app",
+      "version": "1.3.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "uninstallable": true,
+      "language": "zh-CN",
+      "source": "https://github.com/tjmodsss/tjm-apps",
+      "sourceCommit": "75d188b92dcea4c54f74117cb75179a2bd9f83cb",
+      "upstreamVersion": "1.3.0",
+      "author": "tjmodsss / 汉化 小白科技杂物社",
+      "artifact": {
+        "name": "xtraboost_guard@1.3.1.tgz",
+        "size": 928339,
+        "sha256": "efa76b9352e9bf7e92e965a79f3c5a0528d442d15a52b7688e982498dcd78dd0",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/xtraboost_guard%401.3.1.tgz"
+      },
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/xtraboost_guard.png",
+      "iconSha256": "b0494f6076782a2ac203a4f8c5e3ac0bf6cacdea6c31b57756a18e8db0b38954",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-tjmodsss--tjm-apps-build-155927.zip",
+      "interface": "zh-CN"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_apex_chase.png",
+      "iconSha256": "2def54864ab5f2f35ec6aeabf45dbe83e5ee463bbb5518191bf06a8dbe4b5a80",
+      "author": "Aurelmarius",
+      "id": "aurelm_apex_chase",
+      "kind": "app",
+      "version": "1.0.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_apex_chase@1.0.0.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_apex_chase%401.0.0.tgz",
+        "size": 570128,
+        "sha256": "21c78f14db74f9e08210862fa16d100e9af010244933c769bb9083764267c02b"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Apex Chase 迷宫追逐",
+      "description": "驻车时收集迷宫中的燃料并躲避追车。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_blackjack.png",
+      "iconSha256": "a13dd922338503c5d022f9a19bad0eb207453f942a8739975e29bec908aca7c7",
+      "author": "Aurelmarius",
+      "id": "aurelm_blackjack",
+      "kind": "app",
+      "version": "1.0.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_blackjack@1.0.1.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_blackjack%401.0.1.tgz",
+        "size": 573880,
+        "sha256": "128e7261e22a43d3d441c998a694a3891cc171cec16d20aa1740bcfd5b6c6fd5"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Blackjack 二十一点",
+      "description": "驻车时用虚拟筹码进行二十一点纸牌游戏。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/aurelm_emby.png",
+      "iconSha256": "9682cbd70243b5b0193c54d589a11a38ee4b81eaec07326a666eed140ce39918",
+      "author": "Aurelmarius",
+      "id": "aurelm_emby",
+      "kind": "app",
+      "version": "0.3.17",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "aurelm-emby": "0.3.14"
+      },
+      "artifact": {
+        "name": "aurelm_emby@0.3.17.tgz",
+        "url": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/aurelm_emby%400.3.17.tgz",
+        "size": 602591,
+        "sha256": "6e5a2aab284a82f008050f13739ddfb958824f62c29a4bed0cfc390ca7ae193b"
+      },
+      "source": "https://github.com/aurelmarius/bmw-test-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/mgu-store.json",
+      "title": "Emby 驻车投屏",
+      "description": "把手机 Emby 的影片投送到车机，沿用上游实验版。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_engine_care.png",
+      "iconSha256": "e00267cdc7e01dd2d0af2da474ecd811e8725708e96c933786f5023a4802d60b",
+      "author": "Aurelmarius",
+      "id": "aurelm_engine_care",
+      "kind": "app",
+      "version": "1.5.2",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_engine_care@1.5.2.tgz",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_engine_care%401.5.2.tgz",
+        "size": 570802,
+        "sha256": "f005b335d91355d9c8eb301d95cdf43d09333c95355a16fbe056e6737dcfad76"
+      },
+      "source": "https://github.com/aurelmarius/bmw-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/mgu-store.json",
+      "title": "PHEV 发动机养护",
+      "description": "查看混动车型的发动机工作时长、冷启动记录和机油状态。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_hybrid_cost.png",
+      "iconSha256": "37cc0d55a3ba679809bee3ad470d0d8a5693033f795736bb8c413105d0d8d290",
+      "author": "Aurelmarius",
+      "id": "aurelm_hybrid_cost",
+      "kind": "app",
+      "version": "1.1.2",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_hybrid_cost@1.1.2.tgz",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_hybrid_cost%401.1.2.tgz",
+        "size": 566753,
+        "sha256": "a4a92d1ec96d34ca497ccadc685e9f47c911880e06010ea79adb938bd820aae6"
+      },
+      "source": "https://github.com/aurelmarius/bmw-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/mgu-store.json",
+      "title": "PHEV 用车成本",
+      "description": "对比混动车辆的用电和燃油成本，支持自定义价格。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_lap_record.png",
+      "iconSha256": "c56387907ca3dbe3dd874125b86e3b87938922dbf52bcac159603d6bdbc133ae",
+      "author": "Aurelmarius",
+      "id": "aurelm_lap_record",
+      "kind": "app",
+      "version": "1.0.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_lap_record@1.0.0.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_lap_record%401.0.0.tgz",
+        "size": 574607,
+        "sha256": "f3923efc0a55b9b08a1feb34ff8583de2a320d64a6472e26ce6e37539bef0b31"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Lap Record 计时赛",
+      "description": "驻车时模拟赛道驾驶，与自己的最佳圈速记录较量。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_lucky_sevens.png",
+      "iconSha256": "2c446e07e482a3f68a463578ec7d28307b6bb3b997e6d15a9b0ba4f90b7c7815",
+      "author": "Aurelmarius",
+      "id": "aurelm_lucky_sevens",
+      "kind": "app",
+      "version": "1.1.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_lucky_sevens@1.1.0.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_lucky_sevens%401.1.0.tgz",
+        "size": 573862,
+        "sha256": "e5ab4ccce1f2f9159eaba91c251caa3c2485b4daf08ee812517000303557708a"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Lucky Sevens 转轮游戏",
+      "description": "驻车时游玩五转轮模拟游戏，使用虚拟积分。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/aurelm_music.png",
+      "iconSha256": "89e420b4540245f1f70a78f46443e755c85af4070e52ee0e5cdd5fab697a1227",
+      "author": "Aurelmarius",
+      "id": "aurelm_music",
+      "kind": "app",
+      "version": "0.1.21",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "aurelm-music": "0.1.12"
+      },
+      "artifact": {
+        "name": "aurelm_music@0.1.21.tgz",
+        "url": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/aurelm_music%400.1.21.tgz",
+        "size": 598147,
+        "sha256": "eaa11509175f5bcfd4633c90ffa7e2810ce0d9975eca6227fcbcc0acebb3d371"
+      },
+      "source": "https://github.com/aurelmarius/bmw-test-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/mgu-store.json",
+      "title": "Music Assistant 音乐助手",
+      "description": "连接自己的 Music Assistant 服务，浏览曲库和播放音乐，沿用上游实验版。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_myairplay.png",
+      "iconSha256": "eacf6d436d58a4113184b9b3b2306012cc5d52ec1d6c8d0f264371fbd00522bb",
+      "author": "Aurelmarius",
+      "id": "aurelm_myairplay",
+      "kind": "app",
+      "version": "1.0.2",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "aurelm-myairplay": "1.0.0"
+      },
+      "artifact": {
+        "name": "aurelm_myairplay@1.0.2.tgz",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_myairplay%401.0.2.tgz",
+        "size": 577365,
+        "sha256": "95da044c13f64a04c1781077c28701c86f723cce3c6d62affca2402b76d19d34"
+      },
+      "source": "https://github.com/aurelmarius/bmw-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/mgu-store.json",
+      "title": "myAirPlay 投屏",
+      "description": "驻车时在车机接收 iPhone 投屏和音频。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_pinball.png",
+      "iconSha256": "3342f75c6ced6511957a68296d2cd38e650fb20ba92574763031e4aded4ccbe2",
+      "author": "Aurelmarius",
+      "id": "aurelm_pinball",
+      "kind": "app",
+      "version": "1.0.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_pinball@1.0.1.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_pinball%401.0.1.tgz",
+        "size": 577802,
+        "sha256": "3be0eccdcb00e908dc45d4c9597a56a3cd2e3be1a5d35218c2782aba8e50a374"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "M Pinball 弹珠台",
+      "description": "驻车时游玩赛车主题弹珠台。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_pit_wall.png",
+      "iconSha256": "bb29f663abcb1a14203087f26224b2f6b55debd6f529b38229f91319f94fad0b",
+      "author": "Aurelmarius",
+      "id": "aurelm_pit_wall",
+      "kind": "app",
+      "version": "1.0.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_pit_wall@1.0.0.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_pit_wall%401.0.0.tgz",
+        "size": 565262,
+        "sha256": "63053576847bc45d1a76a43d77cc11cf33a7d1d4f64307eb8a48de6bc952de31"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Pit Wall 打砖块",
+      "description": "驻车时用弹球打掉赛道广告板。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_ridge_duel.png",
+      "iconSha256": "a6ef827a9aa82dd0b81879f4a66e8bb5b6f09b04e981ce2520708a3e137a7bf7",
+      "author": "Aurelmarius",
+      "id": "aurelm_ridge_duel",
+      "kind": "app",
+      "version": "1.0.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_ridge_duel@1.0.1.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_ridge_duel%401.0.1.tgz",
+        "size": 577789,
+        "sha256": "2c6d8790aa914dd935f0d96035a2616b0317473d87f4797e591d1004a548bcc9"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Ridge Duel 山路竞速",
+      "description": "驻车时游玩上游赛车游戏。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_snake.png",
+      "iconSha256": "19bceca073c4d63c2cceae959171571eea55432471bfb569d5bf33cb947a6a03",
+      "author": "Aurelmarius",
+      "id": "aurelm_snake",
+      "kind": "app",
+      "version": "1.0.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_snake@1.0.0.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_snake%401.0.0.tgz",
+        "size": 557582,
+        "sha256": "bc2e4a76023e0b2a778e722d69aed4ad90a9b7eb21324d624f13fd54ef61c014"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Aurelm 贪吃蛇",
+      "description": "驻车时游玩赛车主题贪吃蛇。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_solitaire.png",
+      "iconSha256": "1effec6c194696f547afd63ee87201c65a59f54fb4cbfa652fafa4eeb027bdc1",
+      "author": "Aurelmarius",
+      "id": "aurelm_solitaire",
+      "kind": "app",
+      "version": "1.0.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_solitaire@1.0.0.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_solitaire%401.0.0.tgz",
+        "size": 570552,
+        "sha256": "742ed7f80b4169341a68675aa226b445398f24898f39906f53e6358aae980c3e"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Aurelm 单人纸牌",
+      "description": "驻车时游玩单人纸牌游戏。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_street_siege.png",
+      "iconSha256": "4e43bb80493533e2d3ed224b7e2904edfc505116d8f2ca1ac8ab042246bcdb25",
+      "author": "Aurelmarius",
+      "id": "aurelm_street_siege",
+      "kind": "app",
+      "version": "1.1.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_street_siege@1.1.0.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_street_siege%401.1.0.tgz",
+        "size": 576692,
+        "sha256": "2963f545b959e9d009a68bb19edcf0ae0fce5b53cff3768f1341f4911d6fc49e"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Street Siege 街区防守",
+      "description": "驻车时游玩街区防守街机游戏。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_track_defender.png",
+      "iconSha256": "24c81280b14e8e2732c78d1880e0f610634b6656b6e1716d7e47bcee65b4a8cb",
+      "author": "Aurelmarius",
+      "id": "aurelm_track_defender",
+      "kind": "app",
+      "version": "1.0.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_track_defender@1.0.0.tgz",
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_track_defender%401.0.0.tgz",
+        "size": 564807,
+        "sha256": "14f972b3cd7e41e0addff451164226b90cf25ff69f27a71d63b2449018dec378"
+      },
+      "source": "https://github.com/aurelmarius/bmw-games",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/mgu-store.json",
+      "title": "Track Defender 赛道防御",
+      "description": "驻车时游玩赛道主题防御游戏。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_tvhplayer.png",
+      "iconSha256": "e58caa374e89c36706b63b11ea562c86fb7fa80f7ef42d01b10cd2ff049c55b8",
+      "author": "Aurelmarius",
+      "id": "aurelm_tvhplayer",
+      "kind": "app",
+      "version": "1.0.6",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "aurelm-tvhplayer": "1.0.2"
+      },
+      "artifact": {
+        "name": "aurelm_tvhplayer@1.0.6.tgz",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_tvhplayer%401.0.6.tgz",
+        "size": 616631,
+        "sha256": "6c55d35e22c35078f0771aa99700863b89056a39236f6d3813ae5af5bf1ac2e2"
+      },
+      "source": "https://github.com/aurelmarius/bmw-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/mgu-store.json",
+      "title": "TVH 电视播放器",
+      "description": "驻车时播放自己配置的 Tvheadend 频道。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_wheel_heat.png",
+      "iconSha256": "6438eafb37a036fc896dc49765c821760fd37a7fd5be52ca2cfbb11c1cc64920",
+      "author": "Aurelmarius",
+      "id": "aurelm_wheel_heat",
+      "kind": "app",
+      "version": "1.0.6",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "aurelm_wheel_heat@1.0.6.tgz",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm_wheel_heat%401.0.6.tgz",
+        "size": 560882,
+        "sha256": "54cb1363d3a2d71d108f42b2e250a164537fe916434118f35bd14b532e85b840"
+      },
+      "source": "https://github.com/aurelmarius/bmw-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/mgu-store.json",
+      "title": "方向盘加热快捷键",
+      "description": "为作者说明的改装车型提供方向盘加热快捷入口。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "mguNeeds": [
+        "renderer"
+      ],
+      "requires": {
+        "bimmerhub-cam34": "0.2.1",
+        "mgu-render": "0.6.10"
+      },
+      "icon": "https://github.com/bimmerhub-tc/TC/releases/download/cid-sideview-v0.2.7/cam34.png",
+      "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f",
+      "uninstallable": true,
+      "description": "查看作者提供的车辆摄像头画面。 应用界面沿用上游原版。",
+      "id": "bimmerhub_camzero",
+      "kind": "app",
+      "version": "0.2.7",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "bimmerhub_camzero@0.2.7.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-sideview-v0.2.7/bimmerhub_camzero%400.2.7.tgz",
+        "size": 798448,
+        "sha256": "eb8b30c2e3e06cb7b3ee87188cd6e050911715f77c5f2aa575e93f3e603db7f7"
+      },
+      "source": "https://github.com/bimmerhub-tc/TC",
+      "upstreamCatalog": "https://raw.githubusercontent.com/bimmerhub-tc/TC/ac7d3b64225818ff0d84e77186163b85944b702d/catalog.json",
+      "title": "CamZero 摄像头",
+      "sourceCommit": "ac7d3b64225818ff0d84e77186163b85944b702d",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "bimmervision-recorder": "0.2.105"
+      },
+      "icon": "https://github.com/Hexphase/BimmerVision/releases/download/v0.2.105/store-icon.png",
+      "iconSha256": "2699dd3db86fef702d0889c7c6bd7b231bb62490898a257dc41113a48a158836",
+      "description": "管理 BimmerVision 的车载录像和回放。 应用界面沿用上游原版。",
+      "id": "bimmervision",
+      "kind": "app",
+      "version": "0.2.105",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "bimmervision@0.2.105.tgz",
+        "size": 83484,
+        "sha256": "e7fa88da7c0193781d690f2e22a5f8014ae983550869a730bd94c2d313c4aca9",
+        "url": "https://github.com/Hexphase/BimmerVision/releases/download/v0.2.105/bimmervision@0.2.105.tgz"
+      },
+      "source": "https://github.com/Hexphase/BimmerVision",
+      "uninstallable": true,
+      "upstreamCatalog": "https://raw.githubusercontent.com/Hexphase/BimmerVision/2302b61a7c8f6a1a4783ae675afa529029882069/catalog.json",
+      "title": "BimmerVision 驾驶录像",
+      "sourceCommit": "2302b61a7c8f6a1a4783ae675afa529029882069",
+      "interface": "upstream"
+    },
+    {
+      "build": "unit",
+      "requires": {
+        "mgu-deploy": "0.6.9",
+        "mgu-render": "0.6.12"
+      },
+      "description": "查看上游支持的 BM3 车辆数据和功能。 应用界面沿用上游原版。",
+      "id": "bm3_live_id8",
+      "kind": "app",
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID8"
+      ],
+      "artifact": {
+        "name": "bm3_live_id8@0.1.1.tgz",
+        "url": "https://github.com/danny67999/mgu-bm3-live-adjustments-idrive-8/releases/download/v0.1.1/bm3_live_id8@0.1.1.tgz",
+        "size": 197934,
+        "sha256": "5ab85631b2d3a196ab1dc83e1b31d15f1c6020c0e3e25cc590040e99c08bf93b"
+      },
+      "source": "https://github.com/danny67999/mgu-bm3-live-adjustments-idrive-8",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/danny67999/mgu-bm3-live-adjustments-idrive-8/releases/download/catalog/catalog.json",
+      "title": "BM3 ID8 实时数据",
+      "sourceCommit": "ddabe74bab848aadabba349c6991ed4db0a824c2",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "id": "bmw_hud_nav",
+      "kind": "app",
+      "version": "2.4.9",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "bmw_hud_nav@2.4.9.tgz",
+        "url": "https://github.com/bigfu-99/bmw-hud-nav/releases/download/v2.4.9/bmw_hud_nav%402.4.9.tgz",
+        "size": 5206935,
+        "sha256": "161e5c411bc011a65f3a74354983ef9f63f86d4ae8a4d57ccb368567bf5c07e6"
+      },
+      "source": "https://github.com/bigfu-99/bmw-hud-nav",
+      "uninstallable": true,
+      "build": "unit",
+      "title": "BMW HUD 路线提示",
+      "description": "在抬头显示区域查看支持的路线提示。 应用界面沿用上游原版。",
+      "sourceCommit": "e4eb1d2c5ff5b577db54862b6438ed7f4d614d31",
+      "interface": "upstream"
+    },
+    {
+      "mguNeeds": [
+        "renderer"
+      ],
+      "build": "unit",
+      "requires": {
+        "hicar7-recv": "0.1.0"
+      },
+      "author": "hicar7 project",
+      "uninstallable": true,
+      "description": "在 ID7 上使用上游提供的 HiCar 车机互联。 应用界面沿用上游原版。",
+      "id": "hicar7_app",
+      "kind": "app",
+      "version": "0.1.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "hicar7_app@0.1.0.tgz",
+        "size": 126775,
+        "sha256": "058f916276e8128ecf43392d7644459278bf0eee4d69fa9a6965dda8359e6b59",
+        "url": "https://github.com/1031527554/id7HC/releases/download/catalog/hicar7_app@0.1.0.tgz"
+      },
+      "source": "https://github.com/1031527554/id7HC",
+      "upstreamCatalog": "https://raw.githubusercontent.com/1031527554/id7HC/32f1d363a266ef40c47bb3eaf0cf80f5a52a91d7/catalog.json",
+      "title": "HiCar 车机互联",
+      "sourceCommit": "32f1d363a266ef40c47bb3eaf0cf80f5a52a91d7",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "hp-airplay": "1.8.0"
+      },
+      "icon": "https://raw.githubusercontent.com/hubertpacholek/Bmw-airplay/08ec0e158865e93c8e142fee83f6a4261ab47f30/hp_airplay.png",
+      "iconSha256": "eacf6d436d58a4113184b9b3b2306012cc5d52ec1d6c8d0f264371fbd00522bb",
+      "author": "hubertpacholek, aurelmarius",
+      "uninstallable": true,
+      "description": "连接作者提供的 AirPlay 投屏服务。 应用界面沿用上游原版。",
+      "id": "hp_airplay",
+      "kind": "app",
+      "version": "1.8.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "hp_airplay@1.8.0.tgz",
+        "size": 635764,
+        "sha256": "935aee710abc415c11b3d4e8bc66b79fc979d00617721b44e5446bd7d3245d1c",
+        "url": "https://raw.githubusercontent.com/hubertpacholek/Bmw-airplay/08ec0e158865e93c8e142fee83f6a4261ab47f30/packages/hp_airplay@1.8.0.tgz"
+      },
+      "source": "https://github.com/hubertpacholek/Bmw-airplay",
+      "upstreamCatalog": "https://raw.githubusercontent.com/hubertpacholek/Bmw-airplay/08ec0e158865e93c8e142fee83f6a4261ab47f30/catalog.json",
+      "title": "HP AirPlay",
+      "sourceCommit": "08ec0e158865e93c8e142fee83f6a4261ab47f30",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "cluster-render": "0.6.7"
+      },
+      "uninstallable": true,
+      "id": "hud_blindspot",
+      "kind": "app",
+      "version": "0.1.9",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "hud_blindspot@0.1.9.tgz",
+        "url": "https://github.com/Raslin777/mgu-private-apps/releases/download/hud-blindspot-v0.1.9/hud_blindspot%400.1.9.tgz",
+        "size": 829438,
+        "sha256": "08e8c49bd84976ddd0cc4cb44c63dc2d4afa7c3c6165e6df3c39487a7897aac6"
+      },
+      "source": "https://github.com/Raslin777/mgu-private-apps",
+      "upstreamCatalog": "https://github.com/Raslin777/mgu-private-apps/releases/download/hud-blindspot-v0.1.9/catalog.json",
+      "title": "HUD 盲区提示",
+      "description": "显示上游支持的车侧盲区提示。 应用界面沿用上游原版。",
+      "sourceCommit": "7dea6225da3dec0e521d346930510d2724c7589e",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "icon": "https://github.com/nhocleopro/hud-widgets/releases/download/v0.5.0/hud_widgets.png",
+      "iconSha256": "efcbd06ae78bf02e86aaf5fda8cf803da843d8cabaa7102a380285be31273b76",
+      "author": "nhocleopro",
+      "description": "在支持的抬头显示区域查看小组件。 应用界面沿用上游原版。",
+      "id": "hud_widgets",
+      "kind": "app",
+      "version": "0.5.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "hud_widgets@0.5.0.tgz",
+        "url": "https://github.com/nhocleopro/hud-widgets/releases/download/v0.5.0/hud_widgets%400.5.0.tgz",
+        "size": 1200060,
+        "sha256": "f8a077a76e6f35b7875416c32c6b58543e91fc8f91060e2a4517a727f10d483a"
+      },
+      "source": "https://github.com/nhocleopro/hud-widgets",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/nhocleopro/hud-widgets/releases/download/v0.5.0/mgu-store.json",
+      "title": "HUD Widgets 小组件",
+      "sourceCommit": "4fb8367c562cedc4488534049703ea81ca26baed",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "icon": "https://github.com/idrive155/apps/releases/download/catalog/idrive155_tiktok.png",
+      "iconSha256": "29b14c5d28d402bb6e8a520823146087772697f5f97b65c3db239908c48cc95f",
+      "author": "idrive155",
+      "uninstallable": true,
+      "description": "使用作者发布的实验性短视频客户端。 应用界面沿用上游原版。",
+      "id": "idrive155_tiktok",
+      "kind": "app",
+      "version": "0.1.0",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": {
+        "name": "idrive155_tiktok@0.1.0.tgz",
+        "size": 2125738,
+        "sha256": "902c0b9e0a4e12411740fa0abdf6f8cfad70e50f6b125784f867cb935e644991",
+        "url": "https://github.com/idrive155/apps/releases/download/catalog/idrive155_tiktok@0.1.0.tgz"
+      },
+      "source": "https://github.com/idrive155/apps",
+      "upstreamCatalog": "https://github.com/idrive155/apps/releases/download/catalog/catalog.json",
+      "sourceCommit": "040f5da4283e5f729849303a9cd608c264a3dbfb",
+      "title": "IDRIVE155 短视频",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "id": "jap_cams",
+      "kind": "app",
+      "version": "0.3.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "jap_cams@0.3.0.tgz",
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap_cams%400.3.0.tgz",
+        "size": 1198035,
+        "sha256": "75009c56d95c07750c5a080e31ecd40e0d0d21950e9f978b6c4cd1284b33698d"
+      },
+      "source": "https://github.com/JustAnotherPU/ridewatch",
+      "uninstallable": true,
+      "title": "RideWatch 摄像头",
+      "description": "查看作者支持的车机摄像头画面。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "id": "jap_waze_cluster",
+      "kind": "app",
+      "version": "1.0.2",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "jap_waze_cluster@1.0.2.tgz",
+        "url": "https://github.com/JustAnotherPU/waze-hud/releases/download/jap_waze_cluster%401.0.2/jap_waze_cluster%401.0.2.tgz",
+        "size": 51656,
+        "sha256": "a9c881818800ea79493237f3a88969edcae19db797bc7a18a9d903b5a0efd4bd"
+      },
+      "source": "https://github.com/JustAnotherPU/waze-hud",
+      "uninstallable": true,
+      "build": "unit",
+      "title": "JAP Waze 仪表版",
+      "description": "使用作者的仪表版 Waze 路线显示。 应用界面沿用上游原版。",
+      "sourceCommit": "f2b9c933227c1b84aa0d81eb260751883b98c413",
+      "interface": "upstream"
+    },
+    {
+      "optional": true,
+      "requires": {
+        "idrive7-renderd": "2.1.19",
+        "mgu-python": "1.0.3",
+        "cluster-render": "0.8.24",
+        "m-tube-player": "0.1.4"
+      },
+      "icon": "https://github.com/nunovelasco-creator/M_Tube/releases/download/catalog/m_tube.png",
+      "iconSha256": "3ebd83e2cc729c090467c3bc0d03c4844dc2dda8db11d85c67c2d2bb74d0b0f6",
+      "uninstallable": true,
+      "description": "驻车时使用作者提供的视频功能。 应用界面沿用上游原版。",
+      "id": "m_tube",
+      "kind": "app",
+      "version": "1.0.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "m_tube@1.0.0.tgz",
+        "size": 1592720,
+        "sha256": "8dcbd60ca9cf65c7677aab653d212fcdb916f4282c711c68ebb550a4a3bf84f8",
+        "url": "https://github.com/nunovelasco-creator/M_Tube/releases/download/catalog/m_tube@1.0.0.tgz"
+      },
+      "source": "https://github.com/nunovelasco-creator/M_Tube",
+      "upstreamCatalog": "https://github.com/nunovelasco-creator/M_Tube/releases/download/catalog/catalog.json",
+      "sourceCommit": "a09a2c6aa0f3a46f717c30b5b968d684c03f71ee",
+      "title": "M Tube 驻车播放",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "idrive7-renderd": "2.1.18",
+        "mgu-inputgate": "1.1.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "icon": "https://github.com/istt1899/x3/releases/download/ambient-studio-1.0.1/marku_ambient_studio.png",
+      "iconSha256": "046f958dadf3ce68ab125af79222db291c6f3a419f1de1805df2922941bb0d16",
+      "uninstallable": true,
+      "description": "查看和调节上游支持的车辆氛围灯。 应用界面沿用上游原版。",
+      "id": "marku_ambient_studio",
+      "kind": "app",
+      "version": "1.0.7",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": {
+        "name": "marku_ambient_studio@1.0.7.tgz",
+        "size": 1148570,
+        "sha256": "9af62c9d84019bf323155533cbbfc73e4ac5d772655e5eaabb10186395c4be99",
+        "url": "https://github.com/istt1899/x3/releases/download/ambient-studio-1.0.7/marku_ambient_studio%401.0.7.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "Marku 氛围灯工作室",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "cluster-render": "0.4.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "description": "在支持的 HUD 上显示日常驾驶信息。 应用界面沿用上游原版。",
+      "id": "marku_daily_hud",
+      "kind": "app",
+      "version": "0.2.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_daily_hud@0.2.0.tgz",
+        "size": 1278328,
+        "sha256": "590535861a44c8ecba5709ec0afe3e8aeae9ebbe0a5689012434d9640bcac577",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_daily_hud@0.2.0/marku_daily_hud@0.2.0.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "Marku 日常 HUD",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "jap-ridetube-d": "0.4.5",
+        "mgu-deploy": "0.7.11",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "icon": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.5-r4/marku_rutube@0.1.8.png",
+      "iconSha256": "7fd5f5e022633b7f66cef1a57fc40b248b3346a3f5bc29fefb75c41cb41b85ac",
+      "uninstallable": true,
+      "description": "使用作者提供的车机 RuTube 客户端。 应用界面沿用上游原版。",
+      "id": "marku_rutube",
+      "kind": "app",
+      "version": "0.1.8",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_rutube@0.1.8.tgz",
+        "size": 1301727,
+        "sha256": "a5436d2744503ca49bdbc855e4ff4e9e55393ca7f6e9856d8ea1057c5c681837",
+        "url": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.5-r4/marku_rutube@0.1.8.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "Marku RuTube 视频",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "jap-ridetube-d": "0.4.7",
+        "mgu-deploy": "0.7.11",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "icon": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.5-r4/marku_vk_video@0.1.8.png",
+      "iconSha256": "c1fbca216dc8bd1076678272fa417c927de444121c2fe25feced24b960f6c612",
+      "uninstallable": true,
+      "description": "使用作者提供的车机 VK 视频客户端。 应用界面沿用上游原版。",
+      "id": "marku_vk_video",
+      "kind": "app",
+      "version": "0.1.8",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_vk_video@0.1.8.tgz",
+        "size": 1302067,
+        "sha256": "cc7a833c197cb69e78393bbfac7edfc5666fb1126e7a36005e7d307df7cd800a",
+        "url": "https://github.com/istt1899/x3/releases/download/media-preview-0.4.5-r4/marku_vk_video@0.1.8.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "Marku VK 视频",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "description": "查看上游提供的 X3 车辆状态和保养数据。 应用界面沿用上游原版。",
+      "id": "marku_x3_health",
+      "kind": "app",
+      "version": "0.2.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_health@0.2.0.tgz",
+        "size": 1279802,
+        "sha256": "9b78c7372b1be0c85a7f512b36b3b0f50e2d19215014f7cd6d32d24d27f8296f",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_health@0.2.0/marku_x3_health@0.2.0.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "Marku X3 车况",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "marku-home-bridge": "0.1.0",
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "description": "查看作者提供的车辆主页。 应用界面沿用上游原版。",
+      "id": "marku_x3_home",
+      "kind": "app",
+      "version": "0.2.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_home@0.2.0.tgz",
+        "size": 1273540,
+        "sha256": "21ad6b721e2e86eab58ae8fc62db01a6242161c1e3133d1960716faaae89ee1e",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_home@0.2.0/marku_x3_home@0.2.0.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "Marku X3 总览",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "description": "查看受支持的行程统计和车辆数据。 应用界面沿用上游原版。",
+      "id": "marku_x3_trips",
+      "kind": "app",
+      "version": "0.2.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_trips@0.2.0.tgz",
+        "size": 1275932,
+        "sha256": "07308f173d1a26fb6bed6597f244635c3de01eabca9d14fef57874ed352570d2",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_trips@0.2.0/marku_x3_trips@0.2.0.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "Marku X3 行程",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "uninstallable": true,
+      "description": "显示暖机相关状态和温度。 应用界面沿用上游原版。",
+      "id": "marku_x3_warm",
+      "kind": "app",
+      "version": "0.2.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku_x3_warm@0.2.0.tgz",
+        "size": 1274529,
+        "sha256": "c7677bc4708aabc181b97448431d37e608489fac0da660d5a89f6054bca19710",
+        "url": "https://github.com/istt1899/x3/releases/download/marku_x3_warm@0.2.0/marku_x3_warm@0.2.0.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "Marku X3 暖机状态",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "cluster-render": "0.4.0"
+      },
+      "icon": "https://github.com/7amoody1985/mgu-apps-lab/releases/download/catalog/mdq_carlink.png",
+      "iconSha256": "c588cb54d16397e778750c3e3c268b508cb2aef59a417c6d114fc02d3f33bf69",
+      "author": "7amoody1985",
+      "uninstallable": true,
+      "description": "使用作者提供的车机连接功能。 应用界面沿用上游原版。",
+      "id": "mdq_carlink",
+      "kind": "app",
+      "version": "0.1.7",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "mdq_carlink@0.1.7.tgz",
+        "size": 901384,
+        "sha256": "f60a0130311f7083a36a216e76ed0e3d7d98736e9088d9c390b58d43bad85b5d",
+        "url": "https://github.com/7amoody1985/mgu-apps-lab/releases/download/catalog/mdq_carlink@0.1.7.tgz"
+      },
+      "source": "https://github.com/7amoody1985/mgu-apps-lab",
+      "upstreamCatalog": "https://github.com/7amoody1985/mgu-apps-lab/releases/download/catalog/catalog.json",
+      "title": "MDQ CarLink",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "cluster-render": "0.6.0"
+      },
+      "icon": "https://github.com/7amoody1985/mgu-apps/releases/download/catalog/mdq_heritage.png",
+      "iconSha256": "bafab2f18e69025773eb49aaa777e1c6972301ac7b0cf5e518fe794239e1b81d",
+      "author": "7amoody1985",
+      "uninstallable": true,
+      "description": "在车机上查看作者的 Heritage 仪表。 应用界面沿用上游原版。",
+      "id": "mdq_heritage",
+      "kind": "app",
+      "version": "0.3.2",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "mdq_heritage@0.3.2.tgz",
+        "size": 4688961,
+        "sha256": "e86de2f17d9055a8d7b658f0f9739ea285ad31f5d6f1eeb1ae55d20bc5837963",
+        "url": "https://github.com/7amoody1985/mgu-apps/releases/download/catalog/mdq_heritage@0.3.2.tgz"
+      },
+      "source": "https://github.com/7amoody1985/mgu-apps",
+      "upstreamCatalog": "https://github.com/7amoody1985/mgu-apps/releases/download/catalog/catalog.json",
+      "title": "MDQ Heritage 仪表",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "mdq-ridetube-d": "0.4.8",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "icon": "https://github.com/7amoody1985/mgu-apps-lab/releases/download/catalog/mdq_ridetube.png",
+      "iconSha256": "afbf63c28de964d4f249f062bdbddf853fe1e676cc8d62f59028ea0f1c6a9876",
+      "author": "JustAnotherPU, modified by 7amoody1985",
+      "uninstallable": true,
+      "description": "使用 MDQ 发布的车机视频客户端。 应用界面沿用上游原版。",
+      "id": "mdq_ridetube",
+      "kind": "app",
+      "version": "0.5.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "mdq_ridetube@0.5.1.tgz",
+        "size": 3148564,
+        "sha256": "99dc0809762c6d52849dd928cb05409682961a84a087e6b9140af4d2de203622",
+        "url": "https://github.com/7amoody1985/mgu-apps-lab/releases/download/catalog/mdq_ridetube@0.5.1.tgz"
+      },
+      "source": "https://github.com/7amoody1985/mgu-apps-lab",
+      "upstreamCatalog": "https://github.com/7amoody1985/mgu-apps-lab/releases/download/catalog/catalog.json",
+      "title": "MDQ RideTube",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "mgu-cast": "0.3.2",
+        "mgu-render": "0.6.15"
+      },
+      "author": "vc7k77yd77-crypto",
+      "uninstallable": true,
+      "description": "接收上游支持的车机投屏。 应用界面沿用上游原版。",
+      "id": "mgu_cast",
+      "kind": "app",
+      "version": "0.3.3",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "mgu_cast@0.3.3.tgz",
+        "size": 1139921,
+        "sha256": "37117a804374a0e468e74f29cdf5231b617823f488ef0e2ca0f58dd59a511853",
+        "url": "https://github.com/vc7k77yd77-crypto/mgu-cast/releases/download/catalog/mgu_cast@0.3.3.tgz"
+      },
+      "source": "https://github.com/vc7k77yd77-crypto/mgu-cast",
+      "upstreamCatalog": "https://github.com/vc7k77yd77-crypto/mgu-cast/releases/download/catalog/catalog-0.3.3.json",
+      "title": "MGU Cast 投屏",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "icon": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/mirror_heat_check%400.2.0/mirror_heat_check.png",
+      "iconSha256": "303fcab0c7d364118c3c09af40ba0d9c7035d50cb757362bf12cffc374250f0d",
+      "description": "查看作者支持的后视镜加热状态。 应用界面沿用上游原版。",
+      "id": "mirror_heat_check",
+      "kind": "app",
+      "version": "0.2.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "mirror_heat_check@0.2.0.tgz",
+        "url": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/mirror_heat_check%400.2.0/mirror_heat_check%400.2.0.tgz",
+        "size": 431145,
+        "sha256": "53f147c23550f8a945f4123ab45dff6c59d9d571e335e055d629ec3bcf1b8da7"
+      },
+      "source": "https://github.com/ShoddySignal/bmw-mgu-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/mirror_heat_check%400.2.0/mgu-store.json",
+      "title": "后视镜加热检查",
+      "sourceCommit": "7fd23a2e15e72bb595eda5839d850ef081041f78",
+      "interface": "upstream"
+    },
+    {
+      "requires": {
+        "cluster-render": "0.8.7",
+        "mgu-deploy": "0.8.27"
+      },
+      "uninstallable": true,
+      "id": "my_cluster",
+      "kind": "app",
+      "version": "0.1.2",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "my_cluster@0.1.2.tgz",
+        "url": "https://github.com/Raslin777/mgu-private-apps/releases/download/my-cluster-v0.1.2/my_cluster%400.1.2.tgz",
+        "size": 1790270,
+        "sha256": "5ee6b43980422b9f69ea313b6d838bac4e33a4cc9db69d391abcf79778c55dba"
+      },
+      "source": "https://github.com/Raslin777/mgu-private-apps",
+      "upstreamCatalog": "https://github.com/Raslin777/mgu-private-apps/releases/download/my-cluster-v0.1.2/catalog.json",
+      "title": "My Cluster 仪表",
+      "description": "使用作者定制的仪表显示。 应用界面沿用上游原版。",
+      "sourceCommit": "7dea6225da3dec0e521d346930510d2724c7589e",
+      "interface": "upstream"
+    },
+    {
+      "id": "mystrip_watchseat",
+      "kind": "app",
+      "title": "座椅加热监控",
+      "description": "查看 ID8 座椅加热状态。 应用界面沿用上游原版。",
+      "version": "0.1.2",
+      "upstreamVersion": "0.1.2",
+      "mguHmi": [
+        "ID8"
+      ],
+      "source": "https://github.com/CarlMeehanIE/climate-strip",
+      "sourceCommit": "50f332f39f3ada39f4461462d502d6d5e8fe83e0",
+      "author": "CarlMeehanIE",
+      "uninstallable": true,
+      "requires": {},
+      "artifact": {
+        "name": "mystrip_watchseat@0.1.2.tgz",
+        "size": 25601,
+        "sha256": "2001c66e41511e662220a3349dcb62c225d07661a0fae2dfd8023526dd43b1df",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mystrip_watchseat%400.1.2.tgz"
+      },
+      "build": "unit",
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mystrip_watchseat.png",
+      "iconSha256": "7dc98733c9a434bb988e7350916f7b7385428709c68fa1ad79608cf1e350b880",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-carlmeehanie--climate-strip.zip",
+      "interface": "upstream"
+    },
+    {
+      "id": "mystrip_watchwheel",
+      "kind": "app",
+      "title": "方向盘加热监控",
+      "description": "查看 ID8 方向盘加热状态。 应用界面沿用上游原版。",
+      "version": "0.1.2",
+      "upstreamVersion": "0.1.2",
+      "mguHmi": [
+        "ID8"
+      ],
+      "source": "https://github.com/CarlMeehanIE/climate-strip",
+      "sourceCommit": "50f332f39f3ada39f4461462d502d6d5e8fe83e0",
+      "author": "CarlMeehanIE",
+      "uninstallable": true,
+      "requires": {},
+      "artifact": {
+        "name": "mystrip_watchwheel@0.1.2.tgz",
+        "size": 25637,
+        "sha256": "2c58e8bf6338c05a1b0eab92c433125c5285dc495f8291295f2414aab4b92c46",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mystrip_watchwheel%400.1.2.tgz"
+      },
+      "build": "unit",
+      "icon": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/mystrip_watchwheel.png",
+      "iconSha256": "7dc98733c9a434bb988e7350916f7b7385428709c68fa1ad79608cf1e350b880",
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-carlmeehanie--climate-strip.zip",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "icon": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/mirror_heat_check%400.2.0/offline_profile_manager.png",
+      "iconSha256": "19bd9f74f1ac28f1e54bcbf4dce6f15158394f4401b9b836a6e962a8dbc5789e",
+      "description": "在车机上管理作者支持的离线驾驶员配置。 应用界面沿用上游原版。",
+      "id": "offline_profile_manager",
+      "kind": "app",
+      "version": "0.1.17",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "offline_profile_manager@0.1.17.tgz",
+        "url": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/offline_profile_manager%400.1.17/offline_profile_manager%400.1.17.tgz",
+        "size": 439107,
+        "sha256": "875e6e6dfd3e8d79b0ce3799fed4f50189e313f7ff6ac153b49330506898f135"
+      },
+      "source": "https://github.com/ShoddySignal/bmw-mgu-apps",
+      "uninstallable": true,
+      "upstreamCatalog": "https://github.com/ShoddySignal/bmw-mgu-apps/releases/download/offline_profile_manager%400.1.17/mgu-store.json",
+      "title": "离线驾驶员配置",
+      "sourceCommit": "7fd23a2e15e72bb595eda5839d850ef081041f78",
+      "interface": "upstream"
+    },
+    {
+      "optional": false,
+      "build": "unit",
+      "requires": {
+        "owner-dvr": "4.6.0",
+        "mgu-render": "0.6.19",
+        "mgu-deploy": "0.8.11"
+      },
+      "uninstallable": true,
+      "id": "owner_dvr",
+      "kind": "app",
+      "version": "1.7.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "owner_dvr@1.7.1.tgz",
+        "size": 998921,
+        "sha256": "6c7859ea8e976edc84d8266e27ed711222424397a87fc84bcaa1126b690741e7",
+        "url": "https://github.com/gladkihn/mgu-recorder/releases/download/catalog/owner_dvr@1.7.1.tgz"
+      },
+      "source": "https://github.com/gladkihn/mgu-recorder",
+      "upstreamCatalog": "https://raw.githubusercontent.com/gladkihn/mgu-recorder/8abf95b126982e5360ecb93f79ad439ffc8b6663/catalog.json",
+      "title": "Owner DVR 行车录像",
+      "description": "管理支持的录像服务与行车视频。 应用界面沿用上游原版。",
+      "sourceCommit": "8abf95b126982e5360ecb93f79ad439ffc8b6663",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "uninstallable": true,
+      "id": "road_sight",
+      "kind": "app",
+      "version": "0.9.8",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "road_sight@0.9.8.tgz",
+        "url": "https://github.com/Raslin777/mgu-private-apps/releases/download/road-sight-v0.9.8/road_sight%400.9.8.tgz",
+        "size": 970635,
+        "sha256": "af88264f79056d113e4e646f2424d439079c5b2ced8976f44e7e955a87feda59"
+      },
+      "source": "https://github.com/Raslin777/mgu-private-apps",
+      "upstreamCatalog": "https://github.com/Raslin777/mgu-private-apps/releases/download/road-sight-v0.9.8/catalog.json",
+      "title": "Road Sight 道路视图",
+      "description": "使用作者提供的道路信息视图。 应用界面沿用上游原版。",
+      "sourceCommit": "7dea6225da3dec0e521d346930510d2724c7589e",
+      "interface": "upstream"
+    },
+    {
+      "requires": {},
+      "id": "saaba_wallpaper",
+      "kind": "app",
+      "version": "1.1.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "saaba_wallpaper@1.1.1.tgz",
+        "url": "https://github.com/xxkrd/mgu-krd/releases/download/v1.0.0/saaba_wallpaper%401.1.1.tgz",
+        "size": 2120118,
+        "sha256": "c95a72687b01fb57fa1bda62bf27e6ee6fb79ca8c279c9384bc7a37c29be1099"
+      },
+      "source": "https://github.com/xxkrd/mgu-krd",
+      "uninstallable": true,
+      "title": "Saaba 壁纸",
+      "description": "管理作者应用支持的车机壁纸。 应用界面沿用上游原版。",
+      "interface": "upstream"
+    },
+    {
+      "build": "unit",
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "description": "在 ID8 上计算混合燃料配比并查看相关数据。 应用界面沿用上游原版。",
+      "id": "turnkey_e_blend_id8",
+      "kind": "app",
+      "version": "0.5.0",
+      "mguHmi": [
+        "ID8"
+      ],
+      "artifact": {
+        "name": "turnkey_e_blend_id8@0.5.0.tgz",
+        "size": 24766,
+        "sha256": "a32236e51394822515e7c997b1cc3c28f2c82983e498c7d87b4c6c46d6a5096e",
+        "url": "https://raw.githubusercontent.com/vecyoroleg-lgtm/turnkey-e-blend-id8/main/turnkey_e_blend_id8%400.5.0.tgz"
+      },
+      "source": "https://github.com/vecyoroleg-lgtm/turnkey-e-blend-id8",
+      "upstreamCatalog": "https://raw.githubusercontent.com/vecyoroleg-lgtm/turnkey-e-blend-id8/918b336fbad09b8b49c0dd2914523c0ef1633d8a/catalog.json",
+      "title": "Turnkey ID8 燃料配比",
+      "sourceCommit": "918b336fbad09b8b49c0dd2914523c0ef1633d8a",
+      "interface": "upstream"
+    },
+    {
+      "build": "unit",
+      "requires": {
+        "u11-waze-hud": "0.1.0"
+      },
+      "uninstallable": true,
+      "description": "在支持的 U11 抬头显示区域查看 Waze 路线提示。 应用界面沿用上游原版。",
+      "id": "u11_waze_hud",
+      "kind": "app",
+      "version": "0.1.2",
+      "mguHmi": [
+        "ID8"
+      ],
+      "artifact": {
+        "name": "u11_waze_hud@0.1.2.tgz",
+        "url": "https://github.com/DohmenICT/mcu/releases/download/catalog/u11_waze_hud@0.1.2.tgz",
+        "size": 18010,
+        "sha256": "a5116fcc18cb4a2e29bb452521522b48329fe5a637c449e379cd6d11745917dc"
+      },
+      "source": "https://github.com/DohmenICT/mcu",
+      "upstreamCatalog": "https://raw.githubusercontent.com/DohmenICT/mcu/7239a82b90b17143093c139602caa41798cc0059/catalog.json",
+      "title": "U11 Waze HUD 导航",
+      "sourceCommit": "7239a82b90b17143093c139602caa41798cc0059",
+      "interface": "upstream"
+    },
+    {
+      "build": "unit",
+      "requires": {
+        "u11-youtube": "0.1.4",
+        "mgu-render": "0.6.23"
+      },
+      "uninstallable": true,
+      "description": "在支持的 ID8 车机上使用作者发布的 YouTube 客户端。 应用界面沿用上游原版。",
+      "id": "u11_youtube",
+      "kind": "app",
+      "version": "0.1.4",
+      "mguHmi": [
+        "ID8"
+      ],
+      "artifact": {
+        "name": "u11_youtube@0.1.4.tgz",
+        "url": "https://github.com/DohmenICT/mcu/releases/download/catalog/u11_youtube@0.1.4.tgz",
+        "size": 296417,
+        "sha256": "58ad1505b5fad29855bc591cdc2c56aa0550a3e7251d78744bf3cd4f3f2c6202"
+      },
+      "source": "https://github.com/DohmenICT/mcu",
+      "upstreamCatalog": "https://raw.githubusercontent.com/DohmenICT/mcu/7239a82b90b17143093c139602caa41798cc0059/catalog.json",
+      "title": "U11 YouTube",
+      "sourceCommit": "7239a82b90b17143093c139602caa41798cc0059",
+      "interface": "upstream"
+    }
+  ],
+  "tools": [
+    {
+      "uninstallable": true,
+      "id": "aurelm-emby",
+      "kind": "tool",
+      "version": "0.3.14",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "artifact": {
+        "name": "aurelm-emby@0.3.14.tgz",
+        "url": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/aurelm-emby%400.3.14.tgz",
+        "size": 912578,
+        "sha256": "c55ee86ad75a85fcd2621cd73128c9d2a4355c47a78533cd47afe33523a8a39a"
+      },
+      "source": "https://github.com/aurelmarius/bmw-test-apps",
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/mgu-store.json",
+      "title": "Emby cast service",
+      "description": "For the app Emby: the head unit as a cast target in the Emby phone app (Emby's remote control, as Kodi's Emby add-on), and the film's player: the server sends H.264 up to 1080p with AAC or AC-3, decoded on the GPU into mgu-render's frame file (the app shows it while parked) and played into SmartXbar's CarLife input. Signs in once from the phone (a page on the car Wi-Fi, opened from the app's QR code); keeps only the access token. Its internet goes through mgu-uplink, as uid 13101 only; the player runs as nobody (as AirPlay Test's receiver)."
+    },
+    {
+      "uninstallable": true,
+      "id": "aurelm-music",
+      "kind": "tool",
+      "version": "0.1.12",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "artifact": {
+        "name": "aurelm-music@0.1.12.tgz",
+        "url": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/aurelm-music%400.1.12.tgz",
+        "size": 429276,
+        "sha256": "bbefc7a2ca345b087b33eb2b06726a6c9b3a6cc3ac7a0c3fcf4e4ce1e594e468"
+      },
+      "source": "https://github.com/aurelmarius/bmw-test-apps",
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-test-apps/releases/download/v0.3.56/mgu-store.json",
+      "title": "Music Assistant service",
+      "description": "For the app Music Assistant: the car as a Music Assistant player. Signs in once from the phone (a page on the car Wi-Fi, opened from the app's QR code) and keeps only a long-lived token. Browses the library and the recommendations over the server's API, and receives the music over Sendspin (Music Assistant's own protocol, through its authenticated /sendspin): Opus decoded by ma-player (libopus) into SmartXbar's CarLife input. 30 s of music are buffered (a gap in the mobile network goes unheard). Its internet goes through mgu-uplink, as uid 13106 only; the player runs as nobody."
+    },
+    {
+      "uninstallable": true,
+      "id": "aurelm-myairplay",
+      "kind": "tool",
+      "version": "1.0.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "artifact": {
+        "name": "aurelm-myairplay@1.0.1.tgz",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm-myairplay%401.0.1.tgz",
+        "size": 3214981,
+        "sha256": "e9593c58d06e8d3b0d68f9ddbc431a14ed71066ef098cac30ba6dae809271b52"
+      },
+      "source": "https://github.com/aurelmarius/bmw-apps",
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/mgu-store.json",
+      "title": "myAirPlay service",
+      "description": "For the app myAirPlay: the AirPlay receiver \"BMW iDrive\" (UxPlay's protocol on the head unit). The iPhone's screen mirroring decoded on the GPU into mgu-render's frame file and its sound into SmartXbar's CarLife input; a video sent with the AirPlay button (YouTube) played by its own player from the internet (mgu-uplink, through a proxy running as uid 13102). Opens the firewall for its ports only while the receiver runs."
+    },
+    {
+      "uninstallable": true,
+      "id": "aurelm-tvhplayer",
+      "kind": "tool",
+      "version": "1.0.2",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "artifact": {
+        "name": "aurelm-tvhplayer@1.0.2.tgz",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/aurelm-tvhplayer%401.0.2.tgz",
+        "size": 927711,
+        "sha256": "f1016ecd1b8b3a6a7582090899dc80a66f5c4b661b52f13e395a319ba0844899"
+      },
+      "source": "https://github.com/aurelmarius/bmw-apps",
+      "upstreamCatalog": "https://github.com/aurelmarius/bmw-apps/releases/download/v1.5.19/mgu-store.json",
+      "title": "TVH Player service",
+      "description": "For the app TVH Player: Tvheadend's channels on the head unit. The channel comes with one of the server's transcoding profiles (mgu-hd, mgu-sd, mgu-low: H.264 deinterlaced by the server, AAC, MPEG-TS), is decoded on the GPU into mgu-render's frame file (the app shows it while parked) and played into SmartXbar's CarLife input. Signs in once from the phone (a page on the car Wi-Fi, opened from the app's QR code); keeps the server, the user and the password (root's, 0600). Its internet goes through mgu-uplink, as uid 13103 only; the player runs as nobody."
+    },
+    {
+      "optional": true,
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "description": "供 CID Side View 使用的独立摄像接收工具。不会输出到仪表。",
+      "id": "bimmerhub-cam34",
+      "kind": "tool",
+      "version": "0.2.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "bimmerhub-cam34@0.2.1.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-sideview-v0.2.7/bimmerhub-cam34%400.2.1.tgz",
+        "size": 304752,
+        "sha256": "22eb9d1098204cd328bda9753486c983876ddb176e17932204fa98f825207c78"
+      },
+      "source": "https://github.com/bimmerhub-tc/TC",
+      "upstreamCatalog": "https://raw.githubusercontent.com/bimmerhub-tc/TC/ac7d3b64225818ff0d84e77186163b85944b702d/catalog.json",
+      "title": "中控侧摄实时测试 · 接收工具",
+      "sourceCommit": "ac7d3b64225818ff0d84e77186163b85944b702d"
+    },
+    {
+      "optional": true,
+      "requires": {
+        "mgu-deploy": "0.8.18",
+        "mgu-updater": "0.8.45",
+        "mgu-uplink": "0.7.12"
+      },
+      "uninstallable": true,
+      "description": "Required recorder service for BimmerVision. Sets up this car automatically; never includes another car’s credentials.",
+      "id": "bimmervision-recorder",
+      "kind": "tool",
+      "version": "0.2.105",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "bimmervision-recorder@0.2.105.tgz",
+        "size": 6267963,
+        "sha256": "95d152bd4adb749c10cb3b6b3d878df6a4952c219ee106c999630968d3736770",
+        "url": "https://github.com/Hexphase/BimmerVision/releases/download/v0.2.105/bimmervision-recorder@0.2.105.tgz"
+      },
+      "source": "https://github.com/Hexphase/BimmerVision",
+      "upstreamCatalog": "https://raw.githubusercontent.com/Hexphase/BimmerVision/2302b61a7c8f6a1a4783ae675afa529029882069/catalog.json",
+      "title": "BimmerVision Recorder",
+      "sourceCommit": "2302b61a7c8f6a1a4783ae675afa529029882069"
+    },
+    {
+      "optional": true,
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "author": "hicar7 project",
+      "uninstallable": true,
+      "description": "Receives HiCar from a Huawei phone: protocol, media and input for iDrive 7 head units (BETA: on-car acceptance not finished yet — see docs/on-car-runbook.md)",
+      "id": "hicar7-recv",
+      "kind": "tool",
+      "version": "0.1.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "hicar7-recv@0.1.0.tgz",
+        "size": 938608,
+        "sha256": "1a93ec88b8ee1b898ff970bcc5222a1a70a6d6aa5ba653f9187a5ec77d762631",
+        "url": "https://github.com/1031527554/id7HC/releases/download/catalog/hicar7-recv@0.1.0.tgz"
+      },
+      "source": "https://github.com/1031527554/id7HC",
+      "upstreamCatalog": "https://raw.githubusercontent.com/1031527554/id7HC/32f1d363a266ef40c47bb3eaf0cf80f5a52a91d7/catalog.json",
+      "title": "HiCar receiver",
+      "sourceCommit": "32f1d363a266ef40c47bb3eaf0cf80f5a52a91d7"
+    },
+    {
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "author": "hubertpacholek, aurelmarius",
+      "uninstallable": true,
+      "description": "For the app AirPlay HP: the AirPlay receiver \"BMW iDrive\" (UxPlay's protocol on the head unit). The iPhone's screen mirroring, evened out by a jitter buffer, decoded on the GPU into mgu-render's frame file and its sound into SmartXbar's CarLife input; a video sent with the AirPlay button (YouTube) played by its own player from the internet (mgu-uplink, through a proxy running as uid 13102). Opens the firewall for its ports only while the receiver runs. The picture on the head-up display too, through cluster-render when it is installed.",
+      "id": "hp-airplay",
+      "kind": "tool",
+      "version": "1.8.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "hp-airplay@1.8.0.tgz",
+        "size": 3227047,
+        "sha256": "8ea5d2a75791a0ddd695304df3fa41ed2610ec2fe88df14fe00fb7352893570e",
+        "url": "https://raw.githubusercontent.com/hubertpacholek/Bmw-airplay/08ec0e158865e93c8e142fee83f6a4261ab47f30/packages/hp-airplay@1.8.0.tgz"
+      },
+      "source": "https://github.com/hubertpacholek/Bmw-airplay",
+      "upstreamCatalog": "https://raw.githubusercontent.com/hubertpacholek/Bmw-airplay/08ec0e158865e93c8e142fee83f6a4261ab47f30/catalog.json",
+      "title": "AirPlay HP service",
+      "sourceCommit": "08ec0e158865e93c8e142fee83f6a4261ab47f30"
+    },
+    {
+      "optional": true,
+      "requires": {
+        "mgu-python": "1.0.3"
+      },
+      "uninstallable": true,
+      "description": "App-owned Bube-derived video decoder, independent FFmpeg and authorized media resolver. No privileged playback service.",
+      "id": "m-tube-player",
+      "kind": "tool",
+      "version": "0.1.4",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "m-tube-player@0.1.4.tgz",
+        "size": 6585526,
+        "sha256": "fb91c5f0fe919d84bb47ee1a82424f6ba83479b99e10bbc2ea68df65723bc90b",
+        "url": "https://github.com/nunovelasco-creator/M_Tube/releases/download/catalog/m-tube-player@0.1.4.tgz"
+      },
+      "source": "https://github.com/nunovelasco-creator/M_Tube",
+      "upstreamCatalog": "https://github.com/nunovelasco-creator/M_Tube/releases/download/catalog/catalog.json",
+      "sourceCommit": "a09a2c6aa0f3a46f717c30b5b968d684c03f71ee",
+      "title": "M_Tube Player"
+    },
+    {
+      "requires": {
+        "jap-node22": "22.23.4",
+        "mgu-deploy": "0.7.11",
+        "mgu-uplink": "0.7.3"
+      },
+      "uninstallable": true,
+      "description": "Локальный bridge с pairing и запретом произвольных команд Home Assistant",
+      "id": "marku-home-bridge",
+      "kind": "tool",
+      "version": "0.1.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "marku-home-bridge@0.1.0.tgz",
+        "size": 17858,
+        "sha256": "4c7cd6ac623ba374b29bda9aa78a2f205263324b9880b39f5b3621830948f508",
+        "url": "https://github.com/istt1899/x3/releases/download/marku-home-bridge@0.1.0/marku-home-bridge@0.1.0.tgz"
+      },
+      "source": "https://github.com/istt1899/x3",
+      "upstreamCatalog": "https://raw.githubusercontent.com/istt1899/x3/85a243f3c74184190c661491a246cc1ca087d4c8/catalog.json",
+      "title": "X3 Home bridge",
+      "sourceCommit": "85a243f3c74184190c661491a246cc1ca087d4c8"
+    },
+    {
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-python": "1.0.2",
+        "jap-node22": "22.23.4",
+        "mgu-render": "0.6.11"
+      },
+      "author": "JustAnotherPU, modified by 7amoody1985",
+      "uninstallable": true,
+      "description": "The service of the RideTube test copy (JustAnotherPU's 0.4.7, modified, with its own ids): yt-dlp fetches on the car, the sound through the BMW MediaPlayer, the picture decoded by ytdec. The playing video streams in RAM (a 256 MB tmpfs) instead of being written whole to flash; seeks, resumes and dropped links fetch from the fragment they need. Downloads keep one connection open. For CarLink's Car log: /run/mdq-ridetube-d/log.txt (its log, redacted, with 'LAB frames:' lines when the picture freezes while the sound plays on) and status.json. Needs Node.js 22 (jap-node22) from the JustAnotherPU/mgu-apps source. Source: github.com/7amoody1985/ridetube, branch lab-ram",
+      "id": "mdq-ridetube-d",
+      "kind": "tool",
+      "version": "0.4.8",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "mdq-ridetube-d@0.4.8.tgz",
+        "size": 8846759,
+        "sha256": "97f745b300f3fd5a974c5c353e76406c3f91476378b01d80d1f24cb9a2379bb3",
+        "url": "https://github.com/7amoody1985/mgu-apps-lab/releases/download/catalog/mdq-ridetube-d@0.4.8.tgz"
+      },
+      "source": "https://github.com/7amoody1985/mgu-apps-lab",
+      "upstreamCatalog": "https://github.com/7amoody1985/mgu-apps-lab/releases/download/catalog/catalog.json",
+      "title": "RideTube service (fork by 7amoody1985)"
+    },
+    {
+      "id": "mgu-cast",
+      "kind": "tool",
+      "version": "0.3.6",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {},
+      "artifact": {
+        "name": "mgu-cast@0.3.6.tgz",
+        "url": "https://github.com/vc7k77yd77-crypto/mgu-cast/releases/download/catalog/mgu-cast%400.3.6.tgz",
+        "size": 295599,
+        "sha256": "8a5e5bf003ef5023d19e8a86204e0e825506613f6708be45bedadedfd0756b58"
+      },
+      "source": "https://github.com/vc7k77yd77-crypto/mgu-cast",
+      "uninstallable": true,
+      "title": "MGU Cast beta receiver",
+      "description": "Experimental AirPlay receiver with session PIN, early decoder initialization and bounded portrait/landscape reconfiguration. No audio."
+    },
+    {
+      "id": "ogni-net",
+      "kind": "tool",
+      "version": "0.1.1",
+      "title": "Ogni phone port",
+      "description": "Opens TCP 18930 on the car's Wi-Fi hotspot for Ogni's phone remote, only while Ogni answers; closes it otherwise",
+      "source": "https://github.com/sargsyanvlad/ogni",
+      "sourceCommit": "6daae89dc85c296044a4b5bf22118a38c4a8570d",
+      "requires": {},
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "ogni-net@0.1.1.tgz",
+        "size": 4873,
+        "sha256": "2bc17962b5156edde73649fd31647dd013deb23aa3a3ca9505ebf963f4396221",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/ogni-net%400.1.1.tgz"
+      },
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-sargsyanvlad--ogni-tool.zip"
+    },
+    {
+      "optional": true,
+      "requires": {
+        "mgu-deploy": "0.8.11"
+      },
+      "uninstallable": true,
+      "id": "owner-dvr",
+      "kind": "tool",
+      "version": "4.7.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "owner-dvr@4.7.0.tgz",
+        "size": 3156667,
+        "sha256": "9716b0bb97040ec541eef4adaeada7a143088bf7fda84c7303496af893b121c3",
+        "url": "https://github.com/gladkihn/mgu-recorder/releases/download/catalog/owner-dvr@4.7.0.tgz"
+      },
+      "source": "https://github.com/gladkihn/mgu-recorder",
+      "upstreamCatalog": "https://raw.githubusercontent.com/gladkihn/mgu-recorder/8abf95b126982e5360ecb93f79ad439ffc8b6663/catalog.json",
+      "title": "Recorder Server",
+      "description": "",
+      "sourceCommit": "8abf95b126982e5360ecb93f79ad439ffc8b6663"
+    },
+    {
+      "requires": {
+        "cluster-render": "0.6.9",
+        "mgu-deploy": "0.8.22"
+      },
+      "uninstallable": true,
+      "description": "Schermuitsnede en HUD-uitvoer voor Waze HUD.",
+      "id": "u11-waze-hud",
+      "kind": "tool",
+      "version": "0.1.0",
+      "mguHmi": [
+        "ID8"
+      ],
+      "artifact": {
+        "name": "u11-waze-hud@0.1.0.tgz",
+        "url": "https://github.com/DohmenICT/mcu/releases/download/catalog/u11-waze-hud@0.1.0.tgz",
+        "size": 15872,
+        "sha256": "06d64596dd301faf4505ada9607e5b5dc0d4d2f8a7316c932fd710738bc3d5cc"
+      },
+      "source": "https://github.com/DohmenICT/mcu",
+      "upstreamCatalog": "https://raw.githubusercontent.com/DohmenICT/mcu/7239a82b90b17143093c139602caa41798cc0059/catalog.json",
+      "title": "Waze HUD U11 helper",
+      "sourceCommit": "7239a82b90b17143093c139602caa41798cc0059"
+    },
+    {
+      "requires": {
+        "mgu-deploy": "0.8.22"
+      },
+      "uninstallable": true,
+      "description": "Experimentele afspeelservice. Binaries en bevestigde audio-configuratie worden niet meegeleverd.",
+      "id": "u11-youtube",
+      "kind": "tool",
+      "version": "0.1.4",
+      "mguHmi": [
+        "ID8"
+      ],
+      "artifact": {
+        "name": "u11-youtube@0.1.4.tgz",
+        "url": "https://github.com/DohmenICT/mcu/releases/download/catalog/u11-youtube@0.1.4.tgz",
+        "size": 18823,
+        "sha256": "0ec1e342a580c85c8d78fa2e7a4d0b4d966ba2fe1587c1eda4b1e09c12bc0c17"
+      },
+      "source": "https://github.com/DohmenICT/mcu",
+      "upstreamCatalog": "https://raw.githubusercontent.com/DohmenICT/mcu/7239a82b90b17143093c139602caa41798cc0059/catalog.json",
+      "title": "YouTube OS8 player (test)",
+      "sourceCommit": "7239a82b90b17143093c139602caa41798cc0059"
+    }
+  ],
+  "updatedTools": [
+    {
+      "id": "cluster-render",
+      "kind": "tool",
+      "version": "0.8.25",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "mgu-deploy": "0.4.0"
+      },
+      "artifact": {
+        "name": "cluster-render@0.8.25.tgz",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.8.25/cluster-render%400.8.25.tgz",
+        "size": 1075968,
+        "sha256": "1024a85a3d5b04da6e6606a5a170ddecd6b345474da50ce4840d8b256f4a2633"
+      },
+      "source": "https://github.com/robertnisipeanu/idrive-apps",
+      "uninstallable": true,
+      "title": "仪表与 HUD 渲染组件",
+      "description": "Draws every app's layers on the instrument cluster and the HUD, sharing the display slots and one upload budget"
+    },
+    {
+      "id": "p96-renderd",
+      "kind": "tool",
+      "version": "0.3.3",
+      "title": "Paget96 GPU 渲染组件",
+      "description": "The GPU renderer of Paget96 Garage. Needed for every Garage app to work well: full screen, touch on every button, smooth 60 fps. Installed with any Garage app. It runs beside the Store's renderer and idrive7-renderd and takes nothing of theirs (its own socket, layers and touch). It also holds the rendered car that every Garage app draws (one copy for all apps).",
+      "source": "https://github.com/Paget96/Paget96-Garage",
+      "sourceCommit": "0a6212766e8898d9a857ee1aa1eec287dac755f6",
+      "requires": {
+        "mgu-deploy": "0.6.1"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "artifact": {
+        "name": "p96-renderd@0.3.3.tgz",
+        "size": 54778796,
+        "sha256": "4b475026c9836f43c1df0d92b614db10a4ac06495380ebaa89d7a1bdc5169eea",
+        "url": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/p96-renderd%400.3.3.tgz"
+      },
+      "optional": false,
+      "sourceArchive": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/download/mgu-road-to-400-batch-1-2026-12-06/source-paget96--paget96-garage-tool.zip"
+    }
+  ],
+  "deferred": {
+    "lfb_enginesound": "lfb_enginesound requires lfb-enginesound >= 1.2.3",
+    "mm_easy_entry": "mm_easy_entry requires mm-easy-entry >= 0.1.0",
+    "shjeladze_jltube": "shjeladze_jltube requires jltube-player >= 0.4.0",
+    "vgp_startup_sound": "vgp_startup_sound requires vgp-startup-net >= 0.2.2"
+  },
+  "validation": "Anonymous artifact checks, package metadata, Store parser and dependency validation. No in-car installation test.",
+  "release": "https://github.com/JackieZ123430/MGU-CN-XIAOBAI/releases/tag/mgu-road-to-400-batch-1-2026-12-06",
+  "verifiedReleaseAssets": 58
+}
